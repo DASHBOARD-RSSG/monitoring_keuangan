@@ -1,7 +1,7 @@
 {
   "bulan": "2026-11",
   "bagian": 1,
-  "generated_at": "2026-12-01T06:25:29.969Z",
+  "generated_at": "2026-12-02T01:26:09.118Z",
   "biaya_umum_detail": [
     {
       "id_sub_transaksi": "9269064",
@@ -88,18 +88,18 @@
       "keterangan": "Pemakaian 2128, (1585) 6-MAIZENA HONIC 300GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12574)"
     },
     {
-      "id_sub_transaksi": "9444731",
+      "id_sub_transaksi": "9444727",
       "tanggal_sub_transaksi": "2026-11-07",
       "coa_code": "4.2.2",
-      "debet": "1646470.7",
+      "debet": "847027.2",
       "kredit": "0.0",
       "nama_sub_unit": "[9102] LINEN",
       "nama_cc": "LAUNDRY",
-      "operasional": "Pemakaian 2125, (683) 6-CLAX SONRIL '25L, (116) LAUNDRY, Inventori ID (33885)",
+      "operasional": "Pemakaian 2125, (681) 6-CLAX HYPO, (116) LAUNDRY, Inventori ID (33884)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
       "loaded_at": "1.794533924395E9",
-      "keterangan": "Pemakaian 2125, (683) 6-CLAX SONRIL '25L, (116) LAUNDRY, Inventori ID (33885)"
+      "keterangan": "Pemakaian 2125, (681) 6-CLAX HYPO, (116) LAUNDRY, Inventori ID (33884)"
     },
     {
       "id_sub_transaksi": "9447823",
@@ -158,6 +158,20 @@
       "keterangan": "Pemakaian 2128, (2959) 6-SUSU OLIGO, (24) 131 - SUB DAPUR GRESIK, Inventori ID (75948)"
     },
     {
+      "id_sub_transaksi": "9447837",
+      "tanggal_sub_transaksi": "2026-11-07",
+      "coa_code": "4.2.1",
+      "debet": "54800.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 2128, (2197) 6-SAORI(SAUS TERIYAKI) 1000 ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13185)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.794533924395E9",
+      "keterangan": "Pemakaian 2128, (2197) 6-SAORI(SAUS TERIYAKI) 1000 ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13185)"
+    },
+    {
       "id_sub_transaksi": "9447839",
       "tanggal_sub_transaksi": "2026-11-07",
       "coa_code": "4.2.1",
@@ -170,48 +184,6 @@
       "nama_penerima": "RS7009530",
       "loaded_at": "1.794533924395E9",
       "keterangan": "Pemakaian 2128, (2774) 6-SAOS BOLOGNESE (LA FONTE) 315 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33307)"
-    },
-    {
-      "id_sub_transaksi": "9447847",
-      "tanggal_sub_transaksi": "2026-11-07",
-      "coa_code": "4.2.1",
-      "debet": "175000.0",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2128, (2573) 6-TEPUNG BERAS MAWAR 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13562)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.794533924395E9",
-      "keterangan": "Pemakaian 2128, (2573) 6-TEPUNG BERAS MAWAR 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13562)"
-    },
-    {
-      "id_sub_transaksi": "9444725",
-      "tanggal_sub_transaksi": "2026-11-07",
-      "coa_code": "4.2.2",
-      "debet": "2045664.25",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9102] LINEN",
-      "nama_cc": "LAUNDRY",
-      "operasional": "Pemakaian 2125, (680) 6-CLAX BUILT LITE '20L, (116) LAUNDRY, Inventori ID (33883)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.794533924395E9",
-      "keterangan": "Pemakaian 2125, (680) 6-CLAX BUILT LITE '20L, (116) LAUNDRY, Inventori ID (33883)"
-    },
-    {
-      "id_sub_transaksi": "9444727",
-      "tanggal_sub_transaksi": "2026-11-07",
-      "coa_code": "4.2.2",
-      "debet": "847027.2",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9102] LINEN",
-      "nama_cc": "LAUNDRY",
-      "operasional": "Pemakaian 2125, (681) 6-CLAX HYPO, (116) LAUNDRY, Inventori ID (33884)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.794533924395E9",
-      "keterangan": "Pemakaian 2125, (681) 6-CLAX HYPO, (116) LAUNDRY, Inventori ID (33884)"
     },
     {
       "id_sub_transaksi": "9447841",
@@ -228,32 +200,18 @@
       "keterangan": "Pemakaian 2128, (2576) 6-TEPUNG ROTI MAMA SUKA 1000GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13565)"
     },
     {
-      "id_sub_transaksi": "9444729",
-      "tanggal_sub_transaksi": "2026-11-07",
-      "coa_code": "4.2.2",
-      "debet": "134583.35",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9102] LINEN",
-      "nama_cc": "LAUNDRY",
-      "operasional": "Pemakaian 2125, (682) 6-CLAX SOFT '20L, (116) LAUNDRY, Inventori ID (74321)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.794533924395E9",
-      "keterangan": "Pemakaian 2125, (682) 6-CLAX SOFT '20L, (116) LAUNDRY, Inventori ID (74321)"
-    },
-    {
-      "id_sub_transaksi": "9447837",
+      "id_sub_transaksi": "9447847",
       "tanggal_sub_transaksi": "2026-11-07",
       "coa_code": "4.2.1",
-      "debet": "54800.0",
+      "debet": "175000.0",
       "kredit": "0.0",
       "nama_sub_unit": "[9101] DAPUR",
       "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2128, (2197) 6-SAORI(SAUS TERIYAKI) 1000 ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13185)",
+      "operasional": "Pemakaian 2128, (2573) 6-TEPUNG BERAS MAWAR 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13562)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
       "loaded_at": "1.794533924395E9",
-      "keterangan": "Pemakaian 2128, (2197) 6-SAORI(SAUS TERIYAKI) 1000 ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13185)"
+      "keterangan": "Pemakaian 2128, (2573) 6-TEPUNG BERAS MAWAR 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13562)"
     },
     {
       "id_sub_transaksi": "9447821",
@@ -268,6 +226,20 @@
       "nama_penerima": "RS7009530",
       "loaded_at": "1.794533924395E9",
       "keterangan": "Pemakaian 2128, (1228) 6-KECAP BANGO REFIL 550ML MANIS, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12216)"
+    },
+    {
+      "id_sub_transaksi": "9444725",
+      "tanggal_sub_transaksi": "2026-11-07",
+      "coa_code": "4.2.2",
+      "debet": "2045664.25",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9102] LINEN",
+      "nama_cc": "LAUNDRY",
+      "operasional": "Pemakaian 2125, (680) 6-CLAX BUILT LITE '20L, (116) LAUNDRY, Inventori ID (33883)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.794533924395E9",
+      "keterangan": "Pemakaian 2125, (680) 6-CLAX BUILT LITE '20L, (116) LAUNDRY, Inventori ID (33883)"
     },
     {
       "id_sub_transaksi": "9447819",
@@ -606,6 +578,34 @@
       "keterangan": "Pemakaian 2126, (582) 6-BERAS KEMASAN 25KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11570)"
     },
     {
+      "id_sub_transaksi": "9444731",
+      "tanggal_sub_transaksi": "2026-11-07",
+      "coa_code": "4.2.2",
+      "debet": "1646470.7",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9102] LINEN",
+      "nama_cc": "LAUNDRY",
+      "operasional": "Pemakaian 2125, (683) 6-CLAX SONRIL '25L, (116) LAUNDRY, Inventori ID (33885)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.794533924395E9",
+      "keterangan": "Pemakaian 2125, (683) 6-CLAX SONRIL '25L, (116) LAUNDRY, Inventori ID (33885)"
+    },
+    {
+      "id_sub_transaksi": "9444729",
+      "tanggal_sub_transaksi": "2026-11-07",
+      "coa_code": "4.2.2",
+      "debet": "134583.35",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9102] LINEN",
+      "nama_cc": "LAUNDRY",
+      "operasional": "Pemakaian 2125, (682) 6-CLAX SOFT '20L, (116) LAUNDRY, Inventori ID (74321)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.794533924395E9",
+      "keterangan": "Pemakaian 2125, (682) 6-CLAX SOFT '20L, (116) LAUNDRY, Inventori ID (74321)"
+    },
+    {
       "id_sub_transaksi": "9447827",
       "tanggal_sub_transaksi": "2026-11-07",
       "coa_code": "4.2.1",
@@ -760,60 +760,18 @@
       "keterangan": "Pemakaian 2141, (2976) 7 BAYMED HANDRUB 500ML, (104) Ruang Perawatan Standar, Inventori ID (75251)"
     },
     {
-      "id_sub_transaksi": "9721010",
+      "id_sub_transaksi": "9721006",
       "tanggal_sub_transaksi": "2026-11-14",
       "coa_code": "4.2.1",
-      "debet": "1536000.12",
+      "debet": "4025000.0",
       "kredit": "0.0",
       "nama_sub_unit": "[9101] DAPUR",
       "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2144, (1731) 6-MINYAK GORENG REFILL 2LT, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12720)",
+      "operasional": "Pemakaian 2144, (582) 6-BERAS KEMASAN 25KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11570)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
       "loaded_at": "1.795575471075E9",
-      "keterangan": "Pemakaian 2144, (1731) 6-MINYAK GORENG REFILL 2LT, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12720)"
-    },
-    {
-      "id_sub_transaksi": "9721199",
-      "tanggal_sub_transaksi": "2026-11-14",
-      "coa_code": "4.2.5",
-      "debet": "2998500.63",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9102] LINEN",
-      "nama_cc": "LAUNDRY",
-      "operasional": "Pemakaian 2145, (881) 6-GAS LPG ISI 50KG, (116) LAUNDRY, Inventori ID (33881)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.795575471075E9",
-      "keterangan": "Pemakaian 2145, (881) 6-GAS LPG ISI 50KG, (116) LAUNDRY, Inventori ID (33881)"
-    },
-    {
-      "id_sub_transaksi": "9721008",
-      "tanggal_sub_transaksi": "2026-11-14",
-      "coa_code": "4.2.1",
-      "debet": "856844.87",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2144, (932) 6-GULA PASIR KEMASAN 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11920)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.795575471075E9",
-      "keterangan": "Pemakaian 2144, (932) 6-GULA PASIR KEMASAN 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11920)"
-    },
-    {
-      "id_sub_transaksi": "9721012",
-      "tanggal_sub_transaksi": "2026-11-14",
-      "coa_code": "4.2.1",
-      "debet": "2100000.0",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2144, (2543) 6-TELOR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13531)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.795575471075E9",
-      "keterangan": "Pemakaian 2144, (2543) 6-TELOR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13531)"
+      "keterangan": "Pemakaian 2144, (582) 6-BERAS KEMASAN 25KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11570)"
     },
     {
       "id_sub_transaksi": "9721014",
@@ -828,6 +786,20 @@
       "nama_penerima": "RS7009530",
       "loaded_at": "1.795575471075E9",
       "keterangan": "Pemakaian 2144, (3049) 6-DAGING KEMASAN 1 KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (75613)"
+    },
+    {
+      "id_sub_transaksi": "9721010",
+      "tanggal_sub_transaksi": "2026-11-14",
+      "coa_code": "4.2.1",
+      "debet": "1536000.12",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 2144, (1731) 6-MINYAK GORENG REFILL 2LT, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12720)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.795575471075E9",
+      "keterangan": "Pemakaian 2144, (1731) 6-MINYAK GORENG REFILL 2LT, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12720)"
     },
     {
       "id_sub_transaksi": "9721921",
@@ -1180,18 +1152,46 @@
       "keterangan": "Pemakaian 2148, (934) 6-GULA TROPIKANA CLASIC 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11922)"
     },
     {
-      "id_sub_transaksi": "9721006",
+      "id_sub_transaksi": "9721012",
       "tanggal_sub_transaksi": "2026-11-14",
       "coa_code": "4.2.1",
-      "debet": "4025000.0",
+      "debet": "2100000.0",
       "kredit": "0.0",
       "nama_sub_unit": "[9101] DAPUR",
       "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2144, (582) 6-BERAS KEMASAN 25KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11570)",
+      "operasional": "Pemakaian 2144, (2543) 6-TELOR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13531)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
       "loaded_at": "1.795575471075E9",
-      "keterangan": "Pemakaian 2144, (582) 6-BERAS KEMASAN 25KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11570)"
+      "keterangan": "Pemakaian 2144, (2543) 6-TELOR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13531)"
+    },
+    {
+      "id_sub_transaksi": "9721199",
+      "tanggal_sub_transaksi": "2026-11-14",
+      "coa_code": "4.2.5",
+      "debet": "2998500.63",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9102] LINEN",
+      "nama_cc": "LAUNDRY",
+      "operasional": "Pemakaian 2145, (881) 6-GAS LPG ISI 50KG, (116) LAUNDRY, Inventori ID (33881)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.795575471075E9",
+      "keterangan": "Pemakaian 2145, (881) 6-GAS LPG ISI 50KG, (116) LAUNDRY, Inventori ID (33881)"
+    },
+    {
+      "id_sub_transaksi": "9721008",
+      "tanggal_sub_transaksi": "2026-11-14",
+      "coa_code": "4.2.1",
+      "debet": "856844.87",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 2144, (932) 6-GULA PASIR KEMASAN 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11920)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.795575471075E9",
+      "keterangan": "Pemakaian 2144, (932) 6-GULA PASIR KEMASAN 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11920)"
     },
     {
       "id_sub_transaksi": "9788635",
@@ -1236,6 +1236,20 @@
       "keterangan": "Pemakaian 2167, (2330) 779459-SIPPOL HAND SANITIZER LIQ 500 ML, (136) HEMODIALISA, Inventori ID (74000)"
     },
     {
+      "id_sub_transaksi": "9832659",
+      "tanggal_sub_transaksi": "2026-11-17",
+      "coa_code": "4.2.2",
+      "debet": "848700.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9184] Hemodialisis",
+      "nama_cc": "HEMODIALISA",
+      "operasional": "Pemakaian 2167, (1877) 6-PEMUTIH BAYCLIN 1000ML, (136) HEMODIALISA, Inventori ID (74001)",
+      "nama_sub_penerima": "giki.rozak",
+      "nama_penerima": "giki.rozak",
+      "loaded_at": "1.795574848708E9",
+      "keterangan": "Pemakaian 2167, (1877) 6-PEMUTIH BAYCLIN 1000ML, (136) HEMODIALISA, Inventori ID (74001)"
+    },
+    {
       "id_sub_transaksi": "9817393",
       "tanggal_sub_transaksi": "2026-11-17",
       "coa_code": "4.2.1",
@@ -1250,20 +1264,6 @@
       "keterangan": "Pemakaian 2163, (2526) 6-TEH SACHET  ( TEA BAG TONG TJIE ), (107) Paviliun 3, Inventori ID (74159)"
     },
     {
-      "id_sub_transaksi": "9812810",
-      "tanggal_sub_transaksi": "2026-11-17",
-      "coa_code": "4.2.2",
-      "debet": "8501.15",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9252] RONTGEN",
-      "nama_cc": "RONTGEN",
-      "operasional": "Pemakaian 2158, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (148) RONTGEN, Inventori ID (76555)",
-      "nama_sub_penerima": "winda.wulandari",
-      "nama_penerima": "winda.wulandari",
-      "loaded_at": "1.795574836823E9",
-      "keterangan": "Pemakaian 2158, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (148) RONTGEN, Inventori ID (76555)"
-    },
-    {
       "id_sub_transaksi": "9817391",
       "tanggal_sub_transaksi": "2026-11-17",
       "coa_code": "4.2.1",
@@ -1276,20 +1276,6 @@
       "nama_penerima": "tina.eliyanti",
       "loaded_at": "1.795574836823E9",
       "keterangan": "Pemakaian 2163, (2465) 6-SWA BOTOL 600ML 24'S, (107) Paviliun 3, Inventori ID (76579)"
-    },
-    {
-      "id_sub_transaksi": "9832659",
-      "tanggal_sub_transaksi": "2026-11-17",
-      "coa_code": "4.2.2",
-      "debet": "848700.0",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9184] Hemodialisis",
-      "nama_cc": "HEMODIALISA",
-      "operasional": "Pemakaian 2167, (1877) 6-PEMUTIH BAYCLIN 1000ML, (136) HEMODIALISA, Inventori ID (74001)",
-      "nama_sub_penerima": "giki.rozak",
-      "nama_penerima": "giki.rozak",
-      "loaded_at": "1.795574848708E9",
-      "keterangan": "Pemakaian 2167, (1877) 6-PEMUTIH BAYCLIN 1000ML, (136) HEMODIALISA, Inventori ID (74001)"
     },
     {
       "id_sub_transaksi": "9817385",
@@ -1360,6 +1346,20 @@
       "nama_penerima": "tina.eliyanti",
       "loaded_at": "1.795574836823E9",
       "keterangan": "Pemakaian 2162, (2465) 6-SWA BOTOL 600ML 24'S, (106) Paviliun 2, Inventori ID (75254)"
+    },
+    {
+      "id_sub_transaksi": "9812810",
+      "tanggal_sub_transaksi": "2026-11-17",
+      "coa_code": "4.2.2",
+      "debet": "8501.15",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9252] RONTGEN",
+      "nama_cc": "RONTGEN",
+      "operasional": "Pemakaian 2158, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (148) RONTGEN, Inventori ID (76555)",
+      "nama_sub_penerima": "winda.wulandari",
+      "nama_penerima": "winda.wulandari",
+      "loaded_at": "1.795574836823E9",
+      "keterangan": "Pemakaian 2158, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (148) RONTGEN, Inventori ID (76555)"
     },
     {
       "id_sub_transaksi": "9817182",
@@ -1572,18 +1572,18 @@
       "keterangan": "Pemakaian 2179, (2578) 6-TEPUNG TERIGU SEGI TIGA BIRU '1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13567)"
     },
     {
-      "id_sub_transaksi": "10000330",
+      "id_sub_transaksi": "10000777",
       "tanggal_sub_transaksi": "2026-11-21",
       "coa_code": "4.2.1",
-      "debet": "231000.0",
+      "debet": "1159400.0",
       "kredit": "0.0",
       "nama_sub_unit": "[9101] DAPUR",
       "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2179, (1228) 6-KECAP BANGO REFIL 550ML MANIS, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12216)",
+      "operasional": "Pemakaian 2180, (2460) 6-SUSU ULTRAMILK VANILA 1000GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13448)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
       "loaded_at": "1.795574545463E9",
-      "keterangan": "Pemakaian 2179, (1228) 6-KECAP BANGO REFIL 550ML MANIS, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12216)"
+      "keterangan": "Pemakaian 2180, (2460) 6-SUSU ULTRAMILK VANILA 1000GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13448)"
     },
     {
       "id_sub_transaksi": "10004755",
@@ -1866,6 +1866,20 @@
       "keterangan": "Pemakaian 2178, (2543) 6-TELOR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13531)"
     },
     {
+      "id_sub_transaksi": "10000322",
+      "tanggal_sub_transaksi": "2026-11-21",
+      "coa_code": "4.2.1",
+      "debet": "132000.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 2179, (2577) 6-TEPUNG TERIGU CAKRA 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13566)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.795574545463E9",
+      "keterangan": "Pemakaian 2179, (2577) 6-TEPUNG TERIGU CAKRA 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13566)"
+    },
+    {
       "id_sub_transaksi": "10002625",
       "tanggal_sub_transaksi": "2026-11-21",
       "coa_code": "4.2.1",
@@ -1878,6 +1892,48 @@
       "nama_penerima": "RS7009530",
       "loaded_at": "1.795574545463E9",
       "keterangan": "Pemakaian 2181, (2468) 6-SWEETENER GULA JAWA 350ML - TROPICANA, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13456)"
+    },
+    {
+      "id_sub_transaksi": "10000324",
+      "tanggal_sub_transaksi": "2026-11-21",
+      "coa_code": "4.2.1",
+      "debet": "175000.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 2179, (2573) 6-TEPUNG BERAS MAWAR 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13562)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.795574545463E9",
+      "keterangan": "Pemakaian 2179, (2573) 6-TEPUNG BERAS MAWAR 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13562)"
+    },
+    {
+      "id_sub_transaksi": "10009670",
+      "tanggal_sub_transaksi": "2026-11-21",
+      "coa_code": "4.2.1",
+      "debet": "54800.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 2185, (2197) 6-SAORI(SAUS TERIYAKI) 1000 ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13185)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.795574557173E9",
+      "keterangan": "Pemakaian 2185, (2197) 6-SAORI(SAUS TERIYAKI) 1000 ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13185)"
+    },
+    {
+      "id_sub_transaksi": "10009668",
+      "tanggal_sub_transaksi": "2026-11-21",
+      "coa_code": "4.2.1",
+      "debet": "18045.48",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 2185, (2774) 6-SAOS BOLOGNESE (LA FONTE) 315 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33307)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.795574557173E9",
+      "keterangan": "Pemakaian 2185, (2774) 6-SAOS BOLOGNESE (LA FONTE) 315 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33307)"
     },
     {
       "id_sub_transaksi": "10004759",
@@ -1936,32 +1992,46 @@
       "keterangan": "Pemakaian 2185, (2957) 6-SUSU PULMOSOL VANILLA, (24) 131 - SUB DAPUR GRESIK, Inventori ID (75186)"
     },
     {
-      "id_sub_transaksi": "10000322",
+      "id_sub_transaksi": "10000326",
       "tanggal_sub_transaksi": "2026-11-21",
       "coa_code": "4.2.1",
-      "debet": "132000.0",
+      "debet": "86500.0",
       "kredit": "0.0",
       "nama_sub_unit": "[9101] DAPUR",
       "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2179, (2577) 6-TEPUNG TERIGU CAKRA 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13566)",
+      "operasional": "Pemakaian 2179, (391) 664825-TEPUNG TAPIOKA ROSE BRAND 500 GRAM, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11379)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
       "loaded_at": "1.795574545463E9",
-      "keterangan": "Pemakaian 2179, (2577) 6-TEPUNG TERIGU CAKRA 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13566)"
+      "keterangan": "Pemakaian 2179, (391) 664825-TEPUNG TAPIOKA ROSE BRAND 500 GRAM, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11379)"
     },
     {
-      "id_sub_transaksi": "10000324",
+      "id_sub_transaksi": "10000328",
       "tanggal_sub_transaksi": "2026-11-21",
-      "coa_code": "4.2.1",
-      "debet": "175000.0",
+      "coa_code": "4.2.2",
+      "debet": "306000.0",
       "kredit": "0.0",
       "nama_sub_unit": "[9101] DAPUR",
       "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2179, (2573) 6-TEPUNG BERAS MAWAR 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13562)",
+      "operasional": "Pemakaian 2179, (2174) 6-SABUN CAIR SUNLIGHT REFILL 640 ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13163)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
       "loaded_at": "1.795574545463E9",
-      "keterangan": "Pemakaian 2179, (2573) 6-TEPUNG BERAS MAWAR 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13562)"
+      "keterangan": "Pemakaian 2179, (2174) 6-SABUN CAIR SUNLIGHT REFILL 640 ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13163)"
+    },
+    {
+      "id_sub_transaksi": "10000330",
+      "tanggal_sub_transaksi": "2026-11-21",
+      "coa_code": "4.2.1",
+      "debet": "231000.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 2179, (1228) 6-KECAP BANGO REFIL 550ML MANIS, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12216)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.795574545463E9",
+      "keterangan": "Pemakaian 2179, (1228) 6-KECAP BANGO REFIL 550ML MANIS, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12216)"
     },
     {
       "id_sub_transaksi": "10002613",
@@ -1978,46 +2048,46 @@
       "keterangan": "Pemakaian 2181, (2164) 6-ROYCO SAPI 230GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13153)"
     },
     {
-      "id_sub_transaksi": "10009670",
+      "id_sub_transaksi": "10000771",
       "tanggal_sub_transaksi": "2026-11-21",
       "coa_code": "4.2.1",
-      "debet": "54800.0",
+      "debet": "1608200.0",
       "kredit": "0.0",
       "nama_sub_unit": "[9101] DAPUR",
       "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2185, (2197) 6-SAORI(SAUS TERIYAKI) 1000 ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13185)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.795574557173E9",
-      "keterangan": "Pemakaian 2185, (2197) 6-SAORI(SAUS TERIYAKI) 1000 ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13185)"
-    },
-    {
-      "id_sub_transaksi": "10009668",
-      "tanggal_sub_transaksi": "2026-11-21",
-      "coa_code": "4.2.1",
-      "debet": "18045.48",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2185, (2774) 6-SAOS BOLOGNESE (LA FONTE) 315 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33307)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.795574557173E9",
-      "keterangan": "Pemakaian 2185, (2774) 6-SAOS BOLOGNESE (LA FONTE) 315 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33307)"
-    },
-    {
-      "id_sub_transaksi": "10000326",
-      "tanggal_sub_transaksi": "2026-11-21",
-      "coa_code": "4.2.1",
-      "debet": "86500.0",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2179, (391) 664825-TEPUNG TAPIOKA ROSE BRAND 500 GRAM, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11379)",
+      "operasional": "Pemakaian 2180, (2455) 6-SUSU COKLAT 1000ML - ULTRAMILK, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13443)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
       "loaded_at": "1.795574545463E9",
-      "keterangan": "Pemakaian 2179, (391) 664825-TEPUNG TAPIOKA ROSE BRAND 500 GRAM, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11379)"
+      "keterangan": "Pemakaian 2180, (2455) 6-SUSU COKLAT 1000ML - ULTRAMILK, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13443)"
+    },
+    {
+      "id_sub_transaksi": "10000773",
+      "tanggal_sub_transaksi": "2026-11-21",
+      "coa_code": "4.2.1",
+      "debet": "111600.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 2180, (3153) Nutrigel Rasa Leci 15 gram, (24) 131 - SUB DAPUR GRESIK, Inventori ID (76352)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.795574545463E9",
+      "keterangan": "Pemakaian 2180, (3153) Nutrigel Rasa Leci 15 gram, (24) 131 - SUB DAPUR GRESIK, Inventori ID (76352)"
+    },
+    {
+      "id_sub_transaksi": "10000775",
+      "tanggal_sub_transaksi": "2026-11-21",
+      "coa_code": "4.2.1",
+      "debet": "3090393.12",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 2180, (724) 6-SUSU DIABETASOL VANILA 600GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11712)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.795574545463E9",
+      "keterangan": "Pemakaian 2180, (724) 6-SUSU DIABETASOL VANILA 600GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11712)"
     },
     {
       "id_sub_transaksi": "10002611",
@@ -2160,76 +2230,6 @@
       "keterangan": "Pemakaian 2180, (446) 6-AGAR-AGAR SUPER 5GR PUTIH, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11434)"
     },
     {
-      "id_sub_transaksi": "10000777",
-      "tanggal_sub_transaksi": "2026-11-21",
-      "coa_code": "4.2.1",
-      "debet": "1159400.0",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2180, (2460) 6-SUSU ULTRAMILK VANILA 1000GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13448)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.795574545463E9",
-      "keterangan": "Pemakaian 2180, (2460) 6-SUSU ULTRAMILK VANILA 1000GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13448)"
-    },
-    {
-      "id_sub_transaksi": "10000775",
-      "tanggal_sub_transaksi": "2026-11-21",
-      "coa_code": "4.2.1",
-      "debet": "3090393.12",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2180, (724) 6-SUSU DIABETASOL VANILA 600GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11712)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.795574545463E9",
-      "keterangan": "Pemakaian 2180, (724) 6-SUSU DIABETASOL VANILA 600GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11712)"
-    },
-    {
-      "id_sub_transaksi": "10000773",
-      "tanggal_sub_transaksi": "2026-11-21",
-      "coa_code": "4.2.1",
-      "debet": "111600.0",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2180, (3153) Nutrigel Rasa Leci 15 gram, (24) 131 - SUB DAPUR GRESIK, Inventori ID (76352)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.795574545463E9",
-      "keterangan": "Pemakaian 2180, (3153) Nutrigel Rasa Leci 15 gram, (24) 131 - SUB DAPUR GRESIK, Inventori ID (76352)"
-    },
-    {
-      "id_sub_transaksi": "10000771",
-      "tanggal_sub_transaksi": "2026-11-21",
-      "coa_code": "4.2.1",
-      "debet": "1608200.0",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2180, (2455) 6-SUSU COKLAT 1000ML - ULTRAMILK, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13443)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.795574545463E9",
-      "keterangan": "Pemakaian 2180, (2455) 6-SUSU COKLAT 1000ML - ULTRAMILK, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13443)"
-    },
-    {
-      "id_sub_transaksi": "10000328",
-      "tanggal_sub_transaksi": "2026-11-21",
-      "coa_code": "4.2.2",
-      "debet": "306000.0",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2179, (2174) 6-SABUN CAIR SUNLIGHT REFILL 640 ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13163)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.795574545463E9",
-      "keterangan": "Pemakaian 2179, (2174) 6-SABUN CAIR SUNLIGHT REFILL 640 ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13163)"
-    },
-    {
       "id_sub_transaksi": "10004757",
       "tanggal_sub_transaksi": "2026-11-21",
       "coa_code": "4.2.2",
@@ -2314,20 +2314,6 @@
       "keterangan": "Pemakaian 2200, (3233) 6- Kain Kafan Merk onta kunci, (141) PELAYANAN UMUM, Inventori ID (76662)"
     },
     {
-      "id_sub_transaksi": "10189199",
-      "tanggal_sub_transaksi": "2026-11-26",
-      "coa_code": "4.2.4",
-      "debet": "1300000.0",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9154] RUANG PERAWATAN PAVILYUN 1",
-      "nama_cc": "Paviliun 1",
-      "operasional": "Pemakaian 2203, (2296) 6-SEPREI BESAR UK. 240 X 180 CM, (105) Paviliun 1, Inventori ID (76665)",
-      "nama_sub_penerima": "tina.eliyanti",
-      "nama_penerima": "tina.eliyanti",
-      "loaded_at": "1.795935639079E9",
-      "keterangan": "Pemakaian 2203, (2296) 6-SEPREI BESAR UK. 240 X 180 CM, (105) Paviliun 1, Inventori ID (76665)"
-    },
-    {
       "id_sub_transaksi": "10189197",
       "tanggal_sub_transaksi": "2026-11-26",
       "coa_code": "4.2.4",
@@ -2342,6 +2328,62 @@
       "keterangan": "Pemakaian 2203, (2206) 6-SARUNG BANTAL KELAS II UK. 65 X 50CM, (105) Paviliun 1, Inventori ID (76343)"
     },
     {
+      "id_sub_transaksi": "10189199",
+      "tanggal_sub_transaksi": "2026-11-26",
+      "coa_code": "4.2.4",
+      "debet": "1300000.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9154] RUANG PERAWATAN PAVILYUN 1",
+      "nama_cc": "Paviliun 1",
+      "operasional": "Pemakaian 2203, (2296) 6-SEPREI BESAR UK. 240 X 180 CM, (105) Paviliun 1, Inventori ID (76665)",
+      "nama_sub_penerima": "tina.eliyanti",
+      "nama_penerima": "tina.eliyanti",
+      "loaded_at": "1.795935639079E9",
+      "keterangan": "Pemakaian 2203, (2296) 6-SEPREI BESAR UK. 240 X 180 CM, (105) Paviliun 1, Inventori ID (76665)"
+    },
+    {
+      "id_sub_transaksi": "10284232",
+      "tanggal_sub_transaksi": "2026-11-28",
+      "coa_code": "4.2.1",
+      "debet": "1575016.8",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 2213, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.796083335958E9",
+      "keterangan": "Pemakaian 2213, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)"
+    },
+    {
+      "id_sub_transaksi": "10284240",
+      "tanggal_sub_transaksi": "2026-11-28",
+      "coa_code": "4.2.2",
+      "debet": "212501.25",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 2213, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13172)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.796083335958E9",
+      "keterangan": "Pemakaian 2213, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13172)"
+    },
+    {
+      "id_sub_transaksi": "10284248",
+      "tanggal_sub_transaksi": "2026-11-28",
+      "coa_code": "4.2.1",
+      "debet": "49200.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 2213, (933) 6-GULA SACHET (GULAKU STICK), (24) 131 - SUB DAPUR GRESIK, Inventori ID (11921)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.796083335958E9",
+      "keterangan": "Pemakaian 2213, (933) 6-GULA SACHET (GULAKU STICK), (24) 131 - SUB DAPUR GRESIK, Inventori ID (11921)"
+    },
+    {
       "id_sub_transaksi": "10284220",
       "tanggal_sub_transaksi": "2026-11-28",
       "coa_code": "4.2.5",
@@ -2352,7 +2394,7 @@
       "operasional": "Pemakaian 2213, (881) 6-GAS LPG ISI 50KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11869)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796002004567E9",
+      "loaded_at": "1.796083335958E9",
       "keterangan": "Pemakaian 2213, (881) 6-GAS LPG ISI 50KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11869)"
     },
     {
@@ -2366,7 +2408,7 @@
       "operasional": "Pemakaian 2213, (582) 6-BERAS KEMASAN 25KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11570)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796002004567E9",
+      "loaded_at": "1.796083335958E9",
       "keterangan": "Pemakaian 2213, (582) 6-BERAS KEMASAN 25KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11570)"
     },
     {
@@ -2380,7 +2422,7 @@
       "operasional": "Pemakaian 2213, (932) 6-GULA PASIR KEMASAN 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11920)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796002004567E9",
+      "loaded_at": "1.796083335958E9",
       "keterangan": "Pemakaian 2213, (932) 6-GULA PASIR KEMASAN 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11920)"
     },
     {
@@ -2394,8 +2436,22 @@
       "operasional": "Pemakaian 2213, (1731) 6-MINYAK GORENG REFILL 2LT, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12720)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796002004567E9",
+      "loaded_at": "1.796083335958E9",
       "keterangan": "Pemakaian 2213, (1731) 6-MINYAK GORENG REFILL 2LT, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12720)"
+    },
+    {
+      "id_sub_transaksi": "10284246",
+      "tanggal_sub_transaksi": "2026-11-28",
+      "coa_code": "4.2.1",
+      "debet": "194028.8",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 2213, (936) 6-GULA TROPIKANA SLIM CLASIC 160'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11924)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.796083335958E9",
+      "keterangan": "Pemakaian 2213, (936) 6-GULA TROPIKANA SLIM CLASIC 160'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11924)"
     },
     {
       "id_sub_transaksi": "10284228",
@@ -2408,7 +2464,7 @@
       "operasional": "Pemakaian 2213, (2543) 6-TELOR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13531)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796002004567E9",
+      "loaded_at": "1.796083335958E9",
       "keterangan": "Pemakaian 2213, (2543) 6-TELOR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13531)"
     },
     {
@@ -2422,22 +2478,22 @@
       "operasional": "Pemakaian 2213, (3049) 6-DAGING KEMASAN 1 KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (75613)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796002004567E9",
+      "loaded_at": "1.796083335958E9",
       "keterangan": "Pemakaian 2213, (3049) 6-DAGING KEMASAN 1 KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (75613)"
     },
     {
-      "id_sub_transaksi": "10284232",
+      "id_sub_transaksi": "10284242",
       "tanggal_sub_transaksi": "2026-11-28",
       "coa_code": "4.2.1",
-      "debet": "1575016.8",
+      "debet": "357682.8",
       "kredit": "0.0",
       "nama_sub_unit": "[9101] DAPUR",
       "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2213, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)",
+      "operasional": "Pemakaian 2213, (832) 6-FIBER CREME 450 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11821)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796002004567E9",
-      "keterangan": "Pemakaian 2213, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)"
+      "loaded_at": "1.796083335958E9",
+      "keterangan": "Pemakaian 2213, (832) 6-FIBER CREME 450 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11821)"
     },
     {
       "id_sub_transaksi": "10284234",
@@ -2450,7 +2506,7 @@
       "operasional": "Pemakaian 2213, (2465) 6-SWA BOTOL 600ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13453)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796002004567E9",
+      "loaded_at": "1.796083335958E9",
       "keterangan": "Pemakaian 2213, (2465) 6-SWA BOTOL 600ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13453)"
     },
     {
@@ -2464,64 +2520,8 @@
       "operasional": "Pemakaian 2213, (2467) 6-SWA GELAS 48'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13455)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796002004567E9",
+      "loaded_at": "1.796083335958E9",
       "keterangan": "Pemakaian 2213, (2467) 6-SWA GELAS 48'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13455)"
-    },
-    {
-      "id_sub_transaksi": "10284240",
-      "tanggal_sub_transaksi": "2026-11-28",
-      "coa_code": "4.2.2",
-      "debet": "212501.25",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2213, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13172)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.796002004567E9",
-      "keterangan": "Pemakaian 2213, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13172)"
-    },
-    {
-      "id_sub_transaksi": "10284242",
-      "tanggal_sub_transaksi": "2026-11-28",
-      "coa_code": "4.2.1",
-      "debet": "357682.8",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2213, (832) 6-FIBER CREME 450 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11821)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.796002004567E9",
-      "keterangan": "Pemakaian 2213, (832) 6-FIBER CREME 450 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11821)"
-    },
-    {
-      "id_sub_transaksi": "10284246",
-      "tanggal_sub_transaksi": "2026-11-28",
-      "coa_code": "4.2.1",
-      "debet": "194028.8",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2213, (936) 6-GULA TROPIKANA SLIM CLASIC 160'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11924)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.796002004567E9",
-      "keterangan": "Pemakaian 2213, (936) 6-GULA TROPIKANA SLIM CLASIC 160'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11924)"
-    },
-    {
-      "id_sub_transaksi": "10284248",
-      "tanggal_sub_transaksi": "2026-11-28",
-      "coa_code": "4.2.1",
-      "debet": "49200.0",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 2213, (933) 6-GULA SACHET (GULAKU STICK), (24) 131 - SUB DAPUR GRESIK, Inventori ID (11921)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.796002004567E9",
-      "keterangan": "Pemakaian 2213, (933) 6-GULA SACHET (GULAKU STICK), (24) 131 - SUB DAPUR GRESIK, Inventori ID (11921)"
     },
     {
       "id_sub_transaksi": "10284250",
@@ -2534,8 +2534,190 @@
       "operasional": "Pemakaian 2213, (2526) 6-TEH SACHET  ( TEA BAG TONG TJIE ), (24) 131 - SUB DAPUR GRESIK, Inventori ID (13514)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796002004567E9",
+      "loaded_at": "1.796083335958E9",
       "keterangan": "Pemakaian 2213, (2526) 6-TEH SACHET  ( TEA BAG TONG TJIE ), (24) 131 - SUB DAPUR GRESIK, Inventori ID (13514)"
+    },
+    {
+      "id_sub_transaksi": "10325531",
+      "tanggal_sub_transaksi": "2026-11-30",
+      "coa_code": "4.2.3",
+      "debet": "132002.52",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9026] REKAM MEDIK",
+      "nama_cc": "Rekam Medis",
+      "operasional": "Pemakaian 2230, (2976) 7 BAYMED HANDRUB 500ML, (108) Rekam Medis, Inventori ID (75282)",
+      "nama_sub_penerima": "eny.fatmawati",
+      "nama_penerima": "eny.fatmawati",
+      "loaded_at": "1.796083369709E9",
+      "keterangan": "Pemakaian 2230, (2976) 7 BAYMED HANDRUB 500ML, (108) Rekam Medis, Inventori ID (75282)"
+    },
+    {
+      "id_sub_transaksi": "10357592",
+      "tanggal_sub_transaksi": "2026-11-30",
+      "coa_code": "4.2.1",
+      "debet": "49200.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "operasional": "Pemakaian 2243, (933) 6-GULA SACHET (GULAKU STICK), (30) 125 - CHECK UP GRESIK, Inventori ID (28403)",
+      "nama_sub_penerima": "devvy.rachmawati",
+      "nama_penerima": "devvy.rachmawati",
+      "loaded_at": "1.79608341406E9",
+      "keterangan": "Pemakaian 2243, (933) 6-GULA SACHET (GULAKU STICK), (30) 125 - CHECK UP GRESIK, Inventori ID (28403)"
+    },
+    {
+      "id_sub_transaksi": "10353054",
+      "tanggal_sub_transaksi": "2026-11-30",
+      "coa_code": "4.2.2",
+      "debet": "46468.98",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9123] KAMAR OPERASI",
+      "nama_cc": "121 - INSTALASI BEDAH SENTRAL (IBS)",
+      "operasional": "Pemakaian 2239, (2144) 6-RINSO 770GR, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18627)",
+      "nama_sub_penerima": "tyas.aji",
+      "nama_penerima": "tyas.aji",
+      "loaded_at": "1.796083402304E9",
+      "keterangan": "Pemakaian 2239, (2144) 6-RINSO 770GR, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18627)"
+    },
+    {
+      "id_sub_transaksi": "10353058",
+      "tanggal_sub_transaksi": "2026-11-30",
+      "coa_code": "4.2.3",
+      "debet": "51414.58",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9123] KAMAR OPERASI",
+      "nama_cc": "121 - INSTALASI BEDAH SENTRAL (IBS)",
+      "operasional": "Pemakaian 2239, (2329) 60633-SIPPOL DISHWASHING CLEANER 5L (SABUN CUCI PIRING), (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18811)",
+      "nama_sub_penerima": "tyas.aji",
+      "nama_penerima": "tyas.aji",
+      "loaded_at": "1.796083402304E9",
+      "keterangan": "Pemakaian 2239, (2329) 60633-SIPPOL DISHWASHING CLEANER 5L (SABUN CUCI PIRING), (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18811)"
+    },
+    {
+      "id_sub_transaksi": "10353060",
+      "tanggal_sub_transaksi": "2026-11-30",
+      "coa_code": "4.2.2",
+      "debet": "23116.34",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9123] KAMAR OPERASI",
+      "nama_cc": "121 - INSTALASI BEDAH SENTRAL (IBS)",
+      "operasional": "Pemakaian 2239, (2353) 63176-SOKLIN PEMBERSIH LANTAI 1600ML, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18836)",
+      "nama_sub_penerima": "tyas.aji",
+      "nama_penerima": "tyas.aji",
+      "loaded_at": "1.796083402304E9",
+      "keterangan": "Pemakaian 2239, (2353) 63176-SOKLIN PEMBERSIH LANTAI 1600ML, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18836)"
+    },
+    {
+      "id_sub_transaksi": "10353072",
+      "tanggal_sub_transaksi": "2026-11-30",
+      "coa_code": "4.2.1",
+      "debet": "17498.36",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9123] KAMAR OPERASI",
+      "nama_cc": "121 - INSTALASI BEDAH SENTRAL (IBS)",
+      "operasional": "Pemakaian 2239, (932) 6-GULA PASIR KEMASAN 1KG, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (17414)",
+      "nama_sub_penerima": "tyas.aji",
+      "nama_penerima": "tyas.aji",
+      "loaded_at": "1.796083402304E9",
+      "keterangan": "Pemakaian 2239, (932) 6-GULA PASIR KEMASAN 1KG, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (17414)"
+    },
+    {
+      "id_sub_transaksi": "10353078",
+      "tanggal_sub_transaksi": "2026-11-30",
+      "coa_code": "4.2.3",
+      "debet": "53000.28",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9123] KAMAR OPERASI",
+      "nama_cc": "121 - INSTALASI BEDAH SENTRAL (IBS)",
+      "operasional": "Pemakaian 2239, (2331) 60632-SIPPOL HANDSOAP 5L, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18813)",
+      "nama_sub_penerima": "tyas.aji",
+      "nama_penerima": "tyas.aji",
+      "loaded_at": "1.796083402304E9",
+      "keterangan": "Pemakaian 2239, (2331) 60632-SIPPOL HANDSOAP 5L, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18813)"
+    },
+    {
+      "id_sub_transaksi": "10353832",
+      "tanggal_sub_transaksi": "2026-11-30",
+      "coa_code": "4.2.2",
+      "debet": "88778.56",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9123] KAMAR OPERASI",
+      "nama_cc": "121 - INSTALASI BEDAH SENTRAL (IBS)",
+      "operasional": "Pemakaian 2240, (2172) 6-SABUN CAIR LIFEBOY 800 G, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18655)",
+      "nama_sub_penerima": "tyas.aji",
+      "nama_penerima": "tyas.aji",
+      "loaded_at": "1.796083402304E9",
+      "keterangan": "Pemakaian 2240, (2172) 6-SABUN CAIR LIFEBOY 800 G, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18655)"
+    },
+    {
+      "id_sub_transaksi": "10357594",
+      "tanggal_sub_transaksi": "2026-11-30",
+      "coa_code": "4.2.1",
+      "debet": "97014.4",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "operasional": "Pemakaian 2243, (936) 6-GULA TROPIKANA SLIM CLASIC 160'S, (30) 125 - CHECK UP GRESIK, Inventori ID (28406)",
+      "nama_sub_penerima": "devvy.rachmawati",
+      "nama_penerima": "devvy.rachmawati",
+      "loaded_at": "1.79608341406E9",
+      "keterangan": "Pemakaian 2243, (936) 6-GULA TROPIKANA SLIM CLASIC 160'S, (30) 125 - CHECK UP GRESIK, Inventori ID (28406)"
+    },
+    {
+      "id_sub_transaksi": "10369814",
+      "tanggal_sub_transaksi": "2026-11-30",
+      "coa_code": "4.2.2",
+      "debet": "8500.05",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9252] RONTGEN",
+      "nama_cc": "RONTGEN",
+      "operasional": "Pemakaian 2244, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (148) RONTGEN, Inventori ID (76555)",
+      "nama_sub_penerima": "winda.wulandari",
+      "nama_penerima": "winda.wulandari",
+      "loaded_at": "1.796083425175E9",
+      "keterangan": "Pemakaian 2244, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (148) RONTGEN, Inventori ID (76555)"
+    },
+    {
+      "id_sub_transaksi": "10369816",
+      "tanggal_sub_transaksi": "2026-11-30",
+      "coa_code": "4.2.3",
+      "debet": "88001.68",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9252] RONTGEN",
+      "nama_cc": "RONTGEN",
+      "operasional": "Pemakaian 2244, (2976) 7 BAYMED HANDRUB 500ML, (148) RONTGEN, Inventori ID (75687)",
+      "nama_sub_penerima": "winda.wulandari",
+      "nama_penerima": "winda.wulandari",
+      "loaded_at": "1.796083425175E9",
+      "keterangan": "Pemakaian 2244, (2976) 7 BAYMED HANDRUB 500ML, (148) RONTGEN, Inventori ID (75687)"
+    },
+    {
+      "id_sub_transaksi": "10340233",
+      "tanggal_sub_transaksi": "2026-11-30",
+      "coa_code": "4.2.3",
+      "debet": "528010.08",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9145] RUANG PERAWATAN ICU",
+      "nama_cc": "INSTALASI ICU",
+      "operasional": "Pemakaian 2237, (2976) 7 BAYMED HANDRUB 500ML, (91) INSTALASI ICU, Inventori ID (75541)",
+      "nama_sub_penerima": "anita.puspitarini",
+      "nama_penerima": "anita.puspitarini",
+      "loaded_at": "1.796083391768E9",
+      "keterangan": "Pemakaian 2237, (2976) 7 BAYMED HANDRUB 500ML, (91) INSTALASI ICU, Inventori ID (75541)"
+    },
+    {
+      "id_sub_transaksi": "10357596",
+      "tanggal_sub_transaksi": "2026-11-30",
+      "coa_code": "4.2.1",
+      "debet": "54882.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "operasional": "Pemakaian 2243, (2526) 6-TEH SACHET  ( TEA BAG TONG TJIE ), (30) 125 - CHECK UP GRESIK, Inventori ID (29996)",
+      "nama_sub_penerima": "devvy.rachmawati",
+      "nama_penerima": "devvy.rachmawati",
+      "loaded_at": "1.79608341406E9",
+      "keterangan": "Pemakaian 2243, (2526) 6-TEH SACHET  ( TEA BAG TONG TJIE ), (30) 125 - CHECK UP GRESIK, Inventori ID (29996)"
     }
   ]
 }
