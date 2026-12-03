@@ -4356,21 +4356,52 @@ const firebaseConfig = {
   projectId: 'routing-dokumen',
   appId: '1:471657928718:web:34b59dadb7d681efb3445f',
 };
-// Cadangan peran bila dokumen Firestore users/{uid} belum dibuat. Sesuaikan dengan email akun Anda.
+// Cadangan peran bila dokumen Firestore users/{uid} belum dibuat.
+// Peran: 'biaya' = SEMUA BIAYA | 'akuntansi' = SEMUA FITUR | 'admin' = SEMUA FITUR
 const ROLE_BY_EMAIL = {
-  'admin@ptcn.id'     : 'admin',
-  'farmasi@ptcn.id'   : 'farmasi',
-  'umum@ptcn.id'      : 'umum',
-  'sdm@ptcn.id'       : 'sdm',
-  'akuntansi@ptcn.id' : 'akuntansi',
-  'pprp@ptcn.id'      : 'pprp',
+  'admin@ptcn.id'       : 'admin',
+  // ── SEMUA FITUR ──
+  'akuntansi@ptcn.id'   : 'akuntansi',
+  'spi@ptcn.id'         : 'akuntansi',
+  // ── SEMUA BIAYA ──
+  'sdm@ptcn.id'         : 'sdm',
+  'umum@ptcn.id'        : 'biaya',
+  'pph@ptcn.id'         : 'biaya',
+  'pengadaan@ptcn.id'   : 'biaya',
+  'kdcti@ptcn.id'       : 'biaya',
+  'pprp@ptcn.id'        : 'pprp',
+  'fisioterapi@ptcn.id' : 'biaya',
+  'farmasi@ptcn.id'     : 'farmasi',
+  'laboratorium@ptcn.id': 'biaya',
+  'radiologi@ptcn.id'   : 'biaya',
+  'mcu@ptcn.id'         : 'biaya',
+  'rajal@ptcn.id'       : 'biaya',
+  'ranap@ptcn.id'       : 'biaya',
+  'igd.icu@ptcn.id'     : 'biaya',
+  'ibs@ptcn.id'         : 'biaya',
+  // TODO: PPB & ERP (SEMUA FITUR) dan SMI (SEMUA BIAYA) — tambahkan email setelah akunnya dibuat, mis.:
+  // 'ppb@ptcn.id' : 'akuntansi',
+  // 'smi@ptcn.id' : 'biaya',
+};
+// Nama unit yang tampil pada badge di sidebar
+const UNIT_BY_EMAIL = {
+  'admin@ptcn.id':'Admin', 'sdm@ptcn.id':'SDMH', 'akuntansi@ptcn.id':'Akuntansi & Keuangan', 'umum@ptcn.id':'UOA',
+  'pph@ptcn.id':'PPH', 'spi@ptcn.id':'SPI', 'pengadaan@ptcn.id':'Pengadaan Logistik', 'kdcti@ptcn.id':'KDCTI',
+  'pprp@ptcn.id':'PPRP', 'fisioterapi@ptcn.id':'Fisioterapi', 'farmasi@ptcn.id':'Farmasi',
+  'laboratorium@ptcn.id':'Laboratorium', 'radiologi@ptcn.id':'Radiologi', 'mcu@ptcn.id':'MCU',
+  'rajal@ptcn.id':'Rawat Jalan', 'ranap@ptcn.id':'Rawat Inap', 'igd.icu@ptcn.id':'IGD & ICU', 'ibs@ptcn.id':'IBS',
 };
 // halaman = id halaman yang boleh dibuka (null = semua) | sumber = data yang boleh dimuat (null = semua)
 // subUnit = bila diisi, hanya baris dengan nama sub unit yang cocok yang ditampilkan
+const CFG_SEMUA_BIAYA = { label: 'Semua Biaya', halaman: ['biaya-bahan','biaya-umum','biaya-umum-baru','biaya-rkap'], sumber: ['biayaBahan','biayaUmum','biayaUmumBaru'], subUnit: null, awal: 'biaya-bahan' };
+const CFG_SEMUA_FITUR = { label: 'Semua Fitur', halaman: null, sumber: null, subUnit: null, awal: 'dashboard' };
 const ROLE_CFG = {
-  admin:     { label: 'Admin',     halaman: null, sumber: null, subUnit: null, awal: 'dashboard' },
-  akuntansi: { label: 'Akuntansi', halaman: null, sumber: null, subUnit: null, awal: 'dashboard' },
-  umum:      { label: 'Umum',      halaman: ['biaya-bahan','biaya-umum','biaya-umum-baru'], sumber: ['biayaBahan','biayaUmum','biayaUmumBaru'], subUnit: null, awal: 'biaya-bahan' },
+  admin:     { ...CFG_SEMUA_FITUR, label: 'Admin' },
+  akuntansi: { ...CFG_SEMUA_FITUR },
+  biaya:     { ...CFG_SEMUA_BIAYA },
+  // Nama peran lama dipertahankan agar dokumen Firestore users/{uid}.role yang sudah ada tetap berlaku
+  umum:      { ...CFG_SEMUA_BIAYA },
+  // ── Pengaturan khusus (JANGAN DIUBAH) ──
   pprp:      { label: 'PPRP',      halaman: ['biaya-bahan','biaya-umum','biaya-umum-baru','biaya-rkap','perbandingan-unit','inhealth'], sumber: ['biayaBahan','biayaUmum','biayaUmumBaru','aux','inhealth'], subUnit: null, awal: 'biaya-rkap' },
   sdm:       { label: 'SDM',       halaman: ['biaya-umum','biaya-umum-baru'], sumber: ['biayaUmum','biayaUmumBaru'], subUnit: /personalia/i, awal: 'biaya-umum' },
   farmasi:   { label: 'Farmasi',   halaman: ['biaya-bahan','biaya-umum','biaya-umum-baru','inhealth'], sumber: ['biayaBahan','biayaUmum','biayaUmumBaru','inhealth'], subUnit: null, awal: 'biaya-bahan' },
@@ -4391,7 +4422,8 @@ function terapkanAkses() {
     const ada = [...sec.querySelectorAll('.nav-item')].some(b => b.style.display !== 'none');
     sec.style.display = ada ? '' : 'none';
   });
-  document.getElementById('userRole').textContent = ROLE_CFG[USER_ROLE].label;
+  const em = ((FB_AUTH && FB_AUTH.currentUser && FB_AUTH.currentUser.email) || '').toLowerCase();
+  document.getElementById('userRole').textContent = (UNIT_BY_EMAIL[em] ? UNIT_BY_EMAIL[em] + ' · ' : '') + ROLE_CFG[USER_ROLE].label;
 }
 function tampilLogin(pesan) {
   document.body.classList.add('need-login');
