@@ -1,7 +1,7 @@
 {
   "bulan": "2026-07",
   "bagian": 1,
-  "generated_at": "2026-12-02T03:35:36.178Z",
+  "generated_at": "2026-12-03T01:10:45.989Z",
   "biaya_umum_detail": [
     {
       "id_sub_transaksi": "4510591",
@@ -266,7 +266,7 @@
       "operasional": "Pemakaian 1297, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791721967963E9",
+      "loaded_at": "1.791720380668E9",
       "keterangan": "Pemakaian 1297, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)"
     },
     {
@@ -280,7 +280,7 @@
       "operasional": "Pemakaian 1297, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720380668E9",
+      "loaded_at": "1.791721967963E9",
       "keterangan": "Pemakaian 1297, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)"
     },
     {
@@ -294,7 +294,7 @@
       "operasional": "Pemakaian 1297, (2465) 6-SWA BOTOL 600ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13453)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720380668E9",
+      "loaded_at": "1.791721967963E9",
       "keterangan": "Pemakaian 1297, (2465) 6-SWA BOTOL 600ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13453)"
     },
     {
@@ -308,7 +308,7 @@
       "operasional": "Pemakaian 1297, (2465) 6-SWA BOTOL 600ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13453)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791721967963E9",
+      "loaded_at": "1.791720380668E9",
       "keterangan": "Pemakaian 1297, (2465) 6-SWA BOTOL 600ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13453)"
     },
     {
@@ -350,7 +350,7 @@
       "operasional": "Pemakaian 1296, (1232) 6-KEJU KRAFF CEDAR 75GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12220)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720370853E9",
+      "loaded_at": "1.79172195652E9",
       "keterangan": "Pemakaian 1296, (1232) 6-KEJU KRAFF CEDAR 75GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12220)"
     },
     {
@@ -364,7 +364,7 @@
       "operasional": "Pemakaian 1296, (1232) 6-KEJU KRAFF CEDAR 75GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12220)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.79172195652E9",
+      "loaded_at": "1.791720370853E9",
       "keterangan": "Pemakaian 1296, (1232) 6-KEJU KRAFF CEDAR 75GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12220)"
     },
     {
@@ -378,7 +378,7 @@
       "operasional": "Pemakaian 1296, (1228) 6-KECAP BANGO REFIL 550ML MANIS, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12216)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720370853E9",
+      "loaded_at": "1.79172195652E9",
       "keterangan": "Pemakaian 1296, (1228) 6-KECAP BANGO REFIL 550ML MANIS, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12216)"
     },
     {
@@ -392,7 +392,7 @@
       "operasional": "Pemakaian 1296, (1228) 6-KECAP BANGO REFIL 550ML MANIS, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12216)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.79172195652E9",
+      "loaded_at": "1.791720370853E9",
       "keterangan": "Pemakaian 1296, (1228) 6-KECAP BANGO REFIL 550ML MANIS, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12216)"
     },
     {
@@ -406,7 +406,7 @@
       "operasional": "Pemakaian 1296, (1226) 6-KECAP ASIN ABC 625ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12214)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.79172195652E9",
+      "loaded_at": "1.791720370853E9",
       "keterangan": "Pemakaian 1296, (1226) 6-KECAP ASIN ABC 625ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12214)"
     },
     {
@@ -420,7 +420,7 @@
       "operasional": "Pemakaian 1296, (1226) 6-KECAP ASIN ABC 625ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12214)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720370853E9",
+      "loaded_at": "1.79172195652E9",
       "keterangan": "Pemakaian 1296, (1226) 6-KECAP ASIN ABC 625ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12214)"
     },
     {
@@ -434,7 +434,7 @@
       "operasional": "Pemakaian 1296, (1071) 6-JAMUR PUTIH ES 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12059)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720370853E9",
+      "loaded_at": "1.79172195652E9",
       "keterangan": "Pemakaian 1296, (1071) 6-JAMUR PUTIH ES 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12059)"
     },
     {
@@ -448,7 +448,7 @@
       "operasional": "Pemakaian 1296, (1071) 6-JAMUR PUTIH ES 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12059)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.79172195652E9",
+      "loaded_at": "1.791720370853E9",
       "keterangan": "Pemakaian 1296, (1071) 6-JAMUR PUTIH ES 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12059)"
     },
     {
@@ -490,7 +490,7 @@
       "operasional": "Pemakaian 1296, (1011) 6-HOKBEN BENING, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11999)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720370853E9",
+      "loaded_at": "1.79172195652E9",
       "keterangan": "Pemakaian 1296, (1011) 6-HOKBEN BENING, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11999)"
     },
     {
@@ -504,7 +504,7 @@
       "operasional": "Pemakaian 1296, (1011) 6-HOKBEN BENING, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11999)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.79172195652E9",
+      "loaded_at": "1.791720370853E9",
       "keterangan": "Pemakaian 1296, (1011) 6-HOKBEN BENING, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11999)"
     },
     {
@@ -546,7 +546,7 @@
       "operasional": "Pemakaian 1296, (934) 6-GULA TROPIKANA CLASIC 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11922)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720370853E9",
+      "loaded_at": "1.79172195652E9",
       "keterangan": "Pemakaian 1296, (934) 6-GULA TROPIKANA CLASIC 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11922)"
     },
     {
@@ -560,7 +560,7 @@
       "operasional": "Pemakaian 1296, (934) 6-GULA TROPIKANA CLASIC 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11922)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.79172195652E9",
+      "loaded_at": "1.791720370853E9",
       "keterangan": "Pemakaian 1296, (934) 6-GULA TROPIKANA CLASIC 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11922)"
     },
     {
@@ -574,7 +574,7 @@
       "operasional": "Pemakaian 1299, (2458) 6-SUSU DANCOW FULL CREAM 800GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13446)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720380668E9",
+      "loaded_at": "1.791721967963E9",
       "keterangan": "Pemakaian 1299, (2458) 6-SUSU DANCOW FULL CREAM 800GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13446)"
     },
     {
@@ -588,7 +588,7 @@
       "operasional": "Pemakaian 1299, (2458) 6-SUSU DANCOW FULL CREAM 800GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13446)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791721967963E9",
+      "loaded_at": "1.791720380668E9",
       "keterangan": "Pemakaian 1299, (2458) 6-SUSU DANCOW FULL CREAM 800GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13446)"
     },
     {
@@ -714,7 +714,7 @@
       "operasional": "Pemakaian 1299, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13172)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791721967963E9",
+      "loaded_at": "1.791720380668E9",
       "keterangan": "Pemakaian 1299, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13172)"
     },
     {
@@ -728,7 +728,7 @@
       "operasional": "Pemakaian 1299, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13172)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720380668E9",
+      "loaded_at": "1.791721967963E9",
       "keterangan": "Pemakaian 1299, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13172)"
     },
     {
@@ -742,7 +742,7 @@
       "operasional": "Pemakaian 1299, (2164) 6-ROYCO SAPI 230GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13153)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791721967963E9",
+      "loaded_at": "1.791720380668E9",
       "keterangan": "Pemakaian 1299, (2164) 6-ROYCO SAPI 230GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13153)"
     },
     {
@@ -756,7 +756,7 @@
       "operasional": "Pemakaian 1299, (2164) 6-ROYCO SAPI 230GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13153)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720380668E9",
+      "loaded_at": "1.791721967963E9",
       "keterangan": "Pemakaian 1299, (2164) 6-ROYCO SAPI 230GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13153)"
     },
     {
@@ -770,7 +770,7 @@
       "operasional": "Pemakaian 1299, (1734) 6-MINYAK WIJEN, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12723)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720380668E9",
+      "loaded_at": "1.791721967963E9",
       "keterangan": "Pemakaian 1299, (1734) 6-MINYAK WIJEN, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12723)"
     },
     {
@@ -784,7 +784,7 @@
       "operasional": "Pemakaian 1299, (1734) 6-MINYAK WIJEN, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12723)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791721967963E9",
+      "loaded_at": "1.791720380668E9",
       "keterangan": "Pemakaian 1299, (1734) 6-MINYAK WIJEN, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12723)"
     },
     {
@@ -826,7 +826,7 @@
       "operasional": "Pemakaian 1299, (1731) 6-MINYAK GORENG REFILL 2LT, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12720)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720380668E9",
+      "loaded_at": "1.791721967963E9",
       "keterangan": "Pemakaian 1299, (1731) 6-MINYAK GORENG REFILL 2LT, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12720)"
     },
     {
@@ -840,8 +840,22 @@
       "operasional": "Pemakaian 1299, (1731) 6-MINYAK GORENG REFILL 2LT, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12720)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791721967963E9",
+      "loaded_at": "1.791720380668E9",
       "keterangan": "Pemakaian 1299, (1731) 6-MINYAK GORENG REFILL 2LT, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12720)"
+    },
+    {
+      "id_sub_transaksi": "4766583",
+      "tanggal_sub_transaksi": "2026-07-09",
+      "coa_code": "4.2.1",
+      "debet": "232800.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 1297, (2757) 6-SUSU ULTRAMILK 200 ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33649)",
+      "nama_sub_penerima": "nur.wahyuni",
+      "nama_penerima": "nur.wahyuni",
+      "loaded_at": "1.791721967963E9",
+      "keterangan": "Pemakaian 1297, (2757) 6-SUSU ULTRAMILK 200 ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33649)"
     },
     {
       "id_sub_transaksi": "4766583",
@@ -858,20 +872,6 @@
       "keterangan": "Pemakaian 1297, (2757) 6-SUSU ULTRAMILK 200 ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33649)"
     },
     {
-      "id_sub_transaksi": "4766583",
-      "tanggal_sub_transaksi": "2026-07-09",
-      "coa_code": "4.2.1",
-      "debet": "232800.0",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 1297, (2757) 6-SUSU ULTRAMILK 200 ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33649)",
-      "nama_sub_penerima": "nur.wahyuni",
-      "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791721967963E9",
-      "keterangan": "Pemakaian 1297, (2757) 6-SUSU ULTRAMILK 200 ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33649)"
-    },
-    {
       "id_sub_transaksi": "4765862",
       "tanggal_sub_transaksi": "2026-07-09",
       "coa_code": "4.2.1",
@@ -882,7 +882,7 @@
       "operasional": "Pemakaian 1296, (932) 6-GULA PASIR KEMASAN 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11920)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.79172195652E9",
+      "loaded_at": "1.791720370853E9",
       "keterangan": "Pemakaian 1296, (932) 6-GULA PASIR KEMASAN 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11920)"
     },
     {
@@ -896,7 +896,7 @@
       "operasional": "Pemakaian 1296, (582) 6-BERAS KEMASAN 25KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11570)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.79172195652E9",
+      "loaded_at": "1.791720370853E9",
       "keterangan": "Pemakaian 1296, (582) 6-BERAS KEMASAN 25KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11570)"
     },
     {
@@ -924,7 +924,7 @@
       "operasional": "Pemakaian 1296, (932) 6-GULA PASIR KEMASAN 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11920)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720370853E9",
+      "loaded_at": "1.79172195652E9",
       "keterangan": "Pemakaian 1296, (932) 6-GULA PASIR KEMASAN 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11920)"
     },
     {
@@ -994,7 +994,7 @@
       "operasional": "Pemakaian 1296, (881) 6-GAS LPG ISI 50KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11869)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720370853E9",
+      "loaded_at": "1.79172195652E9",
       "keterangan": "Pemakaian 1296, (881) 6-GAS LPG ISI 50KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11869)"
     },
     {
@@ -1050,7 +1050,7 @@
       "operasional": "Pemakaian 1296, (582) 6-BERAS KEMASAN 25KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11570)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720370853E9",
+      "loaded_at": "1.79172195652E9",
       "keterangan": "Pemakaian 1296, (582) 6-BERAS KEMASAN 25KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11570)"
     },
     {
@@ -1078,7 +1078,7 @@
       "operasional": "Pemakaian 1296, (881) 6-GAS LPG ISI 50KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11869)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.79172195652E9",
+      "loaded_at": "1.791720370853E9",
       "keterangan": "Pemakaian 1296, (881) 6-GAS LPG ISI 50KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11869)"
     },
     {
@@ -1148,7 +1148,7 @@
       "operasional": "Pemakaian 1297, (2577) 6-TEPUNG TERIGU CAKRA 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13566)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791721967963E9",
+      "loaded_at": "1.791720380668E9",
       "keterangan": "Pemakaian 1297, (2577) 6-TEPUNG TERIGU CAKRA 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13566)"
     },
     {
@@ -1162,7 +1162,7 @@
       "operasional": "Pemakaian 1297, (2577) 6-TEPUNG TERIGU CAKRA 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13566)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720380668E9",
+      "loaded_at": "1.791721967963E9",
       "keterangan": "Pemakaian 1297, (2577) 6-TEPUNG TERIGU CAKRA 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13566)"
     },
     {
@@ -1232,7 +1232,7 @@
       "operasional": "Pemakaian 1295, (881) 6-GAS LPG ISI 50KG, (116) LAUNDRY, Inventori ID (33881)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.79172195652E9",
+      "loaded_at": "1.791720370853E9",
       "keterangan": "Pemakaian 1295, (881) 6-GAS LPG ISI 50KG, (116) LAUNDRY, Inventori ID (33881)"
     },
     {
@@ -1246,7 +1246,7 @@
       "operasional": "Pemakaian 1295, (881) 6-GAS LPG ISI 50KG, (116) LAUNDRY, Inventori ID (33881)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720370853E9",
+      "loaded_at": "1.79172195652E9",
       "keterangan": "Pemakaian 1295, (881) 6-GAS LPG ISI 50KG, (116) LAUNDRY, Inventori ID (33881)"
     },
     {
@@ -1260,7 +1260,7 @@
       "operasional": "Pemakaian 1297, (2573) 6-TEPUNG BERAS MAWAR 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13562)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791721967963E9",
+      "loaded_at": "1.791720380668E9",
       "keterangan": "Pemakaian 1297, (2573) 6-TEPUNG BERAS MAWAR 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13562)"
     },
     {
@@ -1316,7 +1316,7 @@
       "operasional": "Pemakaian 1297, (2573) 6-TEPUNG BERAS MAWAR 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13562)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720380668E9",
+      "loaded_at": "1.791721967963E9",
       "keterangan": "Pemakaian 1297, (2573) 6-TEPUNG BERAS MAWAR 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13562)"
     },
     {
@@ -1358,7 +1358,7 @@
       "operasional": "Pemakaian 1295, (683) 6-CLAX SONRIL '25L, (116) LAUNDRY, Inventori ID (33885)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.791720370853E9",
+      "loaded_at": "1.79172195652E9",
       "keterangan": "Pemakaian 1295, (683) 6-CLAX SONRIL '25L, (116) LAUNDRY, Inventori ID (33885)"
     },
     {
@@ -1372,7 +1372,7 @@
       "operasional": "Pemakaian 1295, (683) 6-CLAX SONRIL '25L, (116) LAUNDRY, Inventori ID (33885)",
       "nama_sub_penerima": "nur.wahyuni",
       "nama_penerima": "nur.wahyuni",
-      "loaded_at": "1.79172195652E9",
+      "loaded_at": "1.791720370853E9",
       "keterangan": "Pemakaian 1295, (683) 6-CLAX SONRIL '25L, (116) LAUNDRY, Inventori ID (33885)"
     },
     {
