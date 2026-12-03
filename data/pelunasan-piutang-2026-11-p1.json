@@ -1,7 +1,7 @@
 {
   "bulan": "2026-11",
   "bagian": 1,
-  "generated_at": "2026-12-02T01:30:12.169Z",
+  "generated_at": "2026-12-03T01:08:13.825Z",
   "pelunasan_detail": [
     {
       "id_sub_transaksi": "9682006",
@@ -14,7 +14,7 @@
       "operasional": "PELUNASAN PIUTANG - BPJS Kesehatan Kantor Cabang Gresik - Tagihan ORJTL-ORITL Bulan Pelayanan September 2026",
       "nama_sub_penerima": "indri.nurisa",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.795578289028E9"
+      "loaded_at": "1.796181331857E9"
     },
     {
       "id_sub_transaksi": "10117822",
@@ -27,7 +27,7 @@
       "operasional": "PELUNASAN PIUTANG - BPJS Kesehatan Kantor Cabang Gresik - TAGIHAN AMBULANCE RI-RJ & ALKES BUPEL AGUSTUS 2026",
       "nama_sub_penerima": "indri.nurisa",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.795575381764E9"
+      "loaded_at": "1.796180567516E9"
     },
     {
       "id_sub_transaksi": "10117841",
@@ -40,7 +40,7 @@
       "operasional": "PELUNASAN PIUTANG - BPJS Kesehatan Kantor Cabang Gresik - TAGIHAN SUSULAN ORJTL BUPEL AGUSTUS 2026",
       "nama_sub_penerima": "indri.nurisa",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.795575381764E9"
+      "loaded_at": "1.796180567516E9"
     },
     {
       "id_sub_transaksi": "10118068",
@@ -53,7 +53,20 @@
       "operasional": "PELUNASAN PIUTANG - BPJS Kesehatan Kantor Cabang Gresik - TAGIHAN SUSULAN RJTL & RITL  BUPEL AGUSTUS 2026",
       "nama_sub_penerima": "indri.nurisa",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.795575381764E9"
+      "loaded_at": "1.796180567516E9"
+    },
+    {
+      "id_sub_transaksi": "10358618",
+      "tanggal_sub_transaksi": "2026-11-16",
+      "coa_code": "1.1.1.2.1.1",
+      "debet": "3556851.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[8145] Penagihan",
+      "nama_cc": "Non CC",
+      "operasional": null,
+      "nama_sub_penerima": "PT ODG Nusantara Jaya",
+      "nama_penerima": "indri.nurisa",
+      "loaded_at": "1.796180599496E9"
     },
     {
       "id_sub_transaksi": "10118671",
@@ -66,7 +79,33 @@
       "operasional": "PELUNASAN PIUTANG - BPJS Kesehatan Kantor Cabang Gresik - TAGIHAN SUSULAN RJTL & RITL  BUPEL JUNI 2026",
       "nama_sub_penerima": "indri.nurisa",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.795575381764E9"
+      "loaded_at": "1.796180567516E9"
+    },
+    {
+      "id_sub_transaksi": "10234006",
+      "tanggal_sub_transaksi": "2026-11-23",
+      "coa_code": "1.1.1.2.1.1",
+      "debet": "2.959101E8",
+      "kredit": "0.0",
+      "nama_sub_unit": "[8122] Akuntansi Biaya",
+      "nama_cc": "Non CC",
+      "operasional": "PELUNASAN PIUTANG - BPJS Kesehatan Kantor Cabang Gresik - TAGIHAN SUSULAN RJTL & RITL  BUPEL JULI 2026",
+      "nama_sub_penerima": "indri.nurisa",
+      "nama_penerima": "indri.nurisa",
+      "loaded_at": "1.796179854158E9"
+    },
+    {
+      "id_sub_transaksi": "10358671",
+      "tanggal_sub_transaksi": "2026-11-24",
+      "coa_code": "1.1.1.2.1.1",
+      "debet": "4673267.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[8145] Penagihan",
+      "nama_cc": "Non CC",
+      "operasional": null,
+      "nama_sub_penerima": "PT ODG Nusantara Jaya",
+      "nama_penerima": "indri.nurisa",
+      "loaded_at": "1.796179614492E9"
     }
   ]
 }
