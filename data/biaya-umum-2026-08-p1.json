@@ -1,7 +1,7 @@
 {
   "bulan": "2026-08",
   "bagian": 1,
-  "generated_at": "2026-12-02T03:35:40.410Z",
+  "generated_at": "2026-12-03T01:10:51.868Z",
   "biaya_umum_detail": [
     {
       "id_sub_transaksi": "5647555",
@@ -1106,7 +1106,7 @@
       "operasional": "Pemakaian 1588, (832) 6-FIBER CREME 450 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11821)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725925567E9",
+      "loaded_at": "1.791729400935E9",
       "keterangan": "Pemakaian 1588, (832) 6-FIBER CREME 450 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11821)"
     },
     {
@@ -1120,7 +1120,7 @@
       "operasional": "Pemakaian 1591, (1231) 6-KEJU CHEDAR 165GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12219)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725925567E9",
+      "loaded_at": "1.791729400935E9",
       "keterangan": "Pemakaian 1591, (1231) 6-KEJU CHEDAR 165GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12219)"
     },
     {
@@ -1134,20 +1134,6 @@
       "operasional": "Pemakaian 1591, (1984) 6-PLASTIK ROLL CUP SEALER (POLOS), (24) 131 - SUB DAPUR GRESIK, Inventori ID (12972)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791729400935E9",
-      "keterangan": "Pemakaian 1591, (1984) 6-PLASTIK ROLL CUP SEALER (POLOS), (24) 131 - SUB DAPUR GRESIK, Inventori ID (12972)"
-    },
-    {
-      "id_sub_transaksi": "6557590",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "coa_code": "4.2.2",
-      "debet": "367021.36",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 1591, (1984) 6-PLASTIK ROLL CUP SEALER (POLOS), (24) 131 - SUB DAPUR GRESIK, Inventori ID (12972)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
       "loaded_at": "1.791725570343E9",
       "keterangan": "Pemakaian 1591, (1984) 6-PLASTIK ROLL CUP SEALER (POLOS), (24) 131 - SUB DAPUR GRESIK, Inventori ID (12972)"
     },
@@ -1166,6 +1152,34 @@
       "keterangan": "Pemakaian 1591, (1984) 6-PLASTIK ROLL CUP SEALER (POLOS), (24) 131 - SUB DAPUR GRESIK, Inventori ID (12972)"
     },
     {
+      "id_sub_transaksi": "6557590",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "coa_code": "4.2.2",
+      "debet": "367021.36",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 1591, (1984) 6-PLASTIK ROLL CUP SEALER (POLOS), (24) 131 - SUB DAPUR GRESIK, Inventori ID (12972)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.791729400935E9",
+      "keterangan": "Pemakaian 1591, (1984) 6-PLASTIK ROLL CUP SEALER (POLOS), (24) 131 - SUB DAPUR GRESIK, Inventori ID (12972)"
+    },
+    {
+      "id_sub_transaksi": "6555457",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "coa_code": "4.2.1",
+      "debet": "2793000.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 1585, (2467) 6-SWA GELAS 48'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13455)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.791729390921E9",
+      "keterangan": "Pemakaian 1585, (2467) 6-SWA GELAS 48'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13455)"
+    },
+    {
       "id_sub_transaksi": "6555457",
       "tanggal_sub_transaksi": "2026-08-29",
       "coa_code": "4.2.1",
@@ -1194,20 +1208,6 @@
       "keterangan": "Pemakaian 1585, (2467) 6-SWA GELAS 48'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13455)"
     },
     {
-      "id_sub_transaksi": "6555457",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "coa_code": "4.2.1",
-      "debet": "2793000.0",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 1585, (2467) 6-SWA GELAS 48'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13455)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.791729390921E9",
-      "keterangan": "Pemakaian 1585, (2467) 6-SWA GELAS 48'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13455)"
-    },
-    {
       "id_sub_transaksi": "6555459",
       "tanggal_sub_transaksi": "2026-08-29",
       "coa_code": "4.2.1",
@@ -1219,20 +1219,6 @@
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
       "loaded_at": "1.791729390921E9",
-      "keterangan": "Pemakaian 1585, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)"
-    },
-    {
-      "id_sub_transaksi": "6555459",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "coa_code": "4.2.1",
-      "debet": "3300008.8",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 1585, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725560251E9",
       "keterangan": "Pemakaian 1585, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)"
     },
     {
@@ -1247,6 +1233,20 @@
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
       "loaded_at": "1.791725915474E9",
+      "keterangan": "Pemakaian 1585, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)"
+    },
+    {
+      "id_sub_transaksi": "6555459",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "coa_code": "4.2.1",
+      "debet": "3300008.8",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 1585, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.791725560251E9",
       "keterangan": "Pemakaian 1585, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)"
     },
     {
@@ -1260,7 +1260,7 @@
       "operasional": "Pemakaian 1585, (2464) 6-SWA BOTOL 330ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13452)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725560251E9",
+      "loaded_at": "1.791729390921E9",
       "keterangan": "Pemakaian 1585, (2464) 6-SWA BOTOL 330ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13452)"
     },
     {
@@ -1274,7 +1274,7 @@
       "operasional": "Pemakaian 1585, (2464) 6-SWA BOTOL 330ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13452)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791729390921E9",
+      "loaded_at": "1.791725560251E9",
       "keterangan": "Pemakaian 1585, (2464) 6-SWA BOTOL 330ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13452)"
     },
     {
@@ -1302,7 +1302,7 @@
       "operasional": "Pemakaian 1585, (2465) 6-SWA BOTOL 600ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13453)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791729390921E9",
+      "loaded_at": "1.791725560251E9",
       "keterangan": "Pemakaian 1585, (2465) 6-SWA BOTOL 600ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13453)"
     },
     {
@@ -1316,7 +1316,7 @@
       "operasional": "Pemakaian 1585, (2465) 6-SWA BOTOL 600ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13453)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725560251E9",
+      "loaded_at": "1.791725915474E9",
       "keterangan": "Pemakaian 1585, (2465) 6-SWA BOTOL 600ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13453)"
     },
     {
@@ -1330,7 +1330,7 @@
       "operasional": "Pemakaian 1585, (2465) 6-SWA BOTOL 600ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13453)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725915474E9",
+      "loaded_at": "1.791729390921E9",
       "keterangan": "Pemakaian 1585, (2465) 6-SWA BOTOL 600ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13453)"
     },
     {
@@ -1344,7 +1344,7 @@
       "operasional": "Pemakaian 1586, (724) 6-SUSU DIABETASOL VANILA 600GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11712)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725915474E9",
+      "loaded_at": "1.791725560251E9",
       "keterangan": "Pemakaian 1586, (724) 6-SUSU DIABETASOL VANILA 600GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11712)"
     },
     {
@@ -1372,7 +1372,7 @@
       "operasional": "Pemakaian 1586, (724) 6-SUSU DIABETASOL VANILA 600GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11712)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725560251E9",
+      "loaded_at": "1.791725915474E9",
       "keterangan": "Pemakaian 1586, (724) 6-SUSU DIABETASOL VANILA 600GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11712)"
     },
     {
@@ -1428,7 +1428,7 @@
       "operasional": "Pemakaian 1586, (808) 6-SUSU ENTRAMIX 174GR VANILA, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11796)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791729390921E9",
+      "loaded_at": "1.791725560251E9",
       "keterangan": "Pemakaian 1586, (808) 6-SUSU ENTRAMIX 174GR VANILA, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11796)"
     },
     {
@@ -1456,8 +1456,22 @@
       "operasional": "Pemakaian 1586, (808) 6-SUSU ENTRAMIX 174GR VANILA, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11796)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725560251E9",
+      "loaded_at": "1.791729390921E9",
       "keterangan": "Pemakaian 1586, (808) 6-SUSU ENTRAMIX 174GR VANILA, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11796)"
+    },
+    {
+      "id_sub_transaksi": "6555760",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "coa_code": "4.2.1",
+      "debet": "863136.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 1586, (2779) 6-SUSU NEPHRISOL VANILA 201 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33312)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.791725560251E9",
+      "keterangan": "Pemakaian 1586, (2779) 6-SUSU NEPHRISOL VANILA 201 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33312)"
     },
     {
       "id_sub_transaksi": "6555760",
@@ -1484,22 +1498,22 @@
       "operasional": "Pemakaian 1586, (2779) 6-SUSU NEPHRISOL VANILA 201 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33312)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725560251E9",
+      "loaded_at": "1.791729390921E9",
       "keterangan": "Pemakaian 1586, (2779) 6-SUSU NEPHRISOL VANILA 201 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33312)"
     },
     {
-      "id_sub_transaksi": "6555760",
+      "id_sub_transaksi": "6556020",
       "tanggal_sub_transaksi": "2026-08-29",
-      "coa_code": "4.2.1",
-      "debet": "863136.0",
+      "coa_code": "4.2.2",
+      "debet": "207000.0",
       "kredit": "0.0",
       "nama_sub_unit": "[9101] DAPUR",
       "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 1586, (2779) 6-SUSU NEPHRISOL VANILA 201 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33312)",
+      "operasional": "Pemakaian 1587, (2251) 6-SEDOTAN BERLOGO, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13239)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
       "loaded_at": "1.791729390921E9",
-      "keterangan": "Pemakaian 1586, (2779) 6-SUSU NEPHRISOL VANILA 201 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33312)"
+      "keterangan": "Pemakaian 1587, (2251) 6-SEDOTAN BERLOGO, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13239)"
     },
     {
       "id_sub_transaksi": "6556020",
@@ -1527,20 +1541,6 @@
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
       "loaded_at": "1.791725915474E9",
-      "keterangan": "Pemakaian 1587, (2251) 6-SEDOTAN BERLOGO, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13239)"
-    },
-    {
-      "id_sub_transaksi": "6556020",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "coa_code": "4.2.2",
-      "debet": "207000.0",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 1587, (2251) 6-SEDOTAN BERLOGO, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13239)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
-      "loaded_at": "1.791729390921E9",
       "keterangan": "Pemakaian 1587, (2251) 6-SEDOTAN BERLOGO, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13239)"
     },
     {
@@ -1554,7 +1554,7 @@
       "operasional": "Pemakaian 1587, (2526) 6-TEH SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13514)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791729390921E9",
+      "loaded_at": "1.791725915474E9",
       "keterangan": "Pemakaian 1587, (2526) 6-TEH SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13514)"
     },
     {
@@ -1568,7 +1568,7 @@
       "operasional": "Pemakaian 1587, (2526) 6-TEH SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13514)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725915474E9",
+      "loaded_at": "1.791725560251E9",
       "keterangan": "Pemakaian 1587, (2526) 6-TEH SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13514)"
     },
     {
@@ -1582,7 +1582,7 @@
       "operasional": "Pemakaian 1587, (2526) 6-TEH SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13514)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725560251E9",
+      "loaded_at": "1.791729390921E9",
       "keterangan": "Pemakaian 1587, (2526) 6-TEH SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13514)"
     },
     {
@@ -1596,7 +1596,7 @@
       "operasional": "Pemakaian 1587, (688) 6-COFFEE SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11676)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725915474E9",
+      "loaded_at": "1.791725560251E9",
       "keterangan": "Pemakaian 1587, (688) 6-COFFEE SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11676)"
     },
     {
@@ -1610,7 +1610,7 @@
       "operasional": "Pemakaian 1587, (688) 6-COFFEE SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11676)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725560251E9",
+      "loaded_at": "1.791729390921E9",
       "keterangan": "Pemakaian 1587, (688) 6-COFFEE SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11676)"
     },
     {
@@ -1624,7 +1624,7 @@
       "operasional": "Pemakaian 1587, (688) 6-COFFEE SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11676)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791729390921E9",
+      "loaded_at": "1.791725915474E9",
       "keterangan": "Pemakaian 1587, (688) 6-COFFEE SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11676)"
     },
     {
@@ -1652,7 +1652,7 @@
       "operasional": "Pemakaian 1587, (933) 6-GULA SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11921)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791729390921E9",
+      "loaded_at": "1.791725915474E9",
       "keterangan": "Pemakaian 1587, (933) 6-GULA SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11921)"
     },
     {
@@ -1666,7 +1666,7 @@
       "operasional": "Pemakaian 1587, (933) 6-GULA SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11921)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725915474E9",
+      "loaded_at": "1.791729390921E9",
       "keterangan": "Pemakaian 1587, (933) 6-GULA SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11921)"
     },
     {
@@ -1680,7 +1680,7 @@
       "operasional": "Pemakaian 1588, (2257) 6-SELAI STROWBERRI TROPICANA SLIM, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13245)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725570343E9",
+      "loaded_at": "1.791729400935E9",
       "keterangan": "Pemakaian 1588, (2257) 6-SELAI STROWBERRI TROPICANA SLIM, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13245)"
     },
     {
@@ -1708,7 +1708,7 @@
       "operasional": "Pemakaian 1588, (2257) 6-SELAI STROWBERRI TROPICANA SLIM, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13245)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791729400935E9",
+      "loaded_at": "1.791725570343E9",
       "keterangan": "Pemakaian 1588, (2257) 6-SELAI STROWBERRI TROPICANA SLIM, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13245)"
     },
     {
@@ -1764,7 +1764,7 @@
       "operasional": "Pemakaian 1588, (1354) 6-KOPI KAPAL API SPECIAL 165GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12342)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725570343E9",
+      "loaded_at": "1.791725925567E9",
       "keterangan": "Pemakaian 1588, (1354) 6-KOPI KAPAL API SPECIAL 165GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12342)"
     },
     {
@@ -1778,7 +1778,7 @@
       "operasional": "Pemakaian 1588, (1354) 6-KOPI KAPAL API SPECIAL 165GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12342)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725925567E9",
+      "loaded_at": "1.791725570343E9",
       "keterangan": "Pemakaian 1588, (1354) 6-KOPI KAPAL API SPECIAL 165GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12342)"
     },
     {
@@ -1806,7 +1806,7 @@
       "operasional": "Pemakaian 1588, (832) 6-FIBER CREME 450 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11821)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791729400935E9",
+      "loaded_at": "1.791725925567E9",
       "keterangan": "Pemakaian 1588, (832) 6-FIBER CREME 450 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11821)"
     },
     {
@@ -1834,7 +1834,7 @@
       "operasional": "Pemakaian 1591, (1231) 6-KEJU CHEDAR 165GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12219)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791729400935E9",
+      "loaded_at": "1.791725925567E9",
       "keterangan": "Pemakaian 1591, (1231) 6-KEJU CHEDAR 165GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12219)"
     },
     {
@@ -1848,7 +1848,7 @@
       "operasional": "Pemakaian 1590, (934) 6-GULA TROPIKANA CLASIC 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11922)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791729400935E9",
+      "loaded_at": "1.791725570343E9",
       "keterangan": "Pemakaian 1590, (934) 6-GULA TROPIKANA CLASIC 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11922)"
     },
     {
@@ -1876,7 +1876,7 @@
       "operasional": "Pemakaian 1590, (934) 6-GULA TROPIKANA CLASIC 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11922)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725925567E9",
+      "loaded_at": "1.791729400935E9",
       "keterangan": "Pemakaian 1590, (934) 6-GULA TROPIKANA CLASIC 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11922)"
     },
     {
@@ -1890,20 +1890,6 @@
       "operasional": "Pemakaian 1590, (2333) 6-SIRUP TROPICANA SLIM 750ML COCOPANDAN, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13321)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725570343E9",
-      "keterangan": "Pemakaian 1590, (2333) 6-SIRUP TROPICANA SLIM 750ML COCOPANDAN, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13321)"
-    },
-    {
-      "id_sub_transaksi": "6557156",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "coa_code": "4.2.1",
-      "debet": "65379.0",
-      "kredit": "0.0",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 1590, (2333) 6-SIRUP TROPICANA SLIM 750ML COCOPANDAN, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13321)",
-      "nama_sub_penerima": "RS7009530",
-      "nama_penerima": "RS7009530",
       "loaded_at": "1.791725925567E9",
       "keterangan": "Pemakaian 1590, (2333) 6-SIRUP TROPICANA SLIM 750ML COCOPANDAN, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13321)"
     },
@@ -1922,18 +1908,18 @@
       "keterangan": "Pemakaian 1590, (2333) 6-SIRUP TROPICANA SLIM 750ML COCOPANDAN, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13321)"
     },
     {
-      "id_sub_transaksi": "6557158",
+      "id_sub_transaksi": "6557156",
       "tanggal_sub_transaksi": "2026-08-29",
       "coa_code": "4.2.1",
-      "debet": "189810.0",
+      "debet": "65379.0",
       "kredit": "0.0",
       "nama_sub_unit": "[9101] DAPUR",
       "nama_cc": "131 - SUB DAPUR GRESIK",
-      "operasional": "Pemakaian 1590, (2776) 6-SWEETENER GULA JAWA  350ML - TROPICANA, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33309)",
+      "operasional": "Pemakaian 1590, (2333) 6-SIRUP TROPICANA SLIM 750ML COCOPANDAN, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13321)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
       "loaded_at": "1.791725570343E9",
-      "keterangan": "Pemakaian 1590, (2776) 6-SWEETENER GULA JAWA  350ML - TROPICANA, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33309)"
+      "keterangan": "Pemakaian 1590, (2333) 6-SIRUP TROPICANA SLIM 750ML COCOPANDAN, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13321)"
     },
     {
       "id_sub_transaksi": "6557158",
@@ -1961,6 +1947,20 @@
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
       "loaded_at": "1.791729400935E9",
+      "keterangan": "Pemakaian 1590, (2776) 6-SWEETENER GULA JAWA  350ML - TROPICANA, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33309)"
+    },
+    {
+      "id_sub_transaksi": "6557158",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "coa_code": "4.2.1",
+      "debet": "189810.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "operasional": "Pemakaian 1590, (2776) 6-SWEETENER GULA JAWA  350ML - TROPICANA, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33309)",
+      "nama_sub_penerima": "RS7009530",
+      "nama_penerima": "RS7009530",
+      "loaded_at": "1.791725570343E9",
       "keterangan": "Pemakaian 1590, (2776) 6-SWEETENER GULA JAWA  350ML - TROPICANA, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33309)"
     },
     {
@@ -2030,7 +2030,7 @@
       "operasional": "Pemakaian 1590, (934) 6-GULA TROPIKANA CLASIC 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11922)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.791725570343E9",
+      "loaded_at": "1.791725925567E9",
       "keterangan": "Pemakaian 1590, (934) 6-GULA TROPIKANA CLASIC 500GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11922)"
     },
     {
