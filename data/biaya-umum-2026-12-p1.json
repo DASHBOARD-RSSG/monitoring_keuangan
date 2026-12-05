@@ -1,7 +1,7 @@
 {
   "bulan": "2026-12",
   "bagian": 1,
-  "generated_at": "2026-12-04T01:26:04.471Z",
+  "generated_at": "2026-12-05T01:26:04.704Z",
   "biaya_umum_detail": [
     {
       "id_sub_transaksi": "10384980",
@@ -14,7 +14,7 @@
       "operasional": "Pemakaian 2251, (2296) 6-SEPREI BESAR UK. 240 X 180 CM, (106) Paviliun 2, Inventori ID (73996)",
       "nama_sub_penerima": "tina.eliyanti",
       "nama_penerima": "tina.eliyanti",
-      "loaded_at": "1.79626568839E9",
+      "loaded_at": "1.79634254423E9",
       "keterangan": "Pemakaian 2251, (2296) 6-SEPREI BESAR UK. 240 X 180 CM, (106) Paviliun 2, Inventori ID (73996)"
     },
     {
@@ -28,7 +28,7 @@
       "operasional": "Pemakaian 2252, (2976) 7 BAYMED HANDRUB 500ML, (107) Paviliun 3, Inventori ID (76675)",
       "nama_sub_penerima": "tina.eliyanti",
       "nama_penerima": "tina.eliyanti",
-      "loaded_at": "1.79626568839E9",
+      "loaded_at": "1.79634254423E9",
       "keterangan": "Pemakaian 2252, (2976) 7 BAYMED HANDRUB 500ML, (107) Paviliun 3, Inventori ID (76675)"
     },
     {
@@ -42,7 +42,7 @@
       "operasional": "Pemakaian 2259, (2206) 6-SARUNG BANTAL KELAS II UK. 65 X 50CM, (106) Paviliun 2, Inventori ID (76696)",
       "nama_sub_penerima": "tina.eliyanti",
       "nama_penerima": "tina.eliyanti",
-      "loaded_at": "1.796265544755E9",
+      "loaded_at": "1.796342371262E9",
       "keterangan": "Pemakaian 2259, (2206) 6-SARUNG BANTAL KELAS II UK. 65 X 50CM, (106) Paviliun 2, Inventori ID (76696)"
     }
   ]
