@@ -1,7 +1,7 @@
 {
   "bulan": "2026-11",
   "bagian": 1,
-  "generated_at": "2026-12-04T01:30:13.868Z",
+  "generated_at": "2026-12-05T01:08:15.950Z",
   "pelunasan_detail": [
     {
       "id_sub_transaksi": "9682006",
@@ -27,7 +27,7 @@
       "operasional": "PELUNASAN PIUTANG - BPJS Kesehatan Kantor Cabang Gresik - TAGIHAN AMBULANCE RI-RJ & ALKES BUPEL AGUSTUS 2026",
       "nama_sub_penerima": "indri.nurisa",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.796258442391E9"
+      "loaded_at": "1.796365835029E9"
     },
     {
       "id_sub_transaksi": "10117841",
@@ -40,7 +40,7 @@
       "operasional": "PELUNASAN PIUTANG - BPJS Kesehatan Kantor Cabang Gresik - TAGIHAN SUSULAN ORJTL BUPEL AGUSTUS 2026",
       "nama_sub_penerima": "indri.nurisa",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.796258442391E9"
+      "loaded_at": "1.796365835029E9"
     },
     {
       "id_sub_transaksi": "10118068",
@@ -53,7 +53,7 @@
       "operasional": "PELUNASAN PIUTANG - BPJS Kesehatan Kantor Cabang Gresik - TAGIHAN SUSULAN RJTL & RITL  BUPEL AGUSTUS 2026",
       "nama_sub_penerima": "indri.nurisa",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.796258442391E9"
+      "loaded_at": "1.796365835029E9"
     },
     {
       "id_sub_transaksi": "10358618",
@@ -66,7 +66,7 @@
       "operasional": null,
       "nama_sub_penerima": "PT ODG Nusantara Jaya",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.79625847685E9"
+      "loaded_at": "1.796365866634E9"
     },
     {
       "id_sub_transaksi": "10118671",
@@ -79,7 +79,7 @@
       "operasional": "PELUNASAN PIUTANG - BPJS Kesehatan Kantor Cabang Gresik - TAGIHAN SUSULAN RJTL & RITL  BUPEL JUNI 2026",
       "nama_sub_penerima": "indri.nurisa",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.796258442391E9"
+      "loaded_at": "1.796365835029E9"
     },
     {
       "id_sub_transaksi": "10234006",
@@ -92,7 +92,7 @@
       "operasional": "PELUNASAN PIUTANG - BPJS Kesehatan Kantor Cabang Gresik - TAGIHAN SUSULAN RJTL & RITL  BUPEL JULI 2026",
       "nama_sub_penerima": "indri.nurisa",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.796258714397E9"
+      "loaded_at": "1.796343646953E9"
     },
     {
       "id_sub_transaksi": "10358671",
@@ -105,7 +105,46 @@
       "operasional": null,
       "nama_sub_penerima": "PT ODG Nusantara Jaya",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.796259829552E9"
+      "loaded_at": "1.796343326535E9"
+    },
+    {
+      "id_sub_transaksi": "10491169",
+      "tanggal_sub_transaksi": "2026-11-30",
+      "coa_code": "1.1.1.2.1.1",
+      "debet": "5.1048359E9",
+      "kredit": "0.0",
+      "nama_sub_unit": "[8145] Penagihan",
+      "nama_cc": "Non CC",
+      "operasional": null,
+      "nama_sub_penerima": "BPJS - INACBGS",
+      "nama_penerima": "indri.nurisa",
+      "loaded_at": "1.796342669168E9"
+    },
+    {
+      "id_sub_transaksi": "10491516",
+      "tanggal_sub_transaksi": "2026-11-30",
+      "coa_code": "1.1.1.2.1.1",
+      "debet": "4.8823683E9",
+      "kredit": "0.0",
+      "nama_sub_unit": "[8145] Penagihan",
+      "nama_cc": "Non CC",
+      "operasional": null,
+      "nama_sub_penerima": "BPJS - INACBGS",
+      "nama_penerima": "indri.nurisa",
+      "loaded_at": "1.796342669168E9"
+    },
+    {
+      "id_sub_transaksi": "10491737",
+      "tanggal_sub_transaksi": "2026-11-30",
+      "coa_code": "1.1.1.2.1.1",
+      "debet": "941600.0",
+      "kredit": "0.0",
+      "nama_sub_unit": "[8145] Penagihan",
+      "nama_cc": "Non CC",
+      "operasional": null,
+      "nama_sub_penerima": "BPJS - INACBGS",
+      "nama_penerima": "indri.nurisa",
+      "loaded_at": "1.796342669168E9"
     }
   ]
 }
