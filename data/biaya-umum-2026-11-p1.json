@@ -1,7 +1,7 @@
 {
   "bulan": "2026-11",
   "bagian": 1,
-  "generated_at": "2026-12-06T01:26:09.384Z",
+  "generated_at": "2026-12-07T01:26:09.994Z",
   "biaya_umum_detail": [
     {
       "id_sub_transaksi": "9269064",
@@ -2352,7 +2352,7 @@
       "operasional": "Pemakaian 2213, (881) 6-GAS LPG ISI 50KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11869)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796342460752E9",
+      "loaded_at": "1.796538119887E9",
       "keterangan": "Pemakaian 2213, (881) 6-GAS LPG ISI 50KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11869)"
     },
     {
@@ -2366,7 +2366,7 @@
       "operasional": "Pemakaian 2213, (582) 6-BERAS KEMASAN 25KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11570)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796342460752E9",
+      "loaded_at": "1.796538119887E9",
       "keterangan": "Pemakaian 2213, (582) 6-BERAS KEMASAN 25KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11570)"
     },
     {
@@ -2380,7 +2380,7 @@
       "operasional": "Pemakaian 2213, (932) 6-GULA PASIR KEMASAN 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11920)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796342460752E9",
+      "loaded_at": "1.796538119887E9",
       "keterangan": "Pemakaian 2213, (932) 6-GULA PASIR KEMASAN 1KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11920)"
     },
     {
@@ -2394,7 +2394,7 @@
       "operasional": "Pemakaian 2213, (1731) 6-MINYAK GORENG REFILL 2LT, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12720)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796342460752E9",
+      "loaded_at": "1.796538119887E9",
       "keterangan": "Pemakaian 2213, (1731) 6-MINYAK GORENG REFILL 2LT, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12720)"
     },
     {
@@ -2408,7 +2408,7 @@
       "operasional": "Pemakaian 2213, (2543) 6-TELOR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13531)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796342460752E9",
+      "loaded_at": "1.796538119887E9",
       "keterangan": "Pemakaian 2213, (2543) 6-TELOR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13531)"
     },
     {
@@ -2422,7 +2422,7 @@
       "operasional": "Pemakaian 2213, (3049) 6-DAGING KEMASAN 1 KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (75613)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796342460752E9",
+      "loaded_at": "1.796538119887E9",
       "keterangan": "Pemakaian 2213, (3049) 6-DAGING KEMASAN 1 KG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (75613)"
     },
     {
@@ -2436,7 +2436,7 @@
       "operasional": "Pemakaian 2213, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796342460752E9",
+      "loaded_at": "1.796538119887E9",
       "keterangan": "Pemakaian 2213, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)"
     },
     {
@@ -2450,7 +2450,7 @@
       "operasional": "Pemakaian 2213, (2465) 6-SWA BOTOL 600ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13453)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796342460752E9",
+      "loaded_at": "1.796538119887E9",
       "keterangan": "Pemakaian 2213, (2465) 6-SWA BOTOL 600ML 24'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13453)"
     },
     {
@@ -2464,7 +2464,7 @@
       "operasional": "Pemakaian 2213, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13172)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796342460752E9",
+      "loaded_at": "1.796538119887E9",
       "keterangan": "Pemakaian 2213, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13172)"
     },
     {
@@ -2478,7 +2478,7 @@
       "operasional": "Pemakaian 2213, (832) 6-FIBER CREME 450 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11821)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796342460752E9",
+      "loaded_at": "1.796538119887E9",
       "keterangan": "Pemakaian 2213, (832) 6-FIBER CREME 450 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11821)"
     },
     {
@@ -2492,7 +2492,7 @@
       "operasional": "Pemakaian 2213, (936) 6-GULA TROPIKANA SLIM CLASIC 160'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11924)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796342460752E9",
+      "loaded_at": "1.796538119887E9",
       "keterangan": "Pemakaian 2213, (936) 6-GULA TROPIKANA SLIM CLASIC 160'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11924)"
     },
     {
@@ -2506,7 +2506,7 @@
       "operasional": "Pemakaian 2213, (933) 6-GULA SACHET (GULAKU STICK), (24) 131 - SUB DAPUR GRESIK, Inventori ID (11921)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796342460752E9",
+      "loaded_at": "1.796538119887E9",
       "keterangan": "Pemakaian 2213, (933) 6-GULA SACHET (GULAKU STICK), (24) 131 - SUB DAPUR GRESIK, Inventori ID (11921)"
     },
     {
@@ -2520,7 +2520,7 @@
       "operasional": "Pemakaian 2213, (2526) 6-TEH SACHET  ( TEA BAG TONG TJIE ), (24) 131 - SUB DAPUR GRESIK, Inventori ID (13514)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796342460752E9",
+      "loaded_at": "1.796538119887E9",
       "keterangan": "Pemakaian 2213, (2526) 6-TEH SACHET  ( TEA BAG TONG TJIE ), (24) 131 - SUB DAPUR GRESIK, Inventori ID (13514)"
     },
     {
@@ -2534,7 +2534,7 @@
       "operasional": "Pemakaian 2213, (2467) 6-SWA GELAS 48'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13455)",
       "nama_sub_penerima": "RS7009530",
       "nama_penerima": "RS7009530",
-      "loaded_at": "1.796342460752E9",
+      "loaded_at": "1.796538119887E9",
       "keterangan": "Pemakaian 2213, (2467) 6-SWA GELAS 48'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13455)"
     },
     {
@@ -2548,7 +2548,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 45 - ID Jurnal Umum Detail 14483 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 45 - ID Jurnal Umum Detail 14483 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2562,7 +2562,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 105 - ID Jurnal Umum Detail 14373 - REKLAS BAHAN CATERING DAPUR 202611",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.79634264609E9",
+      "loaded_at": "1.796538296831E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 105 - ID Jurnal Umum Detail 14373 - REKLAS BAHAN CATERING DAPUR 202611"
     },
     {
@@ -2576,7 +2576,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 13 - ID Jurnal Umum Detail 14473 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 13 - ID Jurnal Umum Detail 14473 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2590,7 +2590,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 14 - ID Jurnal Umum Detail 14474 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 14 - ID Jurnal Umum Detail 14474 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2604,7 +2604,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 16 - ID Jurnal Umum Detail 14475 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 16 - ID Jurnal Umum Detail 14475 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2618,7 +2618,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 54 - ID Jurnal Umum Detail 14476 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 54 - ID Jurnal Umum Detail 14476 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2632,7 +2632,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 56 - ID Jurnal Umum Detail 14477 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 56 - ID Jurnal Umum Detail 14477 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2646,7 +2646,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 33 - ID Jurnal Umum Detail 14478 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 33 - ID Jurnal Umum Detail 14478 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2660,7 +2660,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 50 - ID Jurnal Umum Detail 14479 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 50 - ID Jurnal Umum Detail 14479 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2674,7 +2674,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 49 - ID Jurnal Umum Detail 14480 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 49 - ID Jurnal Umum Detail 14480 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2688,7 +2688,7 @@
       "operasional": "Pemakaian 2237, (2976) 7 BAYMED HANDRUB 500ML, (91) INSTALASI ICU, Inventori ID (75541)",
       "nama_sub_penerima": "anita.puspitarini",
       "nama_penerima": "anita.puspitarini",
-      "loaded_at": "1.796342496774E9",
+      "loaded_at": "1.796538154117E9",
       "keterangan": "Pemakaian 2237, (2976) 7 BAYMED HANDRUB 500ML, (91) INSTALASI ICU, Inventori ID (75541)"
     },
     {
@@ -2702,7 +2702,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 9 - ID Jurnal Umum Detail 14471 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 9 - ID Jurnal Umum Detail 14471 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2716,7 +2716,7 @@
       "operasional": "Pemakaian 2243, (933) 6-GULA SACHET (GULAKU STICK), (30) 125 - CHECK UP GRESIK, Inventori ID (28403)",
       "nama_sub_penerima": "devvy.rachmawati",
       "nama_penerima": "devvy.rachmawati",
-      "loaded_at": "1.796342522053E9",
+      "loaded_at": "1.796538174635E9",
       "keterangan": "Pemakaian 2243, (933) 6-GULA SACHET (GULAKU STICK), (30) 125 - CHECK UP GRESIK, Inventori ID (28403)"
     },
     {
@@ -2730,7 +2730,7 @@
       "operasional": "Pemakaian 2243, (936) 6-GULA TROPIKANA SLIM CLASIC 160'S, (30) 125 - CHECK UP GRESIK, Inventori ID (28406)",
       "nama_sub_penerima": "devvy.rachmawati",
       "nama_penerima": "devvy.rachmawati",
-      "loaded_at": "1.796342522053E9",
+      "loaded_at": "1.796538174635E9",
       "keterangan": "Pemakaian 2243, (936) 6-GULA TROPIKANA SLIM CLASIC 160'S, (30) 125 - CHECK UP GRESIK, Inventori ID (28406)"
     },
     {
@@ -2744,7 +2744,7 @@
       "operasional": "Pemakaian 2243, (2526) 6-TEH SACHET  ( TEA BAG TONG TJIE ), (30) 125 - CHECK UP GRESIK, Inventori ID (29996)",
       "nama_sub_penerima": "devvy.rachmawati",
       "nama_penerima": "devvy.rachmawati",
-      "loaded_at": "1.796342522053E9",
+      "loaded_at": "1.796538174635E9",
       "keterangan": "Pemakaian 2243, (2526) 6-TEH SACHET  ( TEA BAG TONG TJIE ), (30) 125 - CHECK UP GRESIK, Inventori ID (29996)"
     },
     {
@@ -2758,7 +2758,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 99 - ID Jurnal Umum Detail 14481 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 99 - ID Jurnal Umum Detail 14481 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2772,7 +2772,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 98 - ID Jurnal Umum Detail 14482 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 98 - ID Jurnal Umum Detail 14482 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2786,7 +2786,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 48 - ID Jurnal Umum Detail 14484 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 48 - ID Jurnal Umum Detail 14484 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2800,7 +2800,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 17 - ID Jurnal Umum Detail 14485 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 17 - ID Jurnal Umum Detail 14485 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2814,7 +2814,7 @@
       "operasional": "Pemakaian 2230, (2976) 7 BAYMED HANDRUB 500ML, (108) Rekam Medis, Inventori ID (75282)",
       "nama_sub_penerima": "eny.fatmawati",
       "nama_penerima": "eny.fatmawati",
-      "loaded_at": "1.796342486636E9",
+      "loaded_at": "1.796538143807E9",
       "keterangan": "Pemakaian 2230, (2976) 7 BAYMED HANDRUB 500ML, (108) Rekam Medis, Inventori ID (75282)"
     },
     {
@@ -2828,7 +2828,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 61 - ID Jurnal Umum Detail 14486 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 61 - ID Jurnal Umum Detail 14486 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2842,7 +2842,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 103 - ID Jurnal Umum Detail 14487 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 103 - ID Jurnal Umum Detail 14487 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2856,7 +2856,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 15 - ID Jurnal Umum Detail 14470 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 15 - ID Jurnal Umum Detail 14470 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2870,7 +2870,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 20 - ID Jurnal Umum Detail 14488 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 20 - ID Jurnal Umum Detail 14488 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2884,7 +2884,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 7 - ID Jurnal Umum Detail 14468 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 7 - ID Jurnal Umum Detail 14468 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2898,7 +2898,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 105 - ID Jurnal Umum Detail 14489 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 105 - ID Jurnal Umum Detail 14489 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2912,7 +2912,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 8 - ID Jurnal Umum Detail 14469 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 8 - ID Jurnal Umum Detail 14469 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2926,7 +2926,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 105 - ID Jurnal Umum Detail 14408 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342658418E9",
+      "loaded_at": "1.796538296831E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 105 - ID Jurnal Umum Detail 14408 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR"
     },
     {
@@ -2940,7 +2940,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 14 - ID Jurnal Umum Detail 14407 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342658418E9",
+      "loaded_at": "1.796538296831E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 14 - ID Jurnal Umum Detail 14407 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR"
     },
     {
@@ -2954,7 +2954,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 277 - ID Jurnal Umum Detail 14490 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 277 - ID Jurnal Umum Detail 14490 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2968,7 +2968,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 92 - ID Jurnal Umum Detail 14491 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 92 - ID Jurnal Umum Detail 14491 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     },
     {
@@ -2982,7 +2982,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 105 - ID Jurnal Umum Detail 14157 - ACCRUE BIAYA BAHAN MAKAN DAPUR 2026",
       "nama_sub_penerima": "ibnu.chris",
       "nama_penerima": "ibnu.chris",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 105 - ID Jurnal Umum Detail 14157 - ACCRUE BIAYA BAHAN MAKAN DAPUR 2026"
     },
     {
@@ -2996,7 +2996,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 8 - ID Jurnal Umum Detail 14493 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 8 - ID Jurnal Umum Detail 14493 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG"
     },
     {
@@ -3010,7 +3010,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 13 - ID Jurnal Umum Detail 14406 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342658418E9",
+      "loaded_at": "1.796538296831E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 13 - ID Jurnal Umum Detail 14406 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR"
     },
     {
@@ -3024,7 +3024,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 12 - ID Jurnal Umum Detail 14405 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342658418E9",
+      "loaded_at": "1.796538296831E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 12 - ID Jurnal Umum Detail 14405 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR"
     },
     {
@@ -3038,7 +3038,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 15 - ID Jurnal Umum Detail 14494 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 15 - ID Jurnal Umum Detail 14494 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG"
     },
     {
@@ -3052,7 +3052,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 9 - ID Jurnal Umum Detail 14404 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342658418E9",
+      "loaded_at": "1.796538296831E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 9 - ID Jurnal Umum Detail 14404 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR"
     },
     {
@@ -3066,7 +3066,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 8 - ID Jurnal Umum Detail 14403 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342658418E9",
+      "loaded_at": "1.796538296831E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 8 - ID Jurnal Umum Detail 14403 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR"
     },
     {
@@ -3080,7 +3080,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 103 - ID Jurnal Umum Detail 14402 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342658418E9",
+      "loaded_at": "1.796538296831E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 103 - ID Jurnal Umum Detail 14402 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR"
     },
     {
@@ -3094,7 +3094,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 17 - ID Jurnal Umum Detail 14401 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342658418E9",
+      "loaded_at": "1.796538296831E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 17 - ID Jurnal Umum Detail 14401 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR"
     },
     {
@@ -3108,7 +3108,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 98 - ID Jurnal Umum Detail 14400 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342658418E9",
+      "loaded_at": "1.796538296831E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 98 - ID Jurnal Umum Detail 14400 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR"
     },
     {
@@ -3122,7 +3122,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 9 - ID Jurnal Umum Detail 14495 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 9 - ID Jurnal Umum Detail 14495 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG"
     },
     {
@@ -3136,7 +3136,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 12 - ID Jurnal Umum Detail 14496 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 12 - ID Jurnal Umum Detail 14496 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG"
     },
     {
@@ -3150,7 +3150,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 99 - ID Jurnal Umum Detail 14399 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342658418E9",
+      "loaded_at": "1.796538296831E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 99 - ID Jurnal Umum Detail 14399 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR"
     },
     {
@@ -3164,7 +3164,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 61 - ID Jurnal Umum Detail 14398 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342658418E9",
+      "loaded_at": "1.796538296831E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 61 - ID Jurnal Umum Detail 14398 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR"
     },
     {
@@ -3178,7 +3178,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 20 - ID Jurnal Umum Detail 14397 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342658418E9",
+      "loaded_at": "1.796538296831E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 20 - ID Jurnal Umum Detail 14397 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR"
     },
     {
@@ -3192,7 +3192,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 13 - ID Jurnal Umum Detail 14497 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 13 - ID Jurnal Umum Detail 14497 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG"
     },
     {
@@ -3206,7 +3206,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 14 - ID Jurnal Umum Detail 14498 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 14 - ID Jurnal Umum Detail 14498 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG"
     },
     {
@@ -3220,7 +3220,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 54 - ID Jurnal Umum Detail 14499 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 54 - ID Jurnal Umum Detail 14499 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG"
     },
     {
@@ -3234,7 +3234,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 7 - ID Jurnal Umum Detail 14492 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 7 - ID Jurnal Umum Detail 14492 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG"
     },
     {
@@ -3248,7 +3248,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 105 - ID Jurnal Umum Detail 14500 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 105 - ID Jurnal Umum Detail 14500 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG"
     },
     {
@@ -3262,7 +3262,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 277 - ID Jurnal Umum Detail 14501 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 277 - ID Jurnal Umum Detail 14501 - REKLAS ALOKASI BIAYA BAHAN BAKAR LPG"
     },
     {
@@ -3276,7 +3276,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 8 - ID Jurnal Umum Detail 14505 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 8 - ID Jurnal Umum Detail 14505 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA"
     },
     {
@@ -3290,7 +3290,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 15 - ID Jurnal Umum Detail 14506 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 15 - ID Jurnal Umum Detail 14506 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA"
     },
     {
@@ -3304,7 +3304,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 9 - ID Jurnal Umum Detail 14507 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 9 - ID Jurnal Umum Detail 14507 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA"
     },
     {
@@ -3318,7 +3318,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 12 - ID Jurnal Umum Detail 14508 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 12 - ID Jurnal Umum Detail 14508 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA"
     },
     {
@@ -3332,7 +3332,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 13 - ID Jurnal Umum Detail 14509 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 13 - ID Jurnal Umum Detail 14509 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA"
     },
     {
@@ -3346,7 +3346,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 14 - ID Jurnal Umum Detail 14510 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 14 - ID Jurnal Umum Detail 14510 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA"
     },
     {
@@ -3360,7 +3360,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 54 - ID Jurnal Umum Detail 14511 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 54 - ID Jurnal Umum Detail 14511 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA"
     },
     {
@@ -3374,7 +3374,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 7 - ID Jurnal Umum Detail 14504 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 7 - ID Jurnal Umum Detail 14504 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA"
     },
     {
@@ -3388,7 +3388,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 105 - ID Jurnal Umum Detail 14512 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 105 - ID Jurnal Umum Detail 14512 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR KE IRNA"
     },
     {
@@ -3402,7 +3402,7 @@
       "operasional": "Pemakaian 2239, (2144) 6-RINSO 770GR, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18627)",
       "nama_sub_penerima": "tyas.aji",
       "nama_penerima": "tyas.aji",
-      "loaded_at": "1.796342510115E9",
+      "loaded_at": "1.796538164419E9",
       "keterangan": "Pemakaian 2239, (2144) 6-RINSO 770GR, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18627)"
     },
     {
@@ -3416,7 +3416,7 @@
       "operasional": "Pemakaian 2239, (2329) 60633-SIPPOL DISHWASHING CLEANER 5L (SABUN CUCI PIRING), (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18811)",
       "nama_sub_penerima": "tyas.aji",
       "nama_penerima": "tyas.aji",
-      "loaded_at": "1.796342510115E9",
+      "loaded_at": "1.796538164419E9",
       "keterangan": "Pemakaian 2239, (2329) 60633-SIPPOL DISHWASHING CLEANER 5L (SABUN CUCI PIRING), (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18811)"
     },
     {
@@ -3430,7 +3430,7 @@
       "operasional": "Pemakaian 2239, (2353) 63176-SOKLIN PEMBERSIH LANTAI 1600ML, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18836)",
       "nama_sub_penerima": "tyas.aji",
       "nama_penerima": "tyas.aji",
-      "loaded_at": "1.796342510115E9",
+      "loaded_at": "1.796538164419E9",
       "keterangan": "Pemakaian 2239, (2353) 63176-SOKLIN PEMBERSIH LANTAI 1600ML, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18836)"
     },
     {
@@ -3444,7 +3444,7 @@
       "operasional": "Pemakaian 2239, (932) 6-GULA PASIR KEMASAN 1KG, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (17414)",
       "nama_sub_penerima": "tyas.aji",
       "nama_penerima": "tyas.aji",
-      "loaded_at": "1.796342510115E9",
+      "loaded_at": "1.796538164419E9",
       "keterangan": "Pemakaian 2239, (932) 6-GULA PASIR KEMASAN 1KG, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (17414)"
     },
     {
@@ -3458,7 +3458,7 @@
       "operasional": "Pemakaian 2239, (2331) 60632-SIPPOL HANDSOAP 5L, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18813)",
       "nama_sub_penerima": "tyas.aji",
       "nama_penerima": "tyas.aji",
-      "loaded_at": "1.796342510115E9",
+      "loaded_at": "1.796538164419E9",
       "keterangan": "Pemakaian 2239, (2331) 60632-SIPPOL HANDSOAP 5L, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18813)"
     },
     {
@@ -3472,7 +3472,7 @@
       "operasional": "Pemakaian 2240, (2172) 6-SABUN CAIR LIFEBOY 800 G, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18655)",
       "nama_sub_penerima": "tyas.aji",
       "nama_penerima": "tyas.aji",
-      "loaded_at": "1.796342510115E9",
+      "loaded_at": "1.796538164419E9",
       "keterangan": "Pemakaian 2240, (2172) 6-SABUN CAIR LIFEBOY 800 G, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (18655)"
     },
     {
@@ -3486,7 +3486,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 33 - ID Jurnal Umum Detail 14396 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342658418E9",
+      "loaded_at": "1.796538296831E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 33 - ID Jurnal Umum Detail 14396 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR"
     },
     {
@@ -3500,7 +3500,7 @@
       "operasional": "Pemakaian 2244, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (148) RONTGEN, Inventori ID (76555)",
       "nama_sub_penerima": "winda.wulandari",
       "nama_penerima": "winda.wulandari",
-      "loaded_at": "1.796342522053E9",
+      "loaded_at": "1.796538174635E9",
       "keterangan": "Pemakaian 2244, (2184) 6-SABUN SUNLIGHT NIPIS 755ML, (148) RONTGEN, Inventori ID (76555)"
     },
     {
@@ -3514,7 +3514,7 @@
       "operasional": "Pemakaian 2244, (2976) 7 BAYMED HANDRUB 500ML, (148) RONTGEN, Inventori ID (75687)",
       "nama_sub_penerima": "winda.wulandari",
       "nama_penerima": "winda.wulandari",
-      "loaded_at": "1.796342522053E9",
+      "loaded_at": "1.796538174635E9",
       "keterangan": "Pemakaian 2244, (2976) 7 BAYMED HANDRUB 500ML, (148) RONTGEN, Inventori ID (75687)"
     },
     {
@@ -3528,7 +3528,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 50 - ID Jurnal Umum Detail 14395 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342658418E9",
+      "loaded_at": "1.796538296831E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 50 - ID Jurnal Umum Detail 14395 - REKLAS ALOKASI BIAYA BAHAN MAKAN DAPUR"
     },
     {
@@ -3542,7 +3542,7 @@
       "operasional": "Jurnal Umum V3 - ID Sub Unit 12 - ID Jurnal Umum Detail 14472 - REKLAS ALOKASI BIAYA BAHAN CUCIAN",
       "nama_sub_penerima": "dya.putri",
       "nama_penerima": "LAIN-LAIN",
-      "loaded_at": "1.796342669168E9",
+      "loaded_at": "1.796538307641E9",
       "keterangan": "Jurnal Umum V3 - ID Sub Unit 12 - ID Jurnal Umum Detail 14472 - REKLAS ALOKASI BIAYA BAHAN CUCIAN"
     }
   ]
