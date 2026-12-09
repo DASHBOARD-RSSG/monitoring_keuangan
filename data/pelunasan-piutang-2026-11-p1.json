@@ -1,7 +1,7 @@
 {
   "bulan": "2026-11",
   "bagian": 1,
-  "generated_at": "2026-12-08T01:30:16.068Z",
+  "generated_at": "2026-12-09T01:08:16.056Z",
   "pelunasan_detail": [
     {
       "id_sub_transaksi": "9682006",
@@ -118,7 +118,7 @@
       "operasional": null,
       "nama_sub_penerima": "BPJS - INACBGS",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.796538307641E9"
+      "loaded_at": "1.796692587811E9"
     },
     {
       "id_sub_transaksi": "10491516",
@@ -131,7 +131,7 @@
       "operasional": null,
       "nama_sub_penerima": "BPJS - INACBGS",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.796538307641E9"
+      "loaded_at": "1.796692587811E9"
     },
     {
       "id_sub_transaksi": "10491737",
@@ -144,7 +144,7 @@
       "operasional": null,
       "nama_sub_penerima": "BPJS - INACBGS",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.796538307641E9"
+      "loaded_at": "1.796692587811E9"
     }
   ]
 }
