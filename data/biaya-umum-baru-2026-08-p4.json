@@ -1,7 +1,7 @@
 {
   "bulan": "2026-08",
   "bagian": 4,
-  "generated_at": "2026-12-21T07:44:38.684Z",
+  "generated_at": "2026-12-22T03:19:56.759Z",
   "biaya_umum_baru_detail": [
     {
       "id_sub_transaksi": "6554434",
@@ -18,7 +18,7 @@
       "kredit": "0.0",
       "Total": "354074.61",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6554434",
@@ -120,7 +120,7 @@
       "kredit": "0.0",
       "Total": "965987.55",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6554432",
@@ -137,24 +137,7 @@
       "kredit": "0.0",
       "Total": "965987.55",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
-    },
-    {
-      "id_sub_transaksi": "6554431",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9202] Poli Gigi Bedah Mulut",
-      "nama_cc": "Non CC",
-      "nama_penerima": "LAIN-LAIN",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 19 - ID Jurnal Umum Detail 9229 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 POLI SPESIALIS BEDAH MULUT",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "391855.95",
-      "kredit": "0.0",
-      "Total": "391855.95",
-      "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554431",
@@ -189,6 +172,23 @@
       "Total": "391855.95",
       "Segment": null,
       "loaded_at": "1.791729390921E9"
+    },
+    {
+      "id_sub_transaksi": "6554431",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9202] Poli Gigi Bedah Mulut",
+      "nama_cc": "Non CC",
+      "nama_penerima": "LAIN-LAIN",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 19 - ID Jurnal Umum Detail 9229 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 POLI SPESIALIS BEDAH MULUT",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "391855.95",
+      "kredit": "0.0",
+      "Total": "391855.95",
+      "Segment": null,
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6554430",
@@ -273,7 +273,7 @@
       "kredit": "0.0",
       "Total": "1072346.55",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6554429",
@@ -290,7 +290,7 @@
       "kredit": "0.0",
       "Total": "1072346.55",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6554428",
@@ -307,24 +307,7 @@
       "kredit": "0.0",
       "Total": "784707.93",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
-    },
-    {
-      "id_sub_transaksi": "6553343",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "SASTYA ALFIN NANDA",
-      "nama_sub_penerima": "UMUM",
-      "operasional": "Diskon Penjualan 720384",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "20800.0",
-      "kredit": "0.0",
-      "Total": "20800.0",
-      "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6553343",
@@ -361,6 +344,23 @@
       "loaded_at": "1.791729390921E9"
     },
     {
+      "id_sub_transaksi": "6553343",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "SASTYA ALFIN NANDA",
+      "nama_sub_penerima": "UMUM",
+      "operasional": "Diskon Penjualan 720384",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "20800.0",
+      "kredit": "0.0",
+      "Total": "20800.0",
+      "Segment": null,
+      "loaded_at": "1.791725915474E9"
+    },
+    {
       "id_sub_transaksi": "6553348",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9220] MCU",
@@ -392,7 +392,7 @@
       "kredit": "0.0",
       "Total": "11000.0",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6553348",
@@ -409,24 +409,7 @@
       "kredit": "0.0",
       "Total": "11000.0",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
-    },
-    {
-      "id_sub_transaksi": "6553356",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "SASTYA ALFIN NANDA",
-      "nama_sub_penerima": "UMUM",
-      "operasional": "Diskon Penjualan 720388",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "15000.0",
-      "kredit": "0.0",
-      "Total": "15000.0",
-      "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6553356",
@@ -463,21 +446,21 @@
       "loaded_at": "1.791729390921E9"
     },
     {
-      "id_sub_transaksi": "6553971",
+      "id_sub_transaksi": "6553356",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MACHBUB",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Penjualan 720363",
+      "nama_penerima": "SASTYA ALFIN NANDA",
+      "nama_sub_penerima": "UMUM",
+      "operasional": "Diskon Penjualan 720388",
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "20800.0",
+      "debet": "15000.0",
       "kredit": "0.0",
-      "Total": "20800.0",
+      "Total": "15000.0",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6553971",
@@ -512,6 +495,40 @@
       "Total": "20800.0",
       "Segment": null,
       "loaded_at": "1.791725915474E9"
+    },
+    {
+      "id_sub_transaksi": "6553971",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MACHBUB",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "operasional": "Diskon Penjualan 720363",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "20800.0",
+      "kredit": "0.0",
+      "Total": "20800.0",
+      "Segment": null,
+      "loaded_at": "1.791729390921E9"
+    },
+    {
+      "id_sub_transaksi": "6553981",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MACHBUB",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "operasional": "Diskon Penjualan 720365",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "21000.0",
+      "kredit": "0.0",
+      "Total": "21000.0",
+      "Segment": null,
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6553981",
@@ -548,19 +565,36 @@
       "loaded_at": "1.791725915474E9"
     },
     {
-      "id_sub_transaksi": "6553981",
+      "id_sub_transaksi": "6553986",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
       "nama_penerima": "MACHBUB",
       "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Penjualan 720365",
+      "operasional": "Diskon Penjualan 720366",
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "21000.0",
+      "debet": "20800.0",
       "kredit": "0.0",
-      "Total": "21000.0",
+      "Total": "20800.0",
+      "Segment": null,
+      "loaded_at": "1.791725915474E9"
+    },
+    {
+      "id_sub_transaksi": "6553986",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MACHBUB",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "operasional": "Diskon Penjualan 720366",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "20800.0",
+      "kredit": "0.0",
+      "Total": "20800.0",
       "Segment": null,
       "loaded_at": "1.791729390921E9"
     },
@@ -582,40 +616,6 @@
       "loaded_at": "1.791725560251E9"
     },
     {
-      "id_sub_transaksi": "6553986",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MACHBUB",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Penjualan 720366",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "20800.0",
-      "kredit": "0.0",
-      "Total": "20800.0",
-      "Segment": null,
-      "loaded_at": "1.791725915474E9"
-    },
-    {
-      "id_sub_transaksi": "6553986",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MACHBUB",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Penjualan 720366",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "20800.0",
-      "kredit": "0.0",
-      "Total": "20800.0",
-      "Segment": null,
-      "loaded_at": "1.791729390921E9"
-    },
-    {
       "id_sub_transaksi": "6553991",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9220] MCU",
@@ -647,7 +647,7 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6553991",
@@ -663,6 +663,23 @@
       "debet": "5000.0",
       "kredit": "0.0",
       "Total": "5000.0",
+      "Segment": null,
+      "loaded_at": "1.791725915474E9"
+    },
+    {
+      "id_sub_transaksi": "6553999",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MACHBUB",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "operasional": "Diskon Penjualan 720371",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "15000.0",
+      "kredit": "0.0",
+      "Total": "15000.0",
       "Segment": null,
       "loaded_at": "1.791725560251E9"
     },
@@ -682,23 +699,6 @@
       "Total": "15000.0",
       "Segment": null,
       "loaded_at": "1.791729390921E9"
-    },
-    {
-      "id_sub_transaksi": "6553999",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MACHBUB",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Penjualan 720371",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "15000.0",
-      "kredit": "0.0",
-      "Total": "15000.0",
-      "Segment": null,
-      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6553999",
@@ -732,7 +732,7 @@
       "kredit": "0.0",
       "Total": "11000.0",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6554002",
@@ -749,7 +749,7 @@
       "kredit": "0.0",
       "Total": "11000.0",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554002",
@@ -834,23 +834,6 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
-    },
-    {
-      "id_sub_transaksi": "6554008",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MACHBUB",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Penjualan 720374",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11600.0",
-      "kredit": "0.0",
-      "Total": "11600.0",
-      "Segment": null,
       "loaded_at": "1.791729390921E9"
     },
     {
@@ -871,6 +854,23 @@
       "loaded_at": "1.791725560251E9"
     },
     {
+      "id_sub_transaksi": "6554008",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MACHBUB",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "operasional": "Diskon Penjualan 720374",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11600.0",
+      "kredit": "0.0",
+      "Total": "11600.0",
+      "Segment": null,
+      "loaded_at": "1.791725915474E9"
+    },
+    {
       "id_sub_transaksi": "6554018",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9220] MCU",
@@ -936,39 +936,56 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
+      "loaded_at": "1.791725915474E9"
+    },
+    {
+      "id_sub_transaksi": "6554473",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "HARIS GUNAWAN",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "operasional": "Diskon Penjualan 720001",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "5000.0",
+      "kredit": "0.0",
+      "Total": "5000.0",
+      "Segment": null,
+      "loaded_at": "1.791725560251E9"
+    },
+    {
+      "id_sub_transaksi": "6554473",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "HARIS GUNAWAN",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "operasional": "Diskon Penjualan 720001",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "5000.0",
+      "kredit": "0.0",
+      "Total": "5000.0",
+      "Segment": null,
       "loaded_at": "1.791729390921E9"
     },
     {
-      "id_sub_transaksi": "6554473",
+      "id_sub_transaksi": "6554476",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
       "nama_penerima": "HARIS GUNAWAN",
       "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Penjualan 720001",
+      "operasional": "Diskon Penjualan 720002",
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "5000.0",
+      "debet": "15000.0",
       "kredit": "0.0",
-      "Total": "5000.0",
-      "Segment": null,
-      "loaded_at": "1.791725560251E9"
-    },
-    {
-      "id_sub_transaksi": "6554473",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "HARIS GUNAWAN",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Penjualan 720001",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "5000.0",
-      "kredit": "0.0",
-      "Total": "5000.0",
+      "Total": "15000.0",
       "Segment": null,
       "loaded_at": "1.791725915474E9"
     },
@@ -988,23 +1005,6 @@
       "Total": "15000.0",
       "Segment": null,
       "loaded_at": "1.791725560251E9"
-    },
-    {
-      "id_sub_transaksi": "6554476",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "HARIS GUNAWAN",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Penjualan 720002",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "15000.0",
-      "kredit": "0.0",
-      "Total": "15000.0",
-      "Segment": null,
-      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554476",
@@ -1038,7 +1038,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554428",
@@ -1055,24 +1055,7 @@
       "kredit": "0.0",
       "Total": "784707.93",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
-    },
-    {
-      "id_sub_transaksi": "6554479",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "HARIS GUNAWAN",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Penjualan 720003",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11600.0",
-      "kredit": "0.0",
-      "Total": "11600.0",
-      "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6554479",
@@ -1092,21 +1075,21 @@
       "loaded_at": "1.791729390921E9"
     },
     {
-      "id_sub_transaksi": "6554487",
+      "id_sub_transaksi": "6554479",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
       "nama_penerima": "HARIS GUNAWAN",
       "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Penjualan 720005",
+      "operasional": "Diskon Penjualan 720003",
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "21000.0",
+      "debet": "11600.0",
       "kredit": "0.0",
-      "Total": "21000.0",
+      "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6554487",
@@ -1139,6 +1122,40 @@
       "debet": "21000.0",
       "kredit": "0.0",
       "Total": "21000.0",
+      "Segment": null,
+      "loaded_at": "1.791729390921E9"
+    },
+    {
+      "id_sub_transaksi": "6554487",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "HARIS GUNAWAN",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "operasional": "Diskon Penjualan 720005",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "21000.0",
+      "kredit": "0.0",
+      "Total": "21000.0",
+      "Segment": null,
+      "loaded_at": "1.791725915474E9"
+    },
+    {
+      "id_sub_transaksi": "6554492",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "HARIS GUNAWAN",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "operasional": "Diskon Penjualan 720006",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "6000.0",
+      "kredit": "0.0",
+      "Total": "6000.0",
       "Segment": null,
       "loaded_at": "1.791729390921E9"
     },
@@ -1174,23 +1191,6 @@
       "kredit": "0.0",
       "Total": "6000.0",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
-    },
-    {
-      "id_sub_transaksi": "6554492",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "HARIS GUNAWAN",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Penjualan 720006",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "6000.0",
-      "kredit": "0.0",
-      "Total": "6000.0",
-      "Segment": null,
       "loaded_at": "1.791725915474E9"
     },
     {
@@ -1208,7 +1208,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554495",
@@ -1242,6 +1242,40 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
+      "loaded_at": "1.791729390921E9"
+    },
+    {
+      "id_sub_transaksi": "6554503",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "HARIS GUNAWAN",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "operasional": "Diskon Penjualan 720009",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "20800.0",
+      "kredit": "0.0",
+      "Total": "20800.0",
+      "Segment": null,
+      "loaded_at": "1.791729390921E9"
+    },
+    {
+      "id_sub_transaksi": "6554503",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "HARIS GUNAWAN",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "operasional": "Diskon Penjualan 720009",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "20800.0",
+      "kredit": "0.0",
+      "Total": "20800.0",
+      "Segment": null,
       "loaded_at": "1.791725915474E9"
     },
     {
@@ -1260,40 +1294,6 @@
       "Total": "20800.0",
       "Segment": null,
       "loaded_at": "1.791725560251E9"
-    },
-    {
-      "id_sub_transaksi": "6554503",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "HARIS GUNAWAN",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Penjualan 720009",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "20800.0",
-      "kredit": "0.0",
-      "Total": "20800.0",
-      "Segment": null,
-      "loaded_at": "1.791725915474E9"
-    },
-    {
-      "id_sub_transaksi": "6554503",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "HARIS GUNAWAN",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Penjualan 720009",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "20800.0",
-      "kredit": "0.0",
-      "Total": "20800.0",
-      "Segment": null,
-      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6554508",
@@ -1327,7 +1327,7 @@
       "kredit": "0.0",
       "Total": "11000.0",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554508",
@@ -1343,6 +1343,23 @@
       "debet": "11000.0",
       "kredit": "0.0",
       "Total": "11000.0",
+      "Segment": null,
+      "loaded_at": "1.791729390921E9"
+    },
+    {
+      "id_sub_transaksi": "6554511",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "HARIS GUNAWAN",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "operasional": "Diskon Penjualan 720013",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "20800.0",
+      "kredit": "0.0",
+      "Total": "20800.0",
       "Segment": null,
       "loaded_at": "1.791725915474E9"
     },
@@ -1378,41 +1395,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
-    },
-    {
-      "id_sub_transaksi": "6554511",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "HARIS GUNAWAN",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Penjualan 720013",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "20800.0",
-      "kredit": "0.0",
-      "Total": "20800.0",
-      "Segment": null,
       "loaded_at": "1.791729390921E9"
-    },
-    {
-      "id_sub_transaksi": "6560826",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "meyta.riniastuti",
-      "nama_sub_penerima": "meyta.riniastuti",
-      "operasional": "Adjustment Turun 5782, (4323) 77754-Kertas ECG Bionet 215x25 Cardio 7 2000, (15) 125 - CHECK UP GRESIK, Inventori ID (79918) Biaya (5.8.3)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.8.3",
-      "Nama_COA": "COA 5.8.3",
-      "debet": "873291.72",
-      "kredit": "0.0",
-      "Total": "873291.72",
-      "Segment": null,
-      "loaded_at": "1.791725925567E9"
     },
     {
       "id_sub_transaksi": "6560826",
@@ -1449,6 +1432,23 @@
       "loaded_at": "1.791725570343E9"
     },
     {
+      "id_sub_transaksi": "6560826",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "meyta.riniastuti",
+      "nama_sub_penerima": "meyta.riniastuti",
+      "operasional": "Adjustment Turun 5782, (4323) 77754-Kertas ECG Bionet 215x25 Cardio 7 2000, (15) 125 - CHECK UP GRESIK, Inventori ID (79918) Biaya (5.8.3)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.8.3",
+      "Nama_COA": "COA 5.8.3",
+      "debet": "873291.72",
+      "kredit": "0.0",
+      "Total": "873291.72",
+      "Segment": null,
+      "loaded_at": "1.791725925567E9"
+    },
+    {
       "id_sub_transaksi": "6560830",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9220] MCU",
@@ -1463,7 +1463,7 @@
       "kredit": "0.0",
       "Total": "271950.0",
       "Segment": null,
-      "loaded_at": "1.791725570343E9"
+      "loaded_at": "1.791725925567E9"
     },
     {
       "id_sub_transaksi": "6560830",
@@ -1497,7 +1497,24 @@
       "kredit": "0.0",
       "Total": "271950.0",
       "Segment": null,
-      "loaded_at": "1.791725925567E9"
+      "loaded_at": "1.791725570343E9"
+    },
+    {
+      "id_sub_transaksi": "6560832",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "meyta.riniastuti",
+      "nama_sub_penerima": "meyta.riniastuti",
+      "operasional": "Adjustment Turun 5782, (4324) 72119-Mouthpiece 100's, (15) 125 - CHECK UP GRESIK, Inventori ID (79919) Biaya (5.8.3)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.8.3",
+      "Nama_COA": "COA 5.8.3",
+      "debet": "3146000.0",
+      "kredit": "0.0",
+      "Total": "3146000.0",
+      "Segment": null,
+      "loaded_at": "1.791725570343E9"
     },
     {
       "id_sub_transaksi": "6560832",
@@ -1532,23 +1549,6 @@
       "Total": "3146000.0",
       "Segment": null,
       "loaded_at": "1.791725925567E9"
-    },
-    {
-      "id_sub_transaksi": "6560832",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "meyta.riniastuti",
-      "nama_sub_penerima": "meyta.riniastuti",
-      "operasional": "Adjustment Turun 5782, (4324) 72119-Mouthpiece 100's, (15) 125 - CHECK UP GRESIK, Inventori ID (79919) Biaya (5.8.3)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.8.3",
-      "Nama_COA": "COA 5.8.3",
-      "debet": "3146000.0",
-      "kredit": "0.0",
-      "Total": "3146000.0",
-      "Segment": null,
-      "loaded_at": "1.791725570343E9"
     },
     {
       "id_sub_transaksi": "6554428",
@@ -1582,23 +1582,6 @@
       "kredit": "0.0",
       "Total": "616411.99",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
-    },
-    {
-      "id_sub_transaksi": "6554427",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9195] Poli Spesialis Obgyn",
-      "nama_cc": "Non CC",
-      "nama_penerima": "LAIN-LAIN",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 21 - ID Jurnal Umum Detail 9225 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 SPESIALIS OBGYN",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "616411.99",
-      "kredit": "0.0",
-      "Total": "616411.99",
-      "Segment": null,
       "loaded_at": "1.791725915474E9"
     },
     {
@@ -1616,6 +1599,23 @@
       "kredit": "0.0",
       "Total": "616411.99",
       "Segment": null,
+      "loaded_at": "1.791729390921E9"
+    },
+    {
+      "id_sub_transaksi": "6554427",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9195] Poli Spesialis Obgyn",
+      "nama_cc": "Non CC",
+      "nama_penerima": "LAIN-LAIN",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 21 - ID Jurnal Umum Detail 9225 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 SPESIALIS OBGYN",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "616411.99",
+      "kredit": "0.0",
+      "Total": "616411.99",
+      "Segment": null,
       "loaded_at": "1.791725560251E9"
     },
     {
@@ -1684,23 +1684,6 @@
       "kredit": "0.0",
       "Total": "7022641.55",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
-    },
-    {
-      "id_sub_transaksi": "6554425",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9184] Hemodialisis",
-      "nama_cc": "Non CC",
-      "nama_penerima": "LAIN-LAIN",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 48 - ID Jurnal Umum Detail 9223 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 HEMODIALISA",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "7022641.55",
-      "kredit": "0.0",
-      "Total": "7022641.55",
-      "Segment": null,
       "loaded_at": "1.791725915474E9"
     },
     {
@@ -1721,21 +1704,21 @@
       "loaded_at": "1.791725560251E9"
     },
     {
-      "id_sub_transaksi": "6554424",
+      "id_sub_transaksi": "6554425",
       "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9183] ENDOSKOPI",
+      "nama_sub_unit": "[9184] Hemodialisis",
       "nama_cc": "Non CC",
       "nama_penerima": "LAIN-LAIN",
       "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 98 - ID Jurnal Umum Detail 9222 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 ENDOSKOPI",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 48 - ID Jurnal Umum Detail 9223 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 HEMODIALISA",
       "keterangan": "Jurnal Umum",
       "coa_code": "5.1.6",
       "Nama_COA": "COA 5.1.6",
-      "debet": "912027.73",
+      "debet": "7022641.55",
       "kredit": "0.0",
-      "Total": "912027.73",
+      "Total": "7022641.55",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6554424",
@@ -1769,7 +1752,41 @@
       "kredit": "0.0",
       "Total": "912027.73",
       "Segment": null,
+      "loaded_at": "1.791725560251E9"
+    },
+    {
+      "id_sub_transaksi": "6554424",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9183] ENDOSKOPI",
+      "nama_cc": "Non CC",
+      "nama_penerima": "LAIN-LAIN",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 98 - ID Jurnal Umum Detail 9222 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 ENDOSKOPI",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "912027.73",
+      "kredit": "0.0",
+      "Total": "912027.73",
+      "Segment": null,
       "loaded_at": "1.791729390921E9"
+    },
+    {
+      "id_sub_transaksi": "6554423",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9180] Poli Paru",
+      "nama_cc": "Non CC",
+      "nama_penerima": "LAIN-LAIN",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 32 - ID Jurnal Umum Detail 9221 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 SPESIALIS PARU",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "911869.12",
+      "kredit": "0.0",
+      "Total": "911869.12",
+      "Segment": null,
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554423",
@@ -1806,40 +1823,6 @@
       "loaded_at": "1.791729390921E9"
     },
     {
-      "id_sub_transaksi": "6554423",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9180] Poli Paru",
-      "nama_cc": "Non CC",
-      "nama_penerima": "LAIN-LAIN",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 32 - ID Jurnal Umum Detail 9221 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 SPESIALIS PARU",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "911869.12",
-      "kredit": "0.0",
-      "Total": "911869.12",
-      "Segment": null,
-      "loaded_at": "1.791725915474E9"
-    },
-    {
-      "id_sub_transaksi": "6554422",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9178] Poli Kulit & Kelamin",
-      "nama_cc": "Non CC",
-      "nama_penerima": "LAIN-LAIN",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 27 - ID Jurnal Umum Detail 9220 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 SPESIALIS KULIT DAN KELAMIN",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "597737.07",
-      "kredit": "0.0",
-      "Total": "597737.07",
-      "Segment": null,
-      "loaded_at": "1.791725560251E9"
-    },
-    {
       "id_sub_transaksi": "6554422",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9178] Poli Kulit & Kelamin",
@@ -1874,6 +1857,23 @@
       "loaded_at": "1.791725915474E9"
     },
     {
+      "id_sub_transaksi": "6554422",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9178] Poli Kulit & Kelamin",
+      "nama_cc": "Non CC",
+      "nama_penerima": "LAIN-LAIN",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 27 - ID Jurnal Umum Detail 9220 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 SPESIALIS KULIT DAN KELAMIN",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "597737.07",
+      "kredit": "0.0",
+      "Total": "597737.07",
+      "Segment": null,
+      "loaded_at": "1.791725560251E9"
+    },
+    {
       "id_sub_transaksi": "6554421",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9176] Poli Neurologi",
@@ -1888,7 +1888,7 @@
       "kredit": "0.0",
       "Total": "1118482.22",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554421",
@@ -1922,7 +1922,7 @@
       "kredit": "0.0",
       "Total": "1118482.22",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6554420",
@@ -1956,7 +1956,7 @@
       "kredit": "0.0",
       "Total": "1721107.06",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554420",
@@ -1973,7 +1973,7 @@
       "kredit": "0.0",
       "Total": "1721107.06",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6554419",
@@ -1990,7 +1990,7 @@
       "kredit": "0.0",
       "Total": "1106871.39",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554419",
@@ -2023,23 +2023,6 @@
       "debet": "1106871.39",
       "kredit": "0.0",
       "Total": "1106871.39",
-      "Segment": null,
-      "loaded_at": "1.791725915474E9"
-    },
-    {
-      "id_sub_transaksi": "6554418",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9173] Poli Mata",
-      "nama_cc": "Non CC",
-      "nama_penerima": "LAIN-LAIN",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 25 - ID Jurnal Umum Detail 9216 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 SPESIALIS MATA",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "1475096.11",
-      "kredit": "0.0",
-      "Total": "1475096.11",
       "Segment": null,
       "loaded_at": "1.791725560251E9"
     },
@@ -2059,6 +2042,23 @@
       "Total": "1475096.11",
       "Segment": null,
       "loaded_at": "1.791725915474E9"
+    },
+    {
+      "id_sub_transaksi": "6554418",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9173] Poli Mata",
+      "nama_cc": "Non CC",
+      "nama_penerima": "LAIN-LAIN",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 25 - ID Jurnal Umum Detail 9216 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 SPESIALIS MATA",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "1475096.11",
+      "kredit": "0.0",
+      "Total": "1475096.11",
+      "Segment": null,
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6554418",
@@ -2092,7 +2092,7 @@
       "kredit": "0.0",
       "Total": "3113285.45",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6554417",
@@ -2109,7 +2109,7 @@
       "kredit": "0.0",
       "Total": "3113285.45",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6659307",
@@ -2143,7 +2143,7 @@
       "kredit": "0.0",
       "Total": "1320000.0",
       "Segment": null,
-      "loaded_at": "1.791726011644E9"
+      "loaded_at": "1.791725657067E9"
     },
     {
       "id_sub_transaksi": "6659307",
@@ -2160,7 +2160,7 @@
       "kredit": "0.0",
       "Total": "1320000.0",
       "Segment": null,
-      "loaded_at": "1.791725657067E9"
+      "loaded_at": "1.791726011644E9"
     },
     {
       "id_sub_transaksi": "6554417",
@@ -2177,7 +2177,7 @@
       "kredit": "0.0",
       "Total": "3113285.45",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6553314",
@@ -2296,23 +2296,6 @@
       "kredit": "0.0",
       "Total": "5463347.62",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
-    },
-    {
-      "id_sub_transaksi": "6554415",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9154] RUANG PERAWATAN PAVILYUN 1",
-      "nama_cc": "Non CC",
-      "nama_penerima": "LAIN-LAIN",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 12 - ID Jurnal Umum Detail 9213 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 RUANG RAWAT INAP PAVILIUN I ",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "5463347.62",
-      "kredit": "0.0",
-      "Total": "5463347.62",
-      "Segment": null,
       "loaded_at": "1.791729390921E9"
     },
     {
@@ -2330,22 +2313,22 @@
       "kredit": "0.0",
       "Total": "5463347.62",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
-      "id_sub_transaksi": "6554414",
+      "id_sub_transaksi": "6554415",
       "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9149] RUANG PERAWATAN STANDAR",
+      "nama_sub_unit": "[9154] RUANG PERAWATAN PAVILYUN 1",
       "nama_cc": "Non CC",
       "nama_penerima": "LAIN-LAIN",
       "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 11 - ID Jurnal Umum Detail 9212 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 RUANG PERAWATAN STANDAR",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 12 - ID Jurnal Umum Detail 9213 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 RUANG RAWAT INAP PAVILIUN I ",
       "keterangan": "Jurnal Umum",
       "coa_code": "5.1.6",
       "Nama_COA": "COA 5.1.6",
-      "debet": "1847909.84",
+      "debet": "5463347.62",
       "kredit": "0.0",
-      "Total": "1847909.84",
+      "Total": "5463347.62",
       "Segment": null,
       "loaded_at": "1.791725915474E9"
     },
@@ -2384,21 +2367,21 @@
       "loaded_at": "1.791729390921E9"
     },
     {
-      "id_sub_transaksi": "6554413",
+      "id_sub_transaksi": "6554414",
       "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9148] RUANG LABORATORIUM KATHERISASI-CATHLAB",
+      "nama_sub_unit": "[9149] RUANG PERAWATAN STANDAR",
       "nama_cc": "Non CC",
       "nama_penerima": "LAIN-LAIN",
       "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 55 - ID Jurnal Umum Detail 9211 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 RUANG LABORATORIUM KATHERISASI (CATHLAB)",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 11 - ID Jurnal Umum Detail 9212 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 RUANG PERAWATAN STANDAR",
       "keterangan": "Jurnal Umum",
       "coa_code": "5.1.6",
       "Nama_COA": "COA 5.1.6",
-      "debet": "2186317.41",
+      "debet": "1847909.84",
       "kredit": "0.0",
-      "Total": "2186317.41",
+      "Total": "1847909.84",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554413",
@@ -2431,6 +2414,40 @@
       "debet": "2186317.41",
       "kredit": "0.0",
       "Total": "2186317.41",
+      "Segment": null,
+      "loaded_at": "1.791725915474E9"
+    },
+    {
+      "id_sub_transaksi": "6554413",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9148] RUANG LABORATORIUM KATHERISASI-CATHLAB",
+      "nama_cc": "Non CC",
+      "nama_penerima": "LAIN-LAIN",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 55 - ID Jurnal Umum Detail 9211 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 RUANG LABORATORIUM KATHERISASI (CATHLAB)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "2186317.41",
+      "kredit": "0.0",
+      "Total": "2186317.41",
+      "Segment": null,
+      "loaded_at": "1.791729390921E9"
+    },
+    {
+      "id_sub_transaksi": "6554412",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9147] RUANG PERAWATAN NEONATAL",
+      "nama_cc": "Non CC",
+      "nama_penerima": "LAIN-LAIN",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 16 - ID Jurnal Umum Detail 9210 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 RUANG NEONATAL, NICU    ",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "2096527.53",
+      "kredit": "0.0",
+      "Total": "2096527.53",
       "Segment": null,
       "loaded_at": "1.791725915474E9"
     },
@@ -2469,21 +2486,21 @@
       "loaded_at": "1.791725560251E9"
     },
     {
-      "id_sub_transaksi": "6554412",
+      "id_sub_transaksi": "6554516",
       "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9147] RUANG PERAWATAN NEONATAL",
-      "nama_cc": "Non CC",
-      "nama_penerima": "LAIN-LAIN",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 16 - ID Jurnal Umum Detail 9210 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 RUANG NEONATAL, NICU    ",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "123 - RADIOLOGI GRESIK",
+      "nama_penerima": "HARIS GUNAWAN",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "operasional": "Diskon Penjualan 720014",
       "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "2096527.53",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "37000.0",
       "kredit": "0.0",
-      "Total": "2096527.53",
+      "Total": "37000.0",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6554516",
@@ -2501,23 +2518,6 @@
       "Total": "37000.0",
       "Segment": null,
       "loaded_at": "1.791729390921E9"
-    },
-    {
-      "id_sub_transaksi": "6554516",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "123 - RADIOLOGI GRESIK",
-      "nama_penerima": "HARIS GUNAWAN",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Penjualan 720014",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "37000.0",
-      "kredit": "0.0",
-      "Total": "37000.0",
-      "Segment": null,
-      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6554516",
@@ -2619,7 +2619,7 @@
       "kredit": "0.0",
       "Total": "6930594.11",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6554410",
@@ -2636,7 +2636,7 @@
       "kredit": "0.0",
       "Total": "6930594.11",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554409",
@@ -2653,7 +2653,7 @@
       "kredit": "0.0",
       "Total": "9489475.32",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554409",
@@ -2687,7 +2687,7 @@
       "kredit": "0.0",
       "Total": "9489475.32",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6554408",
@@ -2772,24 +2772,7 @@
       "kredit": "0.0",
       "Total": "37000.0",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
-    },
-    {
-      "id_sub_transaksi": "6554406",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9140] INSTALASI RAWAT INAP",
-      "nama_cc": "Non CC",
-      "nama_penerima": "LAIN-LAIN",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 6 - ID Jurnal Umum Detail 9204 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 INSTALASI RAWAT INAP",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "2645383.59",
-      "kredit": "0.0",
-      "Total": "2645383.59",
-      "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6554406",
@@ -2826,6 +2809,23 @@
       "loaded_at": "1.791729390921E9"
     },
     {
+      "id_sub_transaksi": "6554406",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9140] INSTALASI RAWAT INAP",
+      "nama_cc": "Non CC",
+      "nama_penerima": "LAIN-LAIN",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 6 - ID Jurnal Umum Detail 9204 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 INSTALASI RAWAT INAP",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "2645383.59",
+      "kredit": "0.0",
+      "Total": "2645383.59",
+      "Segment": null,
+      "loaded_at": "1.791725915474E9"
+    },
+    {
       "id_sub_transaksi": "6554405",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9130] FARMASI RAWAT INAP",
@@ -2840,7 +2840,7 @@
       "kredit": "0.0",
       "Total": "1.004114247E7",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554405",
@@ -2873,6 +2873,23 @@
       "debet": "1.004114247E7",
       "kredit": "0.0",
       "Total": "1.004114247E7",
+      "Segment": null,
+      "loaded_at": "1.791725560251E9"
+    },
+    {
+      "id_sub_transaksi": "6554404",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9124] CSSD",
+      "nama_cc": "Non CC",
+      "nama_penerima": "LAIN-LAIN",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 52 - ID Jurnal Umum Detail 9202 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 CSSD",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "2287065.84",
+      "kredit": "0.0",
+      "Total": "2287065.84",
       "Segment": null,
       "loaded_at": "1.791725915474E9"
     },
@@ -2911,40 +2928,6 @@
       "loaded_at": "1.791729390921E9"
     },
     {
-      "id_sub_transaksi": "6554404",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9124] CSSD",
-      "nama_cc": "Non CC",
-      "nama_penerima": "LAIN-LAIN",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 52 - ID Jurnal Umum Detail 9202 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 CSSD",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "2287065.84",
-      "kredit": "0.0",
-      "Total": "2287065.84",
-      "Segment": null,
-      "loaded_at": "1.791725915474E9"
-    },
-    {
-      "id_sub_transaksi": "6554403",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9123] KAMAR OPERASI",
-      "nama_cc": "Non CC",
-      "nama_penerima": "LAIN-LAIN",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 50 - ID Jurnal Umum Detail 9201 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 IBS",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "1.197344566E7",
-      "kredit": "0.0",
-      "Total": "1.197344566E7",
-      "Segment": null,
-      "loaded_at": "1.791725915474E9"
-    },
-    {
       "id_sub_transaksi": "6554403",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9123] KAMAR OPERASI",
@@ -2979,21 +2962,21 @@
       "loaded_at": "1.791725560251E9"
     },
     {
-      "id_sub_transaksi": "6554402",
+      "id_sub_transaksi": "6554403",
       "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9111] INSTALASI GAWAT DARURAT",
+      "nama_sub_unit": "[9123] KAMAR OPERASI",
       "nama_cc": "Non CC",
       "nama_penerima": "LAIN-LAIN",
       "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 56 - ID Jurnal Umum Detail 9200 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 INSTALASI GAWAT DARURAT",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 50 - ID Jurnal Umum Detail 9201 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 IBS",
       "keterangan": "Jurnal Umum",
       "coa_code": "5.1.6",
       "Nama_COA": "COA 5.1.6",
-      "debet": "1.496092761E7",
+      "debet": "1.197344566E7",
       "kredit": "0.0",
-      "Total": "1.496092761E7",
+      "Total": "1.197344566E7",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554402",
@@ -3027,22 +3010,22 @@
       "kredit": "0.0",
       "Total": "1.496092761E7",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
-      "id_sub_transaksi": "6554401",
+      "id_sub_transaksi": "6554402",
       "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9101] DAPUR",
+      "nama_sub_unit": "[9111] INSTALASI GAWAT DARURAT",
       "nama_cc": "Non CC",
       "nama_penerima": "LAIN-LAIN",
       "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 105 - ID Jurnal Umum Detail 9199 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 DAPUR",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 56 - ID Jurnal Umum Detail 9200 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 INSTALASI GAWAT DARURAT",
       "keterangan": "Jurnal Umum",
       "coa_code": "5.1.6",
       "Nama_COA": "COA 5.1.6",
-      "debet": "5204187.37",
+      "debet": "1.496092761E7",
       "kredit": "0.0",
-      "Total": "5204187.37",
+      "Total": "1.496092761E7",
       "Segment": null,
       "loaded_at": "1.791725915474E9"
     },
@@ -3081,6 +3064,40 @@
       "loaded_at": "1.791725560251E9"
     },
     {
+      "id_sub_transaksi": "6554401",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "Non CC",
+      "nama_penerima": "LAIN-LAIN",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 105 - ID Jurnal Umum Detail 9199 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 DAPUR",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "5204187.37",
+      "kredit": "0.0",
+      "Total": "5204187.37",
+      "Segment": null,
+      "loaded_at": "1.791725915474E9"
+    },
+    {
+      "id_sub_transaksi": "6554400",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9026] REKAM MEDIK",
+      "nama_cc": "Non CC",
+      "nama_penerima": "LAIN-LAIN",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 249 - ID Jurnal Umum Detail 9198 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 REKAM MEDIS",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "5010293.89",
+      "kredit": "0.0",
+      "Total": "5010293.89",
+      "Segment": null,
+      "loaded_at": "1.791725915474E9"
+    },
+    {
       "id_sub_transaksi": "6554400",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9026] REKAM MEDIK",
@@ -3115,23 +3132,6 @@
       "loaded_at": "1.791725560251E9"
     },
     {
-      "id_sub_transaksi": "6554400",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9026] REKAM MEDIK",
-      "nama_cc": "Non CC",
-      "nama_penerima": "LAIN-LAIN",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 249 - ID Jurnal Umum Detail 9198 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 REKAM MEDIS",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "5010293.89",
-      "kredit": "0.0",
-      "Total": "5010293.89",
-      "Segment": null,
-      "loaded_at": "1.791725915474E9"
-    },
-    {
       "id_sub_transaksi": "6554399",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9015] Pelayanan Medik",
@@ -3163,7 +3163,7 @@
       "kredit": "0.0",
       "Total": "4651239.04",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554399",
@@ -3180,7 +3180,7 @@
       "kredit": "0.0",
       "Total": "4651239.04",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6554398",
@@ -3197,7 +3197,7 @@
       "kredit": "0.0",
       "Total": "2332694.75",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6554398",
@@ -3231,7 +3231,7 @@
       "kredit": "0.0",
       "Total": "2332694.75",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554397",
@@ -3265,7 +3265,7 @@
       "kredit": "0.0",
       "Total": "931017.59",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6554397",
@@ -3282,7 +3282,7 @@
       "kredit": "0.0",
       "Total": "931017.59",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6554396",
@@ -3350,23 +3350,6 @@
       "kredit": "0.0",
       "Total": "2388773.74",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
-    },
-    {
-      "id_sub_transaksi": "6554395",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[8159] Satuan Pemeriksaan Internal",
-      "nama_cc": "Non CC",
-      "nama_penerima": "LAIN-LAIN",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 90 - ID Jurnal Umum Detail 9193 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 INTERNAL AUDIT                                                                                                                                        ",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "2388773.74",
-      "kredit": "0.0",
-      "Total": "2388773.74",
-      "Segment": null,
       "loaded_at": "1.791729390921E9"
     },
     {
@@ -3387,6 +3370,23 @@
       "loaded_at": "1.791725915474E9"
     },
     {
+      "id_sub_transaksi": "6554395",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[8159] Satuan Pemeriksaan Internal",
+      "nama_cc": "Non CC",
+      "nama_penerima": "LAIN-LAIN",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 90 - ID Jurnal Umum Detail 9193 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 INTERNAL AUDIT                                                                                                                                        ",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "2388773.74",
+      "kredit": "0.0",
+      "Total": "2388773.74",
+      "Segment": null,
+      "loaded_at": "1.791725560251E9"
+    },
+    {
       "id_sub_transaksi": "6554394",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[8154] PENGELOLAAN JAMINAN KESEHATAN",
@@ -3452,23 +3452,6 @@
       "kredit": "0.0",
       "Total": "2572630.58",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
-    },
-    {
-      "id_sub_transaksi": "6554393",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[8151] Teknologi Informasi",
-      "nama_cc": "Non CC",
-      "nama_penerima": "LAIN-LAIN",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 70 - ID Jurnal Umum Detail 9191 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 TEKNOLOGI INFORMASI",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "2572630.58",
-      "kredit": "0.0",
-      "Total": "2572630.58",
-      "Segment": null,
       "loaded_at": "1.791725915474E9"
     },
     {
@@ -3489,6 +3472,23 @@
       "loaded_at": "1.791729390921E9"
     },
     {
+      "id_sub_transaksi": "6554393",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[8151] Teknologi Informasi",
+      "nama_cc": "Non CC",
+      "nama_penerima": "LAIN-LAIN",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 70 - ID Jurnal Umum Detail 9191 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 TEKNOLOGI INFORMASI",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "2572630.58",
+      "kredit": "0.0",
+      "Total": "2572630.58",
+      "Segment": null,
+      "loaded_at": "1.791725560251E9"
+    },
+    {
       "id_sub_transaksi": "6554392",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[8141] Bendahara",
@@ -3520,7 +3520,7 @@
       "kredit": "0.0",
       "Total": "3574704.05",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6554392",
@@ -3537,24 +3537,7 @@
       "kredit": "0.0",
       "Total": "3574704.05",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
-    },
-    {
-      "id_sub_transaksi": "6554391",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[8130] Pajak",
-      "nama_cc": "Non CC",
-      "nama_penerima": "LAIN-LAIN",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 86 - ID Jurnal Umum Detail 9189 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 PAJAK",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "1006372.83",
-      "kredit": "0.0",
-      "Total": "1006372.83",
-      "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554391",
@@ -3572,6 +3555,23 @@
       "Total": "1006372.83",
       "Segment": null,
       "loaded_at": "1.791725915474E9"
+    },
+    {
+      "id_sub_transaksi": "6554391",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[8130] Pajak",
+      "nama_cc": "Non CC",
+      "nama_penerima": "LAIN-LAIN",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 86 - ID Jurnal Umum Detail 9189 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 PAJAK",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "1006372.83",
+      "kredit": "0.0",
+      "Total": "1006372.83",
+      "Segment": null,
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6554391",
@@ -3622,7 +3622,7 @@
       "kredit": "0.0",
       "Total": "4014340.38",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6554390",
@@ -3639,23 +3639,6 @@
       "kredit": "0.0",
       "Total": "4014340.38",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
-    },
-    {
-      "id_sub_transaksi": "6554389",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[8118] Pengembangan Proses Bisnis & ERP",
-      "nama_cc": "Non CC",
-      "nama_penerima": "LAIN-LAIN",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 91 - ID Jurnal Umum Detail 9187 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 BAGIAN PPB DAN ERP",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "2514687.31",
-      "kredit": "0.0",
-      "Total": "2514687.31",
-      "Segment": null,
       "loaded_at": "1.791725560251E9"
     },
     {
@@ -3693,21 +3676,21 @@
       "loaded_at": "1.791729390921E9"
     },
     {
-      "id_sub_transaksi": "6554388",
+      "id_sub_transaksi": "6554389",
       "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[8111] Pengadaan Barang & Jasa",
+      "nama_sub_unit": "[8118] Pengembangan Proses Bisnis & ERP",
       "nama_cc": "Non CC",
       "nama_penerima": "LAIN-LAIN",
       "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 78 - ID Jurnal Umum Detail 9186 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 PENGADAAN",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 91 - ID Jurnal Umum Detail 9187 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 BAGIAN PPB DAN ERP",
       "keterangan": "Jurnal Umum",
       "coa_code": "5.1.6",
       "Nama_COA": "COA 5.1.6",
-      "debet": "4694081.97",
+      "debet": "2514687.31",
       "kredit": "0.0",
-      "Total": "4694081.97",
+      "Total": "2514687.31",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6554388",
@@ -3744,6 +3727,23 @@
       "loaded_at": "1.791725560251E9"
     },
     {
+      "id_sub_transaksi": "6554388",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[8111] Pengadaan Barang & Jasa",
+      "nama_cc": "Non CC",
+      "nama_penerima": "LAIN-LAIN",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 78 - ID Jurnal Umum Detail 9186 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 PENGADAAN",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "4694081.97",
+      "kredit": "0.0",
+      "Total": "4694081.97",
+      "Segment": null,
+      "loaded_at": "1.791729390921E9"
+    },
+    {
       "id_sub_transaksi": "6554387",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[8021] Personalia",
@@ -3775,7 +3775,7 @@
       "kredit": "0.0",
       "Total": "4755988.26",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554387",
@@ -3791,6 +3791,23 @@
       "debet": "4755988.26",
       "kredit": "0.0",
       "Total": "4755988.26",
+      "Segment": null,
+      "loaded_at": "1.791725560251E9"
+    },
+    {
+      "id_sub_transaksi": "6554386",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[8018] K3 RS",
+      "nama_cc": "Non CC",
+      "nama_penerima": "LAIN-LAIN",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 94 - ID Jurnal Umum Detail 9184 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 K3",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "1074950.56",
+      "kredit": "0.0",
+      "Total": "1074950.56",
       "Segment": null,
       "loaded_at": "1.791725915474E9"
     },
@@ -3810,23 +3827,6 @@
       "Total": "1074950.56",
       "Segment": null,
       "loaded_at": "1.791729390921E9"
-    },
-    {
-      "id_sub_transaksi": "6554386",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[8018] K3 RS",
-      "nama_cc": "Non CC",
-      "nama_penerima": "LAIN-LAIN",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 94 - ID Jurnal Umum Detail 9184 - BPJS KETENAGAKERJAAN CN AGUSTUS 2026 K3",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "1074950.56",
-      "kredit": "0.0",
-      "Total": "1074950.56",
-      "Segment": null,
-      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554386",
@@ -3877,7 +3877,7 @@
       "kredit": "0.0",
       "Total": "5364758.07",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6554385",
@@ -3894,7 +3894,7 @@
       "kredit": "0.0",
       "Total": "5364758.07",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6554384",
@@ -3962,6 +3962,23 @@
       "kredit": "0.0",
       "Total": "2.1216876E7",
       "Segment": null,
+      "loaded_at": "1.791725915474E9"
+    },
+    {
+      "id_sub_transaksi": "6548225",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[8021] Personalia",
+      "nama_cc": "Non CC",
+      "nama_penerima": "ayu.cahya",
+      "nama_sub_penerima": "ayu.cahya",
+      "operasional": "Jurnal Umum V3 - ID Sub Unit 80 - ID Jurnal Umum Detail 9175 - SPREADING TALIASIH AGUSTUS 2026",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.10",
+      "Nama_COA": "COA 5.1.10",
+      "debet": "2.1216876E7",
+      "kredit": "0.0",
+      "Total": "2.1216876E7",
+      "Segment": null,
       "loaded_at": "1.791729390921E9"
     },
     {
@@ -3980,23 +3997,6 @@
       "Total": "2.1216876E7",
       "Segment": null,
       "loaded_at": "1.791725560251E9"
-    },
-    {
-      "id_sub_transaksi": "6548225",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[8021] Personalia",
-      "nama_cc": "Non CC",
-      "nama_penerima": "ayu.cahya",
-      "nama_sub_penerima": "ayu.cahya",
-      "operasional": "Jurnal Umum V3 - ID Sub Unit 80 - ID Jurnal Umum Detail 9175 - SPREADING TALIASIH AGUSTUS 2026",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.10",
-      "Nama_COA": "COA 5.1.10",
-      "debet": "2.1216876E7",
-      "kredit": "0.0",
-      "Total": "2.1216876E7",
-      "Segment": null,
-      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6548096",
@@ -4030,7 +4030,7 @@
       "kredit": "0.0",
       "Total": "5.6683584E7",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6554407",
@@ -4081,23 +4081,6 @@
       "kredit": "0.0",
       "Total": "24100.0",
       "Segment": null,
-      "loaded_at": "1.791729412763E9"
-    },
-    {
-      "id_sub_transaksi": "6571836",
-      "tanggal_sub_transaksi": "2026-08-30",
-      "nama_sub_unit": "[9241] LABORATORIUM",
-      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
-      "nama_penerima": "ACH ROFI'I",
-      "nama_sub_penerima": "UMUM",
-      "operasional": "Diskon Penjualan 722529",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "24100.0",
-      "kredit": "0.0",
-      "Total": "24100.0",
-      "Segment": null,
       "loaded_at": "1.791725935721E9"
     },
     {
@@ -4115,6 +4098,23 @@
       "kredit": "0.0",
       "Total": "24100.0",
       "Segment": null,
+      "loaded_at": "1.791729412763E9"
+    },
+    {
+      "id_sub_transaksi": "6571836",
+      "tanggal_sub_transaksi": "2026-08-30",
+      "nama_sub_unit": "[9241] LABORATORIUM",
+      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
+      "nama_penerima": "ACH ROFI'I",
+      "nama_sub_penerima": "UMUM",
+      "operasional": "Diskon Penjualan 722529",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "24100.0",
+      "kredit": "0.0",
+      "Total": "24100.0",
+      "Segment": null,
       "loaded_at": "1.791725580702E9"
     },
     {
@@ -4183,6 +4183,23 @@
       "kredit": "0.0",
       "Total": "13100.0",
       "Segment": null,
+      "loaded_at": "1.791725580702E9"
+    },
+    {
+      "id_sub_transaksi": "6572326",
+      "tanggal_sub_transaksi": "2026-08-30",
+      "nama_sub_unit": "[9241] LABORATORIUM",
+      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
+      "nama_penerima": "KUSUMA DEWI WARDHANI",
+      "nama_sub_penerima": "UMUM",
+      "operasional": "Diskon Penjualan 722632",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "13100.0",
+      "kredit": "0.0",
+      "Total": "13100.0",
+      "Segment": null,
       "loaded_at": "1.791729412763E9"
     },
     {
@@ -4203,57 +4220,6 @@
       "loaded_at": "1.791725935721E9"
     },
     {
-      "id_sub_transaksi": "6572326",
-      "tanggal_sub_transaksi": "2026-08-30",
-      "nama_sub_unit": "[9241] LABORATORIUM",
-      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
-      "nama_penerima": "KUSUMA DEWI WARDHANI",
-      "nama_sub_penerima": "UMUM",
-      "operasional": "Diskon Penjualan 722632",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "13100.0",
-      "kredit": "0.0",
-      "Total": "13100.0",
-      "Segment": null,
-      "loaded_at": "1.791725580702E9"
-    },
-    {
-      "id_sub_transaksi": "6573242",
-      "tanggal_sub_transaksi": "2026-08-30",
-      "nama_sub_unit": "[9241] LABORATORIUM",
-      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
-      "nama_penerima": "HUDA ERNAWATI",
-      "nama_sub_penerima": "UMUM",
-      "operasional": "Diskon Penjualan 722779",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "89500.0",
-      "kredit": "0.0",
-      "Total": "89500.0",
-      "Segment": null,
-      "loaded_at": "1.791725580702E9"
-    },
-    {
-      "id_sub_transaksi": "6573242",
-      "tanggal_sub_transaksi": "2026-08-30",
-      "nama_sub_unit": "[9241] LABORATORIUM",
-      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
-      "nama_penerima": "HUDA ERNAWATI",
-      "nama_sub_penerima": "UMUM",
-      "operasional": "Diskon Penjualan 722779",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "89500.0",
-      "kredit": "0.0",
-      "Total": "89500.0",
-      "Segment": null,
-      "loaded_at": "1.791729412763E9"
-    },
-    {
       "id_sub_transaksi": "6573242",
       "tanggal_sub_transaksi": "2026-08-30",
       "nama_sub_unit": "[9241] LABORATORIUM",
@@ -4271,6 +4237,40 @@
       "loaded_at": "1.791725935721E9"
     },
     {
+      "id_sub_transaksi": "6573242",
+      "tanggal_sub_transaksi": "2026-08-30",
+      "nama_sub_unit": "[9241] LABORATORIUM",
+      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
+      "nama_penerima": "HUDA ERNAWATI",
+      "nama_sub_penerima": "UMUM",
+      "operasional": "Diskon Penjualan 722779",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "89500.0",
+      "kredit": "0.0",
+      "Total": "89500.0",
+      "Segment": null,
+      "loaded_at": "1.791729412763E9"
+    },
+    {
+      "id_sub_transaksi": "6573242",
+      "tanggal_sub_transaksi": "2026-08-30",
+      "nama_sub_unit": "[9241] LABORATORIUM",
+      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
+      "nama_penerima": "HUDA ERNAWATI",
+      "nama_sub_penerima": "UMUM",
+      "operasional": "Diskon Penjualan 722779",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "89500.0",
+      "kredit": "0.0",
+      "Total": "89500.0",
+      "Segment": null,
+      "loaded_at": "1.791725580702E9"
+    },
+    {
       "id_sub_transaksi": "6574503",
       "tanggal_sub_transaksi": "2026-08-30",
       "nama_sub_unit": "[9241] LABORATORIUM",
@@ -4286,6 +4286,23 @@
       "Total": "16500.0",
       "Segment": null,
       "loaded_at": "1.791729412763E9"
+    },
+    {
+      "id_sub_transaksi": "6574503",
+      "tanggal_sub_transaksi": "2026-08-30",
+      "nama_sub_unit": "[9241] LABORATORIUM",
+      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
+      "nama_penerima": "RAHMAT WAHYUDI",
+      "nama_sub_penerima": "UMUM",
+      "operasional": "Diskon Penjualan 723026",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "16500.0",
+      "kredit": "0.0",
+      "Total": "16500.0",
+      "Segment": null,
+      "loaded_at": "1.791725580702E9"
     },
     {
       "id_sub_transaksi": "6574503",
@@ -4305,21 +4322,21 @@
       "loaded_at": "1.791725935721E9"
     },
     {
-      "id_sub_transaksi": "6574503",
+      "id_sub_transaksi": "6574525",
       "tanggal_sub_transaksi": "2026-08-30",
       "nama_sub_unit": "[9241] LABORATORIUM",
       "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
-      "nama_penerima": "RAHMAT WAHYUDI",
+      "nama_penerima": "HIDAYATUL KHUSNAH",
       "nama_sub_penerima": "UMUM",
-      "operasional": "Diskon Penjualan 723026",
+      "operasional": "Diskon Penjualan 723006",
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "16500.0",
+      "debet": "23100.0",
       "kredit": "0.0",
-      "Total": "16500.0",
+      "Total": "23100.0",
       "Segment": null,
-      "loaded_at": "1.791725580702E9"
+      "loaded_at": "1.791725935721E9"
     },
     {
       "id_sub_transaksi": "6574525",
@@ -4356,19 +4373,19 @@
       "loaded_at": "1.791729412763E9"
     },
     {
-      "id_sub_transaksi": "6574525",
+      "id_sub_transaksi": "6576369",
       "tanggal_sub_transaksi": "2026-08-30",
       "nama_sub_unit": "[9241] LABORATORIUM",
       "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
-      "nama_penerima": "HIDAYATUL KHUSNAH",
+      "nama_penerima": "SRI HARIJATI",
       "nama_sub_penerima": "UMUM",
-      "operasional": "Diskon Penjualan 723006",
+      "operasional": "Diskon Penjualan 723392",
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "23100.0",
+      "debet": "65400.0",
       "kredit": "0.0",
-      "Total": "23100.0",
+      "Total": "65400.0",
       "Segment": null,
       "loaded_at": "1.791725935721E9"
     },
@@ -4388,23 +4405,6 @@
       "Total": "65400.0",
       "Segment": null,
       "loaded_at": "1.791725580702E9"
-    },
-    {
-      "id_sub_transaksi": "6576369",
-      "tanggal_sub_transaksi": "2026-08-30",
-      "nama_sub_unit": "[9241] LABORATORIUM",
-      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
-      "nama_penerima": "SRI HARIJATI",
-      "nama_sub_penerima": "UMUM",
-      "operasional": "Diskon Penjualan 723392",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "65400.0",
-      "kredit": "0.0",
-      "Total": "65400.0",
-      "Segment": null,
-      "loaded_at": "1.791725935721E9"
     },
     {
       "id_sub_transaksi": "6581991",
