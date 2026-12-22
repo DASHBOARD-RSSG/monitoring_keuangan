@@ -1,7 +1,7 @@
 {
   "bulan": "2026-03",
   "bagian": 1,
-  "generated_at": "2026-12-21T07:42:55.269Z",
+  "generated_at": "2026-12-22T03:18:02.526Z",
   "biaya_umum_baru_detail": [
     {
       "id_sub_transaksi": "964223",
@@ -13635,7 +13635,7 @@
       "kredit": "0.0",
       "Total": "610500.0",
       "Segment": null,
-      "loaded_at": "1.791712869481E9"
+      "loaded_at": "1.791712460089E9"
     },
     {
       "id_sub_transaksi": "1183961",
@@ -13652,7 +13652,7 @@
       "kredit": "0.0",
       "Total": "4500.0",
       "Segment": null,
-      "loaded_at": "1.791712869481E9"
+      "loaded_at": "1.791712460089E9"
     },
     {
       "id_sub_transaksi": "1043999",
@@ -13669,7 +13669,7 @@
       "kredit": "0.0",
       "Total": "432332.01",
       "Segment": null,
-      "loaded_at": "1.79171263522E9"
+      "loaded_at": "1.791712240675E9"
     },
     {
       "id_sub_transaksi": "1043997",
@@ -13720,7 +13720,24 @@
       "kredit": "0.0",
       "Total": "4500.0",
       "Segment": null,
-      "loaded_at": "1.791712460089E9"
+      "loaded_at": "1.791712869481E9"
+    },
+    {
+      "id_sub_transaksi": "1046777",
+      "tanggal_sub_transaksi": "2026-03-06",
+      "nama_sub_unit": "[8021] Personalia",
+      "nama_cc": "PERSONALIA",
+      "nama_penerima": "RS8400531",
+      "nama_sub_penerima": "RS8400531",
+      "operasional": "Pemakaian 470, (542) Baterai A3 Alkalin 6's, (128) PERSONALIA, Inventori ID (74395)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.8.2",
+      "Nama_COA": "COA 5.8.2",
+      "debet": "29402.34",
+      "kredit": "0.0",
+      "Total": "29402.34",
+      "Segment": null,
+      "loaded_at": "1.791712645865E9"
     },
     {
       "id_sub_transaksi": "1046777",
@@ -13740,23 +13757,6 @@
       "loaded_at": "1.791712252803E9"
     },
     {
-      "id_sub_transaksi": "1046777",
-      "tanggal_sub_transaksi": "2026-03-06",
-      "nama_sub_unit": "[8021] Personalia",
-      "nama_cc": "PERSONALIA",
-      "nama_penerima": "RS8400531",
-      "nama_sub_penerima": "RS8400531",
-      "operasional": "Pemakaian 470, (542) Baterai A3 Alkalin 6's, (128) PERSONALIA, Inventori ID (74395)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.8.2",
-      "Nama_COA": "COA 5.8.2",
-      "debet": "29402.34",
-      "kredit": "0.0",
-      "Total": "29402.34",
-      "Segment": null,
-      "loaded_at": "1.791712645865E9"
-    },
-    {
       "id_sub_transaksi": "1046774",
       "tanggal_sub_transaksi": "2026-03-06",
       "nama_sub_unit": "[8021] Personalia",
@@ -13771,24 +13771,7 @@
       "kredit": "0.0",
       "Total": "138460.0",
       "Segment": null,
-      "loaded_at": "1.791712645865E9"
-    },
-    {
-      "id_sub_transaksi": "1039785",
-      "tanggal_sub_transaksi": "2026-03-06",
-      "nama_sub_unit": "[9123] KAMAR OPERASI",
-      "nama_cc": "Non CC",
-      "nama_penerima": "ike.nur",
-      "nama_sub_penerima": "tasya.salsabila",
-      "operasional": "Alokasi 88 - Pembelian Leep Couter loop elektrode 520-134 - Manual",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.2.6",
-      "Nama_COA": "COA 5.2.6",
-      "debet": "1143963.0",
-      "kredit": "0.0",
-      "Total": "1143963.0",
-      "Segment": null,
-      "loaded_at": "1.791712240675E9"
+      "loaded_at": "1.791712252803E9"
     },
     {
       "id_sub_transaksi": "1039785",
@@ -13808,6 +13791,23 @@
       "loaded_at": "1.79171263522E9"
     },
     {
+      "id_sub_transaksi": "1039785",
+      "tanggal_sub_transaksi": "2026-03-06",
+      "nama_sub_unit": "[9123] KAMAR OPERASI",
+      "nama_cc": "Non CC",
+      "nama_penerima": "ike.nur",
+      "nama_sub_penerima": "tasya.salsabila",
+      "operasional": "Alokasi 88 - Pembelian Leep Couter loop elektrode 520-134 - Manual",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.2.6",
+      "Nama_COA": "COA 5.2.6",
+      "debet": "1143963.0",
+      "kredit": "0.0",
+      "Total": "1143963.0",
+      "Segment": null,
+      "loaded_at": "1.791712240675E9"
+    },
+    {
       "id_sub_transaksi": "1046774",
       "tanggal_sub_transaksi": "2026-03-06",
       "nama_sub_unit": "[8021] Personalia",
@@ -13822,7 +13822,7 @@
       "kredit": "0.0",
       "Total": "138460.0",
       "Segment": null,
-      "loaded_at": "1.791712252803E9"
+      "loaded_at": "1.791712645865E9"
     },
     {
       "id_sub_transaksi": "1039784",
@@ -13873,7 +13873,7 @@
       "kredit": "0.0",
       "Total": "3478363.0",
       "Segment": null,
-      "loaded_at": "1.791712240675E9"
+      "loaded_at": "1.79171263522E9"
     },
     {
       "id_sub_transaksi": "1039777",
@@ -13890,7 +13890,7 @@
       "kredit": "0.0",
       "Total": "3478363.0",
       "Segment": null,
-      "loaded_at": "1.79171263522E9"
+      "loaded_at": "1.791712240675E9"
     },
     {
       "id_sub_transaksi": "1039778",
@@ -13907,7 +13907,7 @@
       "kredit": "0.0",
       "Total": "3513896.0",
       "Segment": null,
-      "loaded_at": "1.791712240675E9"
+      "loaded_at": "1.79171263522E9"
     },
     {
       "id_sub_transaksi": "1039783",
@@ -13958,7 +13958,7 @@
       "kredit": "0.0",
       "Total": "1143963.0",
       "Segment": null,
-      "loaded_at": "1.791712240675E9"
+      "loaded_at": "1.79171263522E9"
     },
     {
       "id_sub_transaksi": "1039782",
@@ -13975,24 +13975,7 @@
       "kredit": "0.0",
       "Total": "1143963.0",
       "Segment": null,
-      "loaded_at": "1.79171263522E9"
-    },
-    {
-      "id_sub_transaksi": "1039781",
-      "tanggal_sub_transaksi": "2026-03-06",
-      "nama_sub_unit": "[9123] KAMAR OPERASI",
-      "nama_cc": "Non CC",
-      "nama_penerima": "ike.nur",
-      "nama_sub_penerima": "tasya.salsabila",
-      "operasional": "Alokasi 88 - Pembelian Leep Couter wire roop 530-031 - Manual",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.2.6",
-      "Nama_COA": "COA 5.2.6",
-      "debet": "1143963.0",
-      "kredit": "0.0",
-      "Total": "1143963.0",
-      "Segment": null,
-      "loaded_at": "1.79171263522E9"
+      "loaded_at": "1.791712240675E9"
     },
     {
       "id_sub_transaksi": "1039781",
@@ -14012,13 +13995,13 @@
       "loaded_at": "1.791712240675E9"
     },
     {
-      "id_sub_transaksi": "1039780",
+      "id_sub_transaksi": "1039781",
       "tanggal_sub_transaksi": "2026-03-06",
       "nama_sub_unit": "[9123] KAMAR OPERASI",
       "nama_cc": "Non CC",
       "nama_penerima": "ike.nur",
       "nama_sub_penerima": "tasya.salsabila",
-      "operasional": "Alokasi 88 - Pembelian Leep Couter wire roop 530-032 - Manual",
+      "operasional": "Alokasi 88 - Pembelian Leep Couter wire roop 530-031 - Manual",
       "keterangan": "Jurnal Umum",
       "coa_code": "5.2.6",
       "Nama_COA": "COA 5.2.6",
@@ -14044,6 +14027,23 @@
       "Total": "1143963.0",
       "Segment": null,
       "loaded_at": "1.791712240675E9"
+    },
+    {
+      "id_sub_transaksi": "1039780",
+      "tanggal_sub_transaksi": "2026-03-06",
+      "nama_sub_unit": "[9123] KAMAR OPERASI",
+      "nama_cc": "Non CC",
+      "nama_penerima": "ike.nur",
+      "nama_sub_penerima": "tasya.salsabila",
+      "operasional": "Alokasi 88 - Pembelian Leep Couter wire roop 530-032 - Manual",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.2.6",
+      "Nama_COA": "COA 5.2.6",
+      "debet": "1143963.0",
+      "kredit": "0.0",
+      "Total": "1143963.0",
+      "Segment": null,
+      "loaded_at": "1.79171263522E9"
     },
     {
       "id_sub_transaksi": "1039779",
@@ -14078,23 +14078,6 @@
       "Total": "1143963.0",
       "Segment": null,
       "loaded_at": "1.791712240675E9"
-    },
-    {
-      "id_sub_transaksi": "1183959",
-      "tanggal_sub_transaksi": "2026-03-06",
-      "nama_sub_unit": "[8011] PELAYANAN UMUM",
-      "nama_cc": "Non CC",
-      "nama_penerima": "tasya.salsabila",
-      "nama_sub_penerima": "tasya.salsabila",
-      "operasional": "Alokasi 88 - Telkom - 0031099102114  - Manual",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.7.9",
-      "Nama_COA": "COA 5.7.9",
-      "debet": "103230.0",
-      "kredit": "0.0",
-      "Total": "103230.0",
-      "Segment": null,
-      "loaded_at": "1.791712460089E9"
     },
     {
       "id_sub_transaksi": "1183959",
@@ -14112,6 +14095,23 @@
       "Total": "103230.0",
       "Segment": null,
       "loaded_at": "1.791712869481E9"
+    },
+    {
+      "id_sub_transaksi": "1183959",
+      "tanggal_sub_transaksi": "2026-03-06",
+      "nama_sub_unit": "[8011] PELAYANAN UMUM",
+      "nama_cc": "Non CC",
+      "nama_penerima": "tasya.salsabila",
+      "nama_sub_penerima": "tasya.salsabila",
+      "operasional": "Alokasi 88 - Telkom - 0031099102114  - Manual",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.7.9",
+      "Nama_COA": "COA 5.7.9",
+      "debet": "103230.0",
+      "kredit": "0.0",
+      "Total": "103230.0",
+      "Segment": null,
+      "loaded_at": "1.791712460089E9"
     },
     {
       "id_sub_transaksi": "1183960",
@@ -14128,7 +14128,7 @@
       "kredit": "0.0",
       "Total": "610500.0",
       "Segment": null,
-      "loaded_at": "1.791712460089E9"
+      "loaded_at": "1.791712869481E9"
     },
     {
       "id_sub_transaksi": "1039778",
@@ -14145,7 +14145,7 @@
       "kredit": "0.0",
       "Total": "3513896.0",
       "Segment": null,
-      "loaded_at": "1.79171263522E9"
+      "loaded_at": "1.791712240675E9"
     },
     {
       "id_sub_transaksi": "1043999",
@@ -14162,7 +14162,7 @@
       "kredit": "0.0",
       "Total": "432332.01",
       "Segment": null,
-      "loaded_at": "1.791712240675E9"
+      "loaded_at": "1.79171263522E9"
     },
     {
       "id_sub_transaksi": "1184182",
@@ -14179,7 +14179,7 @@
       "kredit": "0.0",
       "Total": "72816.0",
       "Segment": null,
-      "loaded_at": "1.791712460089E9"
+      "loaded_at": "1.791712869481E9"
     },
     {
       "id_sub_transaksi": "1184191",
@@ -14230,7 +14230,7 @@
       "kredit": "0.0",
       "Total": "64769.0",
       "Segment": null,
-      "loaded_at": "1.791712869481E9"
+      "loaded_at": "1.791712460089E9"
     },
     {
       "id_sub_transaksi": "1184183",
@@ -14264,23 +14264,6 @@
       "kredit": "0.0",
       "Total": "130708.44",
       "Segment": null,
-      "loaded_at": "1.791712667835E9"
-    },
-    {
-      "id_sub_transaksi": "1059925",
-      "tanggal_sub_transaksi": "2026-03-07",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
-      "nama_penerima": "WINOTO (PT. MEGANAGA)",
-      "nama_sub_penerima": "UMUM",
-      "operasional": "Diskon Penjualan 194910",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "33000.0",
-      "kredit": "0.0",
-      "Total": "33000.0",
-      "Segment": null,
       "loaded_at": "1.791712274526E9"
     },
     {
@@ -14301,13 +14284,13 @@
       "loaded_at": "1.791712667835E9"
     },
     {
-      "id_sub_transaksi": "1059958",
+      "id_sub_transaksi": "1059925",
       "tanggal_sub_transaksi": "2026-03-07",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
-      "nama_penerima": "KAMARI (PT. MEGANAGA)",
+      "nama_penerima": "WINOTO (PT. MEGANAGA)",
       "nama_sub_penerima": "UMUM",
-      "operasional": "Diskon Penjualan 194890",
+      "operasional": "Diskon Penjualan 194910",
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
@@ -14315,7 +14298,7 @@
       "kredit": "0.0",
       "Total": "33000.0",
       "Segment": null,
-      "loaded_at": "1.791712667835E9"
+      "loaded_at": "1.791712274526E9"
     },
     {
       "id_sub_transaksi": "1059958",
@@ -14333,6 +14316,23 @@
       "Total": "33000.0",
       "Segment": null,
       "loaded_at": "1.791712274526E9"
+    },
+    {
+      "id_sub_transaksi": "1059958",
+      "tanggal_sub_transaksi": "2026-03-07",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
+      "nama_penerima": "KAMARI (PT. MEGANAGA)",
+      "nama_sub_penerima": "UMUM",
+      "operasional": "Diskon Penjualan 194890",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "33000.0",
+      "kredit": "0.0",
+      "Total": "33000.0",
+      "Segment": null,
+      "loaded_at": "1.791712667835E9"
     },
     {
       "id_sub_transaksi": "1059957",
@@ -14349,23 +14349,6 @@
       "kredit": "0.0",
       "Total": "55500.0",
       "Segment": null,
-      "loaded_at": "1.791712274526E9"
-    },
-    {
-      "id_sub_transaksi": "1059928",
-      "tanggal_sub_transaksi": "2026-03-07",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "123 - RADIOLOGI GRESIK",
-      "nama_penerima": "WINOTO (PT. MEGANAGA)",
-      "nama_sub_penerima": "UMUM",
-      "operasional": "Diskon Penjualan 194913",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "55500.0",
-      "kredit": "0.0",
-      "Total": "55500.0",
-      "Segment": null,
       "loaded_at": "1.791712667835E9"
     },
     {
@@ -14384,6 +14367,23 @@
       "Total": "55500.0",
       "Segment": null,
       "loaded_at": "1.791712274526E9"
+    },
+    {
+      "id_sub_transaksi": "1059928",
+      "tanggal_sub_transaksi": "2026-03-07",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "123 - RADIOLOGI GRESIK",
+      "nama_penerima": "WINOTO (PT. MEGANAGA)",
+      "nama_sub_penerima": "UMUM",
+      "operasional": "Diskon Penjualan 194913",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "55500.0",
+      "kredit": "0.0",
+      "Total": "55500.0",
+      "Segment": null,
+      "loaded_at": "1.791712667835E9"
     },
     {
       "id_sub_transaksi": "1059774",
@@ -14434,7 +14434,7 @@
       "kredit": "0.0",
       "Total": "18500.0",
       "Segment": null,
-      "loaded_at": "1.791712667835E9"
+      "loaded_at": "1.791712274526E9"
     },
     {
       "id_sub_transaksi": "1184189",
@@ -14451,7 +14451,7 @@
       "kredit": "0.0",
       "Total": "73775.0",
       "Segment": null,
-      "loaded_at": "1.791712869481E9"
+      "loaded_at": "1.791712460089E9"
     },
     {
       "id_sub_transaksi": "1184184",
@@ -14485,7 +14485,7 @@
       "kredit": "0.0",
       "Total": "73775.0",
       "Segment": null,
-      "loaded_at": "1.791712460089E9"
+      "loaded_at": "1.791712869481E9"
     },
     {
       "id_sub_transaksi": "1184190",
@@ -14502,7 +14502,7 @@
       "kredit": "0.0",
       "Total": "72816.0",
       "Segment": null,
-      "loaded_at": "1.791712460089E9"
+      "loaded_at": "1.791712869481E9"
     },
     {
       "id_sub_transaksi": "1184184",
@@ -14536,7 +14536,7 @@
       "kredit": "0.0",
       "Total": "72816.0",
       "Segment": null,
-      "loaded_at": "1.791712460089E9"
+      "loaded_at": "1.791712869481E9"
     },
     {
       "id_sub_transaksi": "1184190",
@@ -14553,7 +14553,7 @@
       "kredit": "0.0",
       "Total": "72816.0",
       "Segment": null,
-      "loaded_at": "1.791712869481E9"
+      "loaded_at": "1.791712460089E9"
     },
     {
       "id_sub_transaksi": "1184185",
@@ -14570,7 +14570,7 @@
       "kredit": "0.0",
       "Total": "72816.0",
       "Segment": null,
-      "loaded_at": "1.791712869481E9"
+      "loaded_at": "1.791712460089E9"
     },
     {
       "id_sub_transaksi": "1184186",
@@ -14604,7 +14604,7 @@
       "kredit": "0.0",
       "Total": "130708.44",
       "Segment": null,
-      "loaded_at": "1.791712274526E9"
+      "loaded_at": "1.791712667835E9"
     },
     {
       "id_sub_transaksi": "1056929",
@@ -14621,7 +14621,7 @@
       "kredit": "0.0",
       "Total": "56000.0",
       "Segment": null,
-      "loaded_at": "1.791712274526E9"
+      "loaded_at": "1.791712667835E9"
     },
     {
       "id_sub_transaksi": "1056926",
@@ -14740,7 +14740,7 @@
       "kredit": "0.0",
       "Total": "64769.0",
       "Segment": null,
-      "loaded_at": "1.791712460089E9"
+      "loaded_at": "1.791712869481E9"
     },
     {
       "id_sub_transaksi": "1057574",
@@ -14825,7 +14825,7 @@
       "kredit": "0.0",
       "Total": "56000.0",
       "Segment": null,
-      "loaded_at": "1.791712667835E9"
+      "loaded_at": "1.791712274526E9"
     },
     {
       "id_sub_transaksi": "1184187",
@@ -14876,7 +14876,7 @@
       "kredit": "0.0",
       "Total": "55500.0",
       "Segment": null,
-      "loaded_at": "1.791712667835E9"
+      "loaded_at": "1.791712274526E9"
     },
     {
       "id_sub_transaksi": "1059956",
@@ -14893,7 +14893,7 @@
       "kredit": "0.0",
       "Total": "31200.0",
       "Segment": null,
-      "loaded_at": "1.791712667835E9"
+      "loaded_at": "1.791712274526E9"
     },
     {
       "id_sub_transaksi": "1184192",
@@ -14910,7 +14910,7 @@
       "kredit": "0.0",
       "Total": "20000.0",
       "Segment": null,
-      "loaded_at": "1.791712869481E9"
+      "loaded_at": "1.791712460089E9"
     },
     {
       "id_sub_transaksi": "1184191",
@@ -14961,7 +14961,7 @@
       "kredit": "0.0",
       "Total": "31200.0",
       "Segment": null,
-      "loaded_at": "1.791712274526E9"
+      "loaded_at": "1.791712667835E9"
     },
     {
       "id_sub_transaksi": "1059955",
@@ -15114,7 +15114,7 @@
       "kredit": "0.0",
       "Total": "22500.0",
       "Segment": null,
-      "loaded_at": "1.791712274526E9"
+      "loaded_at": "1.791712667835E9"
     },
     {
       "id_sub_transaksi": "1059771",
@@ -15131,7 +15131,7 @@
       "kredit": "0.0",
       "Total": "22500.0",
       "Segment": null,
-      "loaded_at": "1.791712667835E9"
+      "loaded_at": "1.791712274526E9"
     },
     {
       "id_sub_transaksi": "1057573",
@@ -15250,7 +15250,7 @@
       "kredit": "0.0",
       "Total": "6000.0",
       "Segment": null,
-      "loaded_at": "1.791712667835E9"
+      "loaded_at": "1.791712274526E9"
     },
     {
       "id_sub_transaksi": "1057381",
@@ -15267,7 +15267,7 @@
       "kredit": "0.0",
       "Total": "6000.0",
       "Segment": null,
-      "loaded_at": "1.791712274526E9"
+      "loaded_at": "1.791712667835E9"
     },
     {
       "id_sub_transaksi": "1057380",
@@ -15318,7 +15318,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712667835E9"
+      "loaded_at": "1.791712274526E9"
     },
     {
       "id_sub_transaksi": "1057379",
@@ -15335,24 +15335,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712274526E9"
-    },
-    {
-      "id_sub_transaksi": "1057088",
-      "tanggal_sub_transaksi": "2026-03-07",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "DIFA RIFKY RAMADHANI",
-      "nama_sub_penerima": "PT ALDZAMA",
-      "operasional": "Diskon Penjualan 194699",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "32400.0",
-      "kredit": "0.0",
-      "Total": "32400.0",
-      "Segment": null,
-      "loaded_at": "1.791712274526E9"
+      "loaded_at": "1.791712667835E9"
     },
     {
       "id_sub_transaksi": "1057088",
@@ -15372,21 +15355,21 @@
       "loaded_at": "1.791712667835E9"
     },
     {
-      "id_sub_transaksi": "1057047",
+      "id_sub_transaksi": "1057088",
       "tanggal_sub_transaksi": "2026-03-07",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
       "nama_penerima": "DIFA RIFKY RAMADHANI",
       "nama_sub_penerima": "PT ALDZAMA",
-      "operasional": "Diskon Penjualan 194697",
+      "operasional": "Diskon Penjualan 194699",
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11000.0",
+      "debet": "32400.0",
       "kredit": "0.0",
-      "Total": "11000.0",
+      "Total": "32400.0",
       "Segment": null,
-      "loaded_at": "1.791712667835E9"
+      "loaded_at": "1.791712274526E9"
     },
     {
       "id_sub_transaksi": "1057047",
@@ -15404,6 +15387,23 @@
       "Total": "11000.0",
       "Segment": null,
       "loaded_at": "1.791712274526E9"
+    },
+    {
+      "id_sub_transaksi": "1057047",
+      "tanggal_sub_transaksi": "2026-03-07",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "DIFA RIFKY RAMADHANI",
+      "nama_sub_penerima": "PT ALDZAMA",
+      "operasional": "Diskon Penjualan 194697",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11000.0",
+      "kredit": "0.0",
+      "Total": "11000.0",
+      "Segment": null,
+      "loaded_at": "1.791712667835E9"
     },
     {
       "id_sub_transaksi": "1184192",
@@ -15420,7 +15420,7 @@
       "kredit": "0.0",
       "Total": "20000.0",
       "Segment": null,
-      "loaded_at": "1.791712460089E9"
+      "loaded_at": "1.791712869481E9"
     },
     {
       "id_sub_transaksi": "1057575",
@@ -15437,7 +15437,7 @@
       "kredit": "0.0",
       "Total": "18500.0",
       "Segment": null,
-      "loaded_at": "1.791712274526E9"
+      "loaded_at": "1.791712667835E9"
     },
     {
       "id_sub_transaksi": "1184182",
@@ -15454,24 +15454,7 @@
       "kredit": "0.0",
       "Total": "72816.0",
       "Segment": null,
-      "loaded_at": "1.791712869481E9"
-    },
-    {
-      "id_sub_transaksi": "1072911",
-      "tanggal_sub_transaksi": "2026-03-08",
-      "nama_sub_unit": "[9241] LABORATORIUM",
-      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
-      "nama_penerima": "ZAHROTUL FIRDAUS ADZANA",
-      "nama_sub_penerima": "UMUM",
-      "operasional": "Diskon Penjualan 198308",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "20900.0",
-      "kredit": "0.0",
-      "Total": "20900.0",
-      "Segment": null,
-      "loaded_at": "1.791712296123E9"
+      "loaded_at": "1.791712460089E9"
     },
     {
       "id_sub_transaksi": "1072911",
@@ -15489,6 +15472,23 @@
       "Total": "20900.0",
       "Segment": null,
       "loaded_at": "1.791712688009E9"
+    },
+    {
+      "id_sub_transaksi": "1072911",
+      "tanggal_sub_transaksi": "2026-03-08",
+      "nama_sub_unit": "[9241] LABORATORIUM",
+      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
+      "nama_penerima": "ZAHROTUL FIRDAUS ADZANA",
+      "nama_sub_penerima": "UMUM",
+      "operasional": "Diskon Penjualan 198308",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "20900.0",
+      "kredit": "0.0",
+      "Total": "20900.0",
+      "Segment": null,
+      "loaded_at": "1.791712296123E9"
     },
     {
       "id_sub_transaksi": "1072745",
@@ -15573,7 +15573,7 @@
       "kredit": "0.0",
       "Total": "63300.0",
       "Segment": null,
-      "loaded_at": "1.791712688009E9"
+      "loaded_at": "1.791712296123E9"
     },
     {
       "id_sub_transaksi": "1069452",
@@ -15590,7 +15590,7 @@
       "kredit": "0.0",
       "Total": "63300.0",
       "Segment": null,
-      "loaded_at": "1.791712296123E9"
+      "loaded_at": "1.791712688009E9"
     },
     {
       "id_sub_transaksi": "1105394",
@@ -15641,24 +15641,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
-    },
-    {
-      "id_sub_transaksi": "1076759",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[8021] Personalia",
-      "nama_cc": "Non CC",
-      "nama_penerima": "ibnu.chris",
-      "nama_sub_penerima": "may.azmianty",
-      "operasional": "Alokasi 88 - BIAYA BERLANGGANAN TAHUNAN CANVA PRO  - Manual",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.7.9",
-      "Nama_COA": "COA 5.7.9",
-      "debet": "769000.0",
-      "kredit": "0.0",
-      "Total": "769000.0",
-      "Segment": null,
-      "loaded_at": "1.791712713453E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1076759",
@@ -15678,19 +15661,19 @@
       "loaded_at": "1.791712307647E9"
     },
     {
-      "id_sub_transaksi": "1074086",
+      "id_sub_transaksi": "1076759",
       "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9111] INSTALASI GAWAT DARURAT",
-      "nama_cc": "INSTALASI GAWAT DARURAT",
-      "nama_penerima": "kartika.tri",
-      "nama_sub_penerima": "kartika.tri",
-      "operasional": "Pemakaian 474, (102) 111- Lembar Pendaftaran, (50) INSTALASI GAWAT DARURAT, Inventori ID (33732)",
+      "nama_sub_unit": "[8021] Personalia",
+      "nama_cc": "Non CC",
+      "nama_penerima": "ibnu.chris",
+      "nama_sub_penerima": "may.azmianty",
+      "operasional": "Alokasi 88 - BIAYA BERLANGGANAN TAHUNAN CANVA PRO  - Manual",
       "keterangan": "Jurnal Umum",
-      "coa_code": "5.8.3",
-      "Nama_COA": "COA 5.8.3",
-      "debet": "16880.0",
+      "coa_code": "5.7.9",
+      "Nama_COA": "COA 5.7.9",
+      "debet": "769000.0",
       "kredit": "0.0",
-      "Total": "16880.0",
+      "Total": "769000.0",
       "Segment": null,
       "loaded_at": "1.791712713453E9"
     },
@@ -15712,19 +15695,19 @@
       "loaded_at": "1.791712307647E9"
     },
     {
-      "id_sub_transaksi": "1076758",
+      "id_sub_transaksi": "1074086",
       "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[8021] Personalia",
-      "nama_cc": "Non CC",
-      "nama_penerima": "ibnu.chris",
-      "nama_sub_penerima": "may.azmianty",
-      "operasional": "Alokasi 88 - BIAYA PEMBUATAN BANNER KHATAMAN AL-QUR'AN ( HC EVENT ) - Manual",
+      "nama_sub_unit": "[9111] INSTALASI GAWAT DARURAT",
+      "nama_cc": "INSTALASI GAWAT DARURAT",
+      "nama_penerima": "kartika.tri",
+      "nama_sub_penerima": "kartika.tri",
+      "operasional": "Pemakaian 474, (102) 111- Lembar Pendaftaran, (50) INSTALASI GAWAT DARURAT, Inventori ID (33732)",
       "keterangan": "Jurnal Umum",
       "coa_code": "5.8.3",
       "Nama_COA": "COA 5.8.3",
-      "debet": "64000.0",
+      "debet": "16880.0",
       "kredit": "0.0",
-      "Total": "64000.0",
+      "Total": "16880.0",
       "Segment": null,
       "loaded_at": "1.791712713453E9"
     },
@@ -15744,6 +15727,23 @@
       "Total": "64000.0",
       "Segment": null,
       "loaded_at": "1.791712307647E9"
+    },
+    {
+      "id_sub_transaksi": "1076758",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[8021] Personalia",
+      "nama_cc": "Non CC",
+      "nama_penerima": "ibnu.chris",
+      "nama_sub_penerima": "may.azmianty",
+      "operasional": "Alokasi 88 - BIAYA PEMBUATAN BANNER KHATAMAN AL-QUR'AN ( HC EVENT ) - Manual",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.8.3",
+      "Nama_COA": "COA 5.8.3",
+      "debet": "64000.0",
+      "kredit": "0.0",
+      "Total": "64000.0",
+      "Segment": null,
+      "loaded_at": "1.791712713453E9"
     },
     {
       "id_sub_transaksi": "1074956",
@@ -15828,7 +15828,7 @@
       "kredit": "0.0",
       "Total": "1000000.0",
       "Segment": null,
-      "loaded_at": "1.791712307647E9"
+      "loaded_at": "1.791712713453E9"
     },
     {
       "id_sub_transaksi": "1124494",
@@ -15845,7 +15845,7 @@
       "kredit": "0.0",
       "Total": "37600.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1124662",
@@ -15913,7 +15913,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1124662",
@@ -15998,7 +15998,7 @@
       "kredit": "0.0",
       "Total": "377500.0",
       "Segment": null,
-      "loaded_at": "1.791712713453E9"
+      "loaded_at": "1.791712307647E9"
     },
     {
       "id_sub_transaksi": "1076760",
@@ -16015,7 +16015,7 @@
       "kredit": "0.0",
       "Total": "377500.0",
       "Segment": null,
-      "loaded_at": "1.791712307647E9"
+      "loaded_at": "1.791712713453E9"
     },
     {
       "id_sub_transaksi": "1076761",
@@ -16168,7 +16168,7 @@
       "kredit": "0.0",
       "Total": "600000.0",
       "Segment": null,
-      "loaded_at": "1.791712307647E9"
+      "loaded_at": "1.791712713453E9"
     },
     {
       "id_sub_transaksi": "1076888",
@@ -16185,7 +16185,7 @@
       "kredit": "0.0",
       "Total": "600000.0",
       "Segment": null,
-      "loaded_at": "1.791712713453E9"
+      "loaded_at": "1.791712307647E9"
     },
     {
       "id_sub_transaksi": "1076906",
@@ -16270,7 +16270,7 @@
       "kredit": "0.0",
       "Total": "500000.0",
       "Segment": null,
-      "loaded_at": "1.791712307647E9"
+      "loaded_at": "1.791712713453E9"
     },
     {
       "id_sub_transaksi": "1076908",
@@ -16287,24 +16287,7 @@
       "kredit": "0.0",
       "Total": "500000.0",
       "Segment": null,
-      "loaded_at": "1.791712713453E9"
-    },
-    {
-      "id_sub_transaksi": "1076909",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9015] Pelayanan Medik",
-      "nama_cc": "Non CC",
-      "nama_penerima": "ayu.cahya",
-      "nama_sub_penerima": "may.azmianty",
-      "operasional": "Alokasi 88 - MATERAI UNTUK KORDIK - Manual",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.8.1",
-      "Nama_COA": "COA 5.8.1",
-      "debet": "160000.0",
-      "kredit": "0.0",
-      "Total": "160000.0",
-      "Segment": null,
-      "loaded_at": "1.791712713453E9"
+      "loaded_at": "1.791712307647E9"
     },
     {
       "id_sub_transaksi": "1076909",
@@ -16322,6 +16305,23 @@
       "Total": "160000.0",
       "Segment": null,
       "loaded_at": "1.791712307647E9"
+    },
+    {
+      "id_sub_transaksi": "1076909",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9015] Pelayanan Medik",
+      "nama_cc": "Non CC",
+      "nama_penerima": "ayu.cahya",
+      "nama_sub_penerima": "may.azmianty",
+      "operasional": "Alokasi 88 - MATERAI UNTUK KORDIK - Manual",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.8.1",
+      "Nama_COA": "COA 5.8.1",
+      "debet": "160000.0",
+      "kredit": "0.0",
+      "Total": "160000.0",
+      "Segment": null,
+      "loaded_at": "1.791712713453E9"
     },
     {
       "id_sub_transaksi": "1076910",
@@ -16372,7 +16372,7 @@
       "kredit": "0.0",
       "Total": "400000.0",
       "Segment": null,
-      "loaded_at": "1.791712713453E9"
+      "loaded_at": "1.791712307647E9"
     },
     {
       "id_sub_transaksi": "1076911",
@@ -16389,24 +16389,7 @@
       "kredit": "0.0",
       "Total": "400000.0",
       "Segment": null,
-      "loaded_at": "1.791712307647E9"
-    },
-    {
-      "id_sub_transaksi": "1076912",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9015] Pelayanan Medik",
-      "nama_cc": "Non CC",
-      "nama_penerima": "ayu.cahya",
-      "nama_sub_penerima": "may.azmianty",
-      "operasional": "Alokasi 88 - BIKLED KURSI SOFA YANMED - Manual",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.2.6",
-      "Nama_COA": "COA 5.2.6",
-      "debet": "900000.0",
-      "kredit": "0.0",
-      "Total": "900000.0",
-      "Segment": null,
-      "loaded_at": "1.791712307647E9"
+      "loaded_at": "1.791712713453E9"
     },
     {
       "id_sub_transaksi": "1076912",
@@ -16426,21 +16409,21 @@
       "loaded_at": "1.791712713453E9"
     },
     {
-      "id_sub_transaksi": "1121146",
+      "id_sub_transaksi": "1076912",
       "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
-      "nama_penerima": "MOH. TAUFIQUL AMRI",
-      "nama_sub_penerima": "PT. Ume Sembada",
-      "operasional": "Diskon Rikjang",
+      "nama_sub_unit": "[9015] Pelayanan Medik",
+      "nama_cc": "Non CC",
+      "nama_penerima": "ayu.cahya",
+      "nama_sub_penerima": "may.azmianty",
+      "operasional": "Alokasi 88 - BIKLED KURSI SOFA YANMED - Manual",
       "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "751660.0",
+      "coa_code": "5.2.6",
+      "Nama_COA": "COA 5.2.6",
+      "debet": "900000.0",
       "kredit": "0.0",
-      "Total": "751660.0",
+      "Total": "900000.0",
       "Segment": null,
-      "loaded_at": "1.791712792822E9"
+      "loaded_at": "1.791712307647E9"
     },
     {
       "id_sub_transaksi": "1121146",
@@ -16458,6 +16441,23 @@
       "Total": "751660.0",
       "Segment": null,
       "loaded_at": "1.791712384683E9"
+    },
+    {
+      "id_sub_transaksi": "1121146",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
+      "nama_penerima": "MOH. TAUFIQUL AMRI",
+      "nama_sub_penerima": "PT. Ume Sembada",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "751660.0",
+      "kredit": "0.0",
+      "Total": "751660.0",
+      "Segment": null,
+      "loaded_at": "1.791712792822E9"
     },
     {
       "id_sub_transaksi": "1120662",
@@ -16508,7 +16508,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712792822E9"
+      "loaded_at": "1.791712384683E9"
     },
     {
       "id_sub_transaksi": "1119871",
@@ -16525,7 +16525,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712384683E9"
+      "loaded_at": "1.791712792822E9"
     },
     {
       "id_sub_transaksi": "1107494",
@@ -16627,7 +16627,7 @@
       "kredit": "0.0",
       "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712759002E9"
+      "loaded_at": "1.791712350938E9"
     },
     {
       "id_sub_transaksi": "1101703",
@@ -16644,24 +16644,7 @@
       "kredit": "0.0",
       "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712350938E9"
-    },
-    {
-      "id_sub_transaksi": "1101812",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "ACHMAD FERDIANSYAH",
-      "nama_sub_penerima": "PT. Ume Sembada",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11600.0",
-      "kredit": "0.0",
-      "Total": "11600.0",
-      "Segment": null,
-      "loaded_at": "1.791712350938E9"
+      "loaded_at": "1.791712759002E9"
     },
     {
       "id_sub_transaksi": "1101812",
@@ -16681,7 +16664,7 @@
       "loaded_at": "1.791712759002E9"
     },
     {
-      "id_sub_transaksi": "1101835",
+      "id_sub_transaksi": "1101812",
       "tanggal_sub_transaksi": "2026-03-09",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -16691,11 +16674,11 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "6000.0",
+      "debet": "11600.0",
       "kredit": "0.0",
-      "Total": "6000.0",
+      "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712759002E9"
+      "loaded_at": "1.791712350938E9"
     },
     {
       "id_sub_transaksi": "1101835",
@@ -16713,6 +16696,23 @@
       "Total": "6000.0",
       "Segment": null,
       "loaded_at": "1.791712350938E9"
+    },
+    {
+      "id_sub_transaksi": "1101835",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "ACHMAD FERDIANSYAH",
+      "nama_sub_penerima": "PT. Ume Sembada",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "6000.0",
+      "kredit": "0.0",
+      "Total": "6000.0",
+      "Segment": null,
+      "loaded_at": "1.791712759002E9"
     },
     {
       "id_sub_transaksi": "1101857",
@@ -16763,7 +16763,7 @@
       "kredit": "0.0",
       "Total": "11000.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1104992",
@@ -16780,7 +16780,7 @@
       "kredit": "0.0",
       "Total": "11000.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1105036",
@@ -16831,7 +16831,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1105039",
@@ -16848,7 +16848,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1105052",
@@ -16967,7 +16967,7 @@
       "kredit": "0.0",
       "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1105270",
@@ -16984,23 +16984,6 @@
       "kredit": "0.0",
       "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
-    },
-    {
-      "id_sub_transaksi": "1105287",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "ACHMAD ALDY FEBRIANSYAH",
-      "nama_sub_penerima": "PT. Ume Sembada",
-      "operasional": "Diskon Jasa",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "20800.0",
-      "kredit": "0.0",
-      "Total": "20800.0",
-      "Segment": null,
       "loaded_at": "1.791712360848E9"
     },
     {
@@ -17019,6 +17002,23 @@
       "Total": "20800.0",
       "Segment": null,
       "loaded_at": "1.791712769211E9"
+    },
+    {
+      "id_sub_transaksi": "1105287",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "ACHMAD ALDY FEBRIANSYAH",
+      "nama_sub_penerima": "PT. Ume Sembada",
+      "operasional": "Diskon Jasa",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "20800.0",
+      "kredit": "0.0",
+      "Total": "20800.0",
+      "Segment": null,
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1105299",
@@ -17069,7 +17069,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1105390",
@@ -17086,7 +17086,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1105393",
@@ -17273,7 +17273,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1105765",
@@ -17290,7 +17290,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1105777",
@@ -17375,7 +17375,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1105790",
@@ -17392,24 +17392,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
-    },
-    {
-      "id_sub_transaksi": "1105804",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "AGUNG HERMAWAN",
-      "nama_sub_penerima": "PT. Ume Sembada",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11600.0",
-      "kredit": "0.0",
-      "Total": "11600.0",
-      "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1105804",
@@ -17429,7 +17412,7 @@
       "loaded_at": "1.791712769211E9"
     },
     {
-      "id_sub_transaksi": "1105920",
+      "id_sub_transaksi": "1105804",
       "tanggal_sub_transaksi": "2026-03-09",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -17439,9 +17422,9 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11000.0",
+      "debet": "11600.0",
       "kredit": "0.0",
-      "Total": "11000.0",
+      "Total": "11600.0",
       "Segment": null,
       "loaded_at": "1.791712360848E9"
     },
@@ -17461,6 +17444,23 @@
       "Total": "11000.0",
       "Segment": null,
       "loaded_at": "1.791712769211E9"
+    },
+    {
+      "id_sub_transaksi": "1105920",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "AGUNG HERMAWAN",
+      "nama_sub_penerima": "PT. Ume Sembada",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11000.0",
+      "kredit": "0.0",
+      "Total": "11000.0",
+      "Segment": null,
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1105931",
@@ -17545,7 +17545,7 @@
       "kredit": "0.0",
       "Total": "6000.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1105959",
@@ -17562,7 +17562,7 @@
       "kredit": "0.0",
       "Total": "6000.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1105972",
@@ -17613,7 +17613,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1105990",
@@ -17630,7 +17630,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1106202",
@@ -17749,7 +17749,7 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1106249",
@@ -17766,7 +17766,7 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1106250",
@@ -17817,7 +17817,7 @@
       "kredit": "0.0",
       "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1106444",
@@ -17834,7 +17834,7 @@
       "kredit": "0.0",
       "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1106546",
@@ -17885,7 +17885,7 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1106557",
@@ -17902,7 +17902,7 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1106598",
@@ -17953,7 +17953,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1107059",
@@ -17970,24 +17970,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
-    },
-    {
-      "id_sub_transaksi": "1107073",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "AKHMAD ANDREAN ALFARENZA",
-      "nama_sub_penerima": "PT. Ume Sembada",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "6000.0",
-      "kredit": "0.0",
-      "Total": "6000.0",
-      "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1107073",
@@ -18007,7 +17990,7 @@
       "loaded_at": "1.791712360848E9"
     },
     {
-      "id_sub_transaksi": "1107085",
+      "id_sub_transaksi": "1107073",
       "tanggal_sub_transaksi": "2026-03-09",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -18017,11 +18000,11 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11600.0",
+      "debet": "6000.0",
       "kredit": "0.0",
-      "Total": "11600.0",
+      "Total": "6000.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1107085",
@@ -18039,6 +18022,40 @@
       "Total": "11600.0",
       "Segment": null,
       "loaded_at": "1.791712769211E9"
+    },
+    {
+      "id_sub_transaksi": "1107085",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "AKHMAD ANDREAN ALFARENZA",
+      "nama_sub_penerima": "PT. Ume Sembada",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11600.0",
+      "kredit": "0.0",
+      "Total": "11600.0",
+      "Segment": null,
+      "loaded_at": "1.791712360848E9"
+    },
+    {
+      "id_sub_transaksi": "1107099",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "AKHMAD ANDREAN ALFARENZA",
+      "nama_sub_penerima": "PT. Ume Sembada",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11600.0",
+      "kredit": "0.0",
+      "Total": "11600.0",
+      "Segment": null,
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1107099",
@@ -18058,40 +18075,6 @@
       "loaded_at": "1.791712769211E9"
     },
     {
-      "id_sub_transaksi": "1107099",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "AKHMAD ANDREAN ALFARENZA",
-      "nama_sub_penerima": "PT. Ume Sembada",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11600.0",
-      "kredit": "0.0",
-      "Total": "11600.0",
-      "Segment": null,
-      "loaded_at": "1.791712360848E9"
-    },
-    {
-      "id_sub_transaksi": "1107117",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "AKHMAD ANDREAN ALFARENZA",
-      "nama_sub_penerima": "PT. Ume Sembada",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11000.0",
-      "kredit": "0.0",
-      "Total": "11000.0",
-      "Segment": null,
-      "loaded_at": "1.791712360848E9"
-    },
-    {
       "id_sub_transaksi": "1107117",
       "tanggal_sub_transaksi": "2026-03-09",
       "nama_sub_unit": "[9220] MCU",
@@ -18107,6 +18090,23 @@
       "Total": "11000.0",
       "Segment": null,
       "loaded_at": "1.791712769211E9"
+    },
+    {
+      "id_sub_transaksi": "1107117",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "AKHMAD ANDREAN ALFARENZA",
+      "nama_sub_penerima": "PT. Ume Sembada",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11000.0",
+      "kredit": "0.0",
+      "Total": "11000.0",
+      "Segment": null,
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1107179",
@@ -18225,7 +18225,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1107224",
@@ -18242,23 +18242,6 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
-    },
-    {
-      "id_sub_transaksi": "1107228",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MUHAMMAD AIRLANGGA",
-      "nama_sub_penerima": "PT. Ume Sembada",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "21000.0",
-      "kredit": "0.0",
-      "Total": "21000.0",
-      "Segment": null,
       "loaded_at": "1.791712360848E9"
     },
     {
@@ -18277,6 +18260,23 @@
       "Total": "21000.0",
       "Segment": null,
       "loaded_at": "1.791712769211E9"
+    },
+    {
+      "id_sub_transaksi": "1107228",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MUHAMMAD AIRLANGGA",
+      "nama_sub_penerima": "PT. Ume Sembada",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "21000.0",
+      "kredit": "0.0",
+      "Total": "21000.0",
+      "Segment": null,
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1107253",
@@ -18395,7 +18395,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1107517",
@@ -18412,24 +18412,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
-    },
-    {
-      "id_sub_transaksi": "1119743",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MUHAMMAD IMAM HANAFI",
-      "nama_sub_penerima": "PT. Ume Sembada",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "21000.0",
-      "kredit": "0.0",
-      "Total": "21000.0",
-      "Segment": null,
-      "loaded_at": "1.791712792822E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1119743",
@@ -18449,7 +18432,7 @@
       "loaded_at": "1.791712384683E9"
     },
     {
-      "id_sub_transaksi": "1119748",
+      "id_sub_transaksi": "1119743",
       "tanggal_sub_transaksi": "2026-03-09",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -18459,9 +18442,9 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "6000.0",
+      "debet": "21000.0",
       "kredit": "0.0",
-      "Total": "6000.0",
+      "Total": "21000.0",
       "Segment": null,
       "loaded_at": "1.791712792822E9"
     },
@@ -18481,6 +18464,23 @@
       "Total": "6000.0",
       "Segment": null,
       "loaded_at": "1.791712384683E9"
+    },
+    {
+      "id_sub_transaksi": "1119748",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MUHAMMAD IMAM HANAFI",
+      "nama_sub_penerima": "PT. Ume Sembada",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "6000.0",
+      "kredit": "0.0",
+      "Total": "6000.0",
+      "Segment": null,
+      "loaded_at": "1.791712792822E9"
     },
     {
       "id_sub_transaksi": "1124494",
@@ -18497,7 +18497,7 @@
       "kredit": "0.0",
       "Total": "37600.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1119757",
@@ -18531,7 +18531,7 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712384683E9"
+      "loaded_at": "1.791712792822E9"
     },
     {
       "id_sub_transaksi": "1119762",
@@ -18548,23 +18548,6 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712792822E9"
-    },
-    {
-      "id_sub_transaksi": "1119766",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MUHAMMAD IMAM HANAFI",
-      "nama_sub_penerima": "PT. Ume Sembada",
-      "operasional": "Diskon Jasa",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "20800.0",
-      "kredit": "0.0",
-      "Total": "20800.0",
-      "Segment": null,
       "loaded_at": "1.791712384683E9"
     },
     {
@@ -18585,13 +18568,13 @@
       "loaded_at": "1.791712792822E9"
     },
     {
-      "id_sub_transaksi": "1119877",
+      "id_sub_transaksi": "1119766",
       "tanggal_sub_transaksi": "2026-03-09",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
       "nama_penerima": "MUHAMMAD IMAM HANAFI",
       "nama_sub_penerima": "PT. Ume Sembada",
-      "operasional": "Diskon Rikjang",
+      "operasional": "Diskon Jasa",
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
@@ -18599,7 +18582,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712792822E9"
+      "loaded_at": "1.791712384683E9"
     },
     {
       "id_sub_transaksi": "1119877",
@@ -18619,7 +18602,7 @@
       "loaded_at": "1.791712384683E9"
     },
     {
-      "id_sub_transaksi": "1119886",
+      "id_sub_transaksi": "1119877",
       "tanggal_sub_transaksi": "2026-03-09",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -18629,9 +18612,9 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11600.0",
+      "debet": "20800.0",
       "kredit": "0.0",
-      "Total": "11600.0",
+      "Total": "20800.0",
       "Segment": null,
       "loaded_at": "1.791712792822E9"
     },
@@ -18653,7 +18636,7 @@
       "loaded_at": "1.791712384683E9"
     },
     {
-      "id_sub_transaksi": "1119891",
+      "id_sub_transaksi": "1119886",
       "tanggal_sub_transaksi": "2026-03-09",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -18663,9 +18646,9 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11000.0",
+      "debet": "11600.0",
       "kredit": "0.0",
-      "Total": "11000.0",
+      "Total": "11600.0",
       "Segment": null,
       "loaded_at": "1.791712792822E9"
     },
@@ -18683,6 +18666,40 @@
       "debet": "11000.0",
       "kredit": "0.0",
       "Total": "11000.0",
+      "Segment": null,
+      "loaded_at": "1.791712384683E9"
+    },
+    {
+      "id_sub_transaksi": "1119891",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MUHAMMAD IMAM HANAFI",
+      "nama_sub_penerima": "PT. Ume Sembada",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11000.0",
+      "kredit": "0.0",
+      "Total": "11000.0",
+      "Segment": null,
+      "loaded_at": "1.791712792822E9"
+    },
+    {
+      "id_sub_transaksi": "1119918",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MUHAMMAD IMAM HANAFI",
+      "nama_sub_penerima": "PT. Ume Sembada",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11600.0",
+      "kredit": "0.0",
+      "Total": "11600.0",
       "Segment": null,
       "loaded_at": "1.791712384683E9"
     },
@@ -18704,19 +18721,19 @@
       "loaded_at": "1.791712792822E9"
     },
     {
-      "id_sub_transaksi": "1119918",
+      "id_sub_transaksi": "1119989",
       "tanggal_sub_transaksi": "2026-03-09",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MUHAMMAD IMAM HANAFI",
+      "nama_penerima": "M. NAIM BAIDHOWI",
       "nama_sub_penerima": "PT. Ume Sembada",
       "operasional": "Diskon Rikjang",
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11600.0",
+      "debet": "15000.0",
       "kredit": "0.0",
-      "Total": "11600.0",
+      "Total": "15000.0",
       "Segment": null,
       "loaded_at": "1.791712384683E9"
     },
@@ -18736,23 +18753,6 @@
       "Total": "15000.0",
       "Segment": null,
       "loaded_at": "1.791712792822E9"
-    },
-    {
-      "id_sub_transaksi": "1119989",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "M. NAIM BAIDHOWI",
-      "nama_sub_penerima": "PT. Ume Sembada",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "15000.0",
-      "kredit": "0.0",
-      "Total": "15000.0",
-      "Segment": null,
-      "loaded_at": "1.791712384683E9"
     },
     {
       "id_sub_transaksi": "1120011",
@@ -18837,7 +18837,7 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712384683E9"
+      "loaded_at": "1.791712792822E9"
     },
     {
       "id_sub_transaksi": "1120129",
@@ -18854,23 +18854,6 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712792822E9"
-    },
-    {
-      "id_sub_transaksi": "1120130",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "M. NAIM BAIDHOWI",
-      "nama_sub_penerima": "PT. Ume Sembada",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "20800.0",
-      "kredit": "0.0",
-      "Total": "20800.0",
-      "Segment": null,
       "loaded_at": "1.791712384683E9"
     },
     {
@@ -18891,7 +18874,7 @@
       "loaded_at": "1.791712792822E9"
     },
     {
-      "id_sub_transaksi": "1120152",
+      "id_sub_transaksi": "1120130",
       "tanggal_sub_transaksi": "2026-03-09",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -18901,9 +18884,9 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11600.0",
+      "debet": "20800.0",
       "kredit": "0.0",
-      "Total": "11600.0",
+      "Total": "20800.0",
       "Segment": null,
       "loaded_at": "1.791712384683E9"
     },
@@ -18925,19 +18908,19 @@
       "loaded_at": "1.791712792822E9"
     },
     {
-      "id_sub_transaksi": "1120168",
+      "id_sub_transaksi": "1120152",
       "tanggal_sub_transaksi": "2026-03-09",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
       "nama_penerima": "M. NAIM BAIDHOWI",
       "nama_sub_penerima": "PT. Ume Sembada",
-      "operasional": "Diskon Jasa",
+      "operasional": "Diskon Rikjang",
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "20800.0",
+      "debet": "11600.0",
       "kredit": "0.0",
-      "Total": "20800.0",
+      "Total": "11600.0",
       "Segment": null,
       "loaded_at": "1.791712384683E9"
     },
@@ -18957,6 +18940,23 @@
       "Total": "20800.0",
       "Segment": null,
       "loaded_at": "1.791712792822E9"
+    },
+    {
+      "id_sub_transaksi": "1120168",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "M. NAIM BAIDHOWI",
+      "nama_sub_penerima": "PT. Ume Sembada",
+      "operasional": "Diskon Jasa",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "20800.0",
+      "kredit": "0.0",
+      "Total": "20800.0",
+      "Segment": null,
+      "loaded_at": "1.791712384683E9"
     },
     {
       "id_sub_transaksi": "1120171",
@@ -19075,7 +19075,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712384683E9"
+      "loaded_at": "1.791712792822E9"
     },
     {
       "id_sub_transaksi": "1120940",
@@ -19092,7 +19092,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712792822E9"
+      "loaded_at": "1.791712384683E9"
     },
     {
       "id_sub_transaksi": "1120954",
@@ -19143,7 +19143,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712384683E9"
+      "loaded_at": "1.791712792822E9"
     },
     {
       "id_sub_transaksi": "1120959",
@@ -19160,24 +19160,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712792822E9"
-    },
-    {
-      "id_sub_transaksi": "1121150",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MOH. TAUFIQUL AMRI",
-      "nama_sub_penerima": "PT. Ume Sembada",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "5000.0",
-      "kredit": "0.0",
-      "Total": "5000.0",
-      "Segment": null,
-      "loaded_at": "1.791712792822E9"
+      "loaded_at": "1.791712384683E9"
     },
     {
       "id_sub_transaksi": "1121150",
@@ -19195,6 +19178,23 @@
       "Total": "5000.0",
       "Segment": null,
       "loaded_at": "1.791712384683E9"
+    },
+    {
+      "id_sub_transaksi": "1121150",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MOH. TAUFIQUL AMRI",
+      "nama_sub_penerima": "PT. Ume Sembada",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "5000.0",
+      "kredit": "0.0",
+      "Total": "5000.0",
+      "Segment": null,
+      "loaded_at": "1.791712792822E9"
     },
     {
       "id_sub_transaksi": "1121160",
@@ -19279,7 +19279,7 @@
       "kredit": "0.0",
       "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712792822E9"
+      "loaded_at": "1.791712384683E9"
     },
     {
       "id_sub_transaksi": "1121169",
@@ -19296,23 +19296,6 @@
       "kredit": "0.0",
       "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712384683E9"
-    },
-    {
-      "id_sub_transaksi": "1121187",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MOH. TAUFIQUL AMRI",
-      "nama_sub_penerima": "PT. Ume Sembada",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11600.0",
-      "kredit": "0.0",
-      "Total": "11600.0",
-      "Segment": null,
       "loaded_at": "1.791712792822E9"
     },
     {
@@ -19331,6 +19314,23 @@
       "Total": "11600.0",
       "Segment": null,
       "loaded_at": "1.791712384683E9"
+    },
+    {
+      "id_sub_transaksi": "1121187",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MOH. TAUFIQUL AMRI",
+      "nama_sub_penerima": "PT. Ume Sembada",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11600.0",
+      "kredit": "0.0",
+      "Total": "11600.0",
+      "Segment": null,
+      "loaded_at": "1.791712792822E9"
     },
     {
       "id_sub_transaksi": "1121448",
@@ -19483,7 +19483,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1124113",
@@ -19500,24 +19500,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
-    },
-    {
-      "id_sub_transaksi": "1124141",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "IMAM MUSI KHOTZAU",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11600.0",
-      "kredit": "0.0",
-      "Total": "11600.0",
-      "Segment": null,
-      "loaded_at": "1.791712804688E9"
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1124141",
@@ -19537,7 +19520,7 @@
       "loaded_at": "1.791712394778E9"
     },
     {
-      "id_sub_transaksi": "1124144",
+      "id_sub_transaksi": "1124141",
       "tanggal_sub_transaksi": "2026-03-09",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -19547,11 +19530,11 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "5000.0",
+      "debet": "11600.0",
       "kredit": "0.0",
-      "Total": "5000.0",
+      "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1124144",
@@ -19569,6 +19552,23 @@
       "Total": "5000.0",
       "Segment": null,
       "loaded_at": "1.791712804688E9"
+    },
+    {
+      "id_sub_transaksi": "1124144",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "IMAM MUSI KHOTZAU",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "5000.0",
+      "kredit": "0.0",
+      "Total": "5000.0",
+      "Segment": null,
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1124155",
@@ -19687,7 +19687,7 @@
       "kredit": "0.0",
       "Total": "6000.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1124278",
@@ -19704,7 +19704,7 @@
       "kredit": "0.0",
       "Total": "6000.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1124499",
@@ -19755,7 +19755,7 @@
       "kredit": "0.0",
       "Total": "7500.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1124593",
@@ -19772,7 +19772,7 @@
       "kredit": "0.0",
       "Total": "7500.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1074538",
@@ -19789,7 +19789,7 @@
       "kredit": "0.0",
       "Total": "1000000.0",
       "Segment": null,
-      "loaded_at": "1.791712713453E9"
+      "loaded_at": "1.791712307647E9"
     },
     {
       "id_sub_transaksi": "1074523",
@@ -20027,7 +20027,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1105911",
@@ -20044,7 +20044,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1629786",
@@ -20129,7 +20129,7 @@
       "kredit": "0.0",
       "Total": "18500.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1124592",
@@ -20146,7 +20146,24 @@
       "kredit": "0.0",
       "Total": "18500.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
+      "loaded_at": "1.791712394778E9"
+    },
+    {
+      "id_sub_transaksi": "1124508",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "123 - RADIOLOGI GRESIK",
+      "nama_penerima": "FATIMATUS ZAHROH",
+      "nama_sub_penerima": "Semen Indonesia Foundation (SIF)",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "18500.0",
+      "kredit": "0.0",
+      "Total": "18500.0",
+      "Segment": null,
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1124508",
@@ -20166,19 +20183,19 @@
       "loaded_at": "1.791712804688E9"
     },
     {
-      "id_sub_transaksi": "1124508",
+      "id_sub_transaksi": "1124083",
       "tanggal_sub_transaksi": "2026-03-09",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "123 - RADIOLOGI GRESIK",
-      "nama_penerima": "FATIMATUS ZAHROH",
-      "nama_sub_penerima": "Semen Indonesia Foundation (SIF)",
+      "nama_penerima": "IMAM MUSI KHOTZAU",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
       "operasional": "Diskon Rikjang",
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "18500.0",
+      "debet": "37000.0",
       "kredit": "0.0",
-      "Total": "18500.0",
+      "Total": "37000.0",
       "Segment": null,
       "loaded_at": "1.791712394778E9"
     },
@@ -20200,21 +20217,21 @@
       "loaded_at": "1.791712804688E9"
     },
     {
-      "id_sub_transaksi": "1124083",
+      "id_sub_transaksi": "1121510",
       "tanggal_sub_transaksi": "2026-03-09",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "123 - RADIOLOGI GRESIK",
-      "nama_penerima": "IMAM MUSI KHOTZAU",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "nama_penerima": "ANGGA EDI WIJIANTORO (PT TENO INDONESIA)",
+      "nama_sub_penerima": "UMUM",
       "operasional": "Diskon Rikjang",
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "37000.0",
+      "debet": "55500.0",
       "kredit": "0.0",
-      "Total": "37000.0",
+      "Total": "55500.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712792822E9"
     },
     {
       "id_sub_transaksi": "1121510",
@@ -20234,23 +20251,6 @@
       "loaded_at": "1.791712384683E9"
     },
     {
-      "id_sub_transaksi": "1121510",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "123 - RADIOLOGI GRESIK",
-      "nama_penerima": "ANGGA EDI WIJIANTORO (PT TENO INDONESIA)",
-      "nama_sub_penerima": "UMUM",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "55500.0",
-      "kredit": "0.0",
-      "Total": "55500.0",
-      "Segment": null,
-      "loaded_at": "1.791712792822E9"
-    },
-    {
       "id_sub_transaksi": "1120893",
       "tanggal_sub_transaksi": "2026-03-09",
       "nama_sub_unit": "[9220] MCU",
@@ -20266,23 +20266,6 @@
       "Total": "37000.0",
       "Segment": null,
       "loaded_at": "1.791712792822E9"
-    },
-    {
-      "id_sub_transaksi": "1076828",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9123] KAMAR OPERASI",
-      "nama_cc": "121 - INSTALASI BEDAH SENTRAL (IBS)",
-      "nama_penerima": "tyas.aji",
-      "nama_sub_penerima": "tyas.aji",
-      "operasional": "Pemakaian 479, (2883) Door Closer uk besar, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (74393)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.2.6",
-      "Nama_COA": "COA 5.2.6",
-      "debet": "460000.0",
-      "kredit": "0.0",
-      "Total": "460000.0",
-      "Segment": null,
-      "loaded_at": "1.791712713453E9"
     },
     {
       "id_sub_transaksi": "1076828",
@@ -20302,6 +20285,23 @@
       "loaded_at": "1.791712307647E9"
     },
     {
+      "id_sub_transaksi": "1076828",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9123] KAMAR OPERASI",
+      "nama_cc": "121 - INSTALASI BEDAH SENTRAL (IBS)",
+      "nama_penerima": "tyas.aji",
+      "nama_sub_penerima": "tyas.aji",
+      "operasional": "Pemakaian 479, (2883) Door Closer uk besar, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (74393)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.2.6",
+      "Nama_COA": "COA 5.2.6",
+      "debet": "460000.0",
+      "kredit": "0.0",
+      "Total": "460000.0",
+      "Segment": null,
+      "loaded_at": "1.791712713453E9"
+    },
+    {
       "id_sub_transaksi": "1120893",
       "tanggal_sub_transaksi": "2026-03-09",
       "nama_sub_unit": "[9220] MCU",
@@ -20333,7 +20333,7 @@
       "kredit": "0.0",
       "Total": "37000.0",
       "Segment": null,
-      "loaded_at": "1.791712792822E9"
+      "loaded_at": "1.791712384683E9"
     },
     {
       "id_sub_transaksi": "1119995",
@@ -20350,23 +20350,6 @@
       "kredit": "0.0",
       "Total": "37000.0",
       "Segment": null,
-      "loaded_at": "1.791712384683E9"
-    },
-    {
-      "id_sub_transaksi": "1119742",
-      "tanggal_sub_transaksi": "2026-03-09",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "123 - RADIOLOGI GRESIK",
-      "nama_penerima": "MUHAMMAD IMAM HANAFI",
-      "nama_sub_penerima": "PT. Ume Sembada",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "37000.0",
-      "kredit": "0.0",
-      "Total": "37000.0",
-      "Segment": null,
       "loaded_at": "1.791712792822E9"
     },
     {
@@ -20387,11 +20370,11 @@
       "loaded_at": "1.791712384683E9"
     },
     {
-      "id_sub_transaksi": "1107156",
+      "id_sub_transaksi": "1119742",
       "tanggal_sub_transaksi": "2026-03-09",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "123 - RADIOLOGI GRESIK",
-      "nama_penerima": "MUHAMMAD AIRLANGGA",
+      "nama_penerima": "MUHAMMAD IMAM HANAFI",
       "nama_sub_penerima": "PT. Ume Sembada",
       "operasional": "Diskon Rikjang",
       "keterangan": "Jurnal Umum",
@@ -20401,7 +20384,7 @@
       "kredit": "0.0",
       "Total": "37000.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712792822E9"
     },
     {
       "id_sub_transaksi": "1107156",
@@ -20419,6 +20402,23 @@
       "Total": "37000.0",
       "Segment": null,
       "loaded_at": "1.791712360848E9"
+    },
+    {
+      "id_sub_transaksi": "1107156",
+      "tanggal_sub_transaksi": "2026-03-09",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "123 - RADIOLOGI GRESIK",
+      "nama_penerima": "MUHAMMAD AIRLANGGA",
+      "nama_sub_penerima": "PT. Ume Sembada",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "37000.0",
+      "kredit": "0.0",
+      "Total": "37000.0",
+      "Segment": null,
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1106410",
@@ -20452,7 +20452,7 @@
       "kredit": "0.0",
       "Total": "5559.0",
       "Segment": null,
-      "loaded_at": "1.791712713453E9"
+      "loaded_at": "1.791712307647E9"
     },
     {
       "id_sub_transaksi": "1077484",
@@ -20469,7 +20469,7 @@
       "kredit": "0.0",
       "Total": "5559.0",
       "Segment": null,
-      "loaded_at": "1.791712307647E9"
+      "loaded_at": "1.791712713453E9"
     },
     {
       "id_sub_transaksi": "1106410",
@@ -20690,7 +20690,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712792822E9"
+      "loaded_at": "1.791712384683E9"
     },
     {
       "id_sub_transaksi": "1120920",
@@ -20707,7 +20707,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712384683E9"
+      "loaded_at": "1.791712792822E9"
     },
     {
       "id_sub_transaksi": "1120137",
@@ -20826,7 +20826,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712792822E9"
+      "loaded_at": "1.791712384683E9"
     },
     {
       "id_sub_transaksi": "1119749",
@@ -20843,7 +20843,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712384683E9"
+      "loaded_at": "1.791712792822E9"
     },
     {
       "id_sub_transaksi": "1107242",
@@ -20996,7 +20996,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1106321",
@@ -21013,7 +21013,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1105961",
@@ -21064,7 +21064,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1105811",
@@ -21081,7 +21081,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1105723",
@@ -21166,7 +21166,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1105254",
@@ -21183,7 +21183,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1105007",
@@ -21285,7 +21285,7 @@
       "kredit": "0.0",
       "Total": "37000.0",
       "Segment": null,
-      "loaded_at": "1.791712759002E9"
+      "loaded_at": "1.791712350938E9"
     },
     {
       "id_sub_transaksi": "1101633",
@@ -21302,7 +21302,7 @@
       "kredit": "0.0",
       "Total": "37000.0",
       "Segment": null,
-      "loaded_at": "1.791712350938E9"
+      "loaded_at": "1.791712759002E9"
     },
     {
       "id_sub_transaksi": "1104913",
@@ -21387,7 +21387,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1131150",
@@ -21404,7 +21404,7 @@
       "kredit": "0.0",
       "Total": "37000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1130061",
@@ -21438,7 +21438,7 @@
       "kredit": "0.0",
       "Total": "15000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1131000",
@@ -21455,7 +21455,7 @@
       "kredit": "0.0",
       "Total": "15000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1131005",
@@ -21506,7 +21506,7 @@
       "kredit": "0.0",
       "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1131007",
@@ -21523,24 +21523,7 @@
       "kredit": "0.0",
       "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
-    },
-    {
-      "id_sub_transaksi": "1131028",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MUHAMMAD RIZAL FAHMI",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "20800.0",
-      "kredit": "0.0",
-      "Total": "20800.0",
-      "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1131028",
@@ -21558,6 +21541,23 @@
       "Total": "20800.0",
       "Segment": null,
       "loaded_at": "1.791712816758E9"
+    },
+    {
+      "id_sub_transaksi": "1131028",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MUHAMMAD RIZAL FAHMI",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "20800.0",
+      "kredit": "0.0",
+      "Total": "20800.0",
+      "Segment": null,
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1131031",
@@ -21608,7 +21608,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1131042",
@@ -21625,7 +21625,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1131052",
@@ -21710,7 +21710,7 @@
       "kredit": "0.0",
       "Total": "11000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1131063",
@@ -21727,24 +21727,7 @@
       "kredit": "0.0",
       "Total": "11000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
-    },
-    {
-      "id_sub_transaksi": "1131261",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "EKO KHOIRUR ROSYIDIN",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11600.0",
-      "kredit": "0.0",
-      "Total": "11600.0",
-      "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1131261",
@@ -21764,7 +21747,7 @@
       "loaded_at": "1.791712404694E9"
     },
     {
-      "id_sub_transaksi": "1131268",
+      "id_sub_transaksi": "1131261",
       "tanggal_sub_transaksi": "2026-03-10",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -21774,11 +21757,11 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "6000.0",
+      "debet": "11600.0",
       "kredit": "0.0",
-      "Total": "6000.0",
+      "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1131268",
@@ -21796,6 +21779,23 @@
       "Total": "6000.0",
       "Segment": null,
       "loaded_at": "1.791712816758E9"
+    },
+    {
+      "id_sub_transaksi": "1131268",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "EKO KHOIRUR ROSYIDIN",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "6000.0",
+      "kredit": "0.0",
+      "Total": "6000.0",
+      "Segment": null,
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1131294",
@@ -21846,7 +21846,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1131312",
@@ -21863,7 +21863,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1131316",
@@ -21948,7 +21948,7 @@
       "kredit": "0.0",
       "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1131359",
@@ -21965,7 +21965,7 @@
       "kredit": "0.0",
       "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1131380",
@@ -22084,7 +22084,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132213",
@@ -22101,24 +22101,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
-    },
-    {
-      "id_sub_transaksi": "1132219",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "AGUS SUYONO",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "5000.0",
-      "kredit": "0.0",
-      "Total": "5000.0",
-      "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132219",
@@ -22136,6 +22119,23 @@
       "Total": "5000.0",
       "Segment": null,
       "loaded_at": "1.791712404694E9"
+    },
+    {
+      "id_sub_transaksi": "1132219",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "AGUS SUYONO",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "5000.0",
+      "kredit": "0.0",
+      "Total": "5000.0",
+      "Segment": null,
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132226",
@@ -22288,7 +22288,7 @@
       "kredit": "0.0",
       "Total": "11000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132251",
@@ -22305,7 +22305,7 @@
       "kredit": "0.0",
       "Total": "11000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132258",
@@ -22390,7 +22390,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132377",
@@ -22407,24 +22407,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
-    },
-    {
-      "id_sub_transaksi": "1132385",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "EKO VARDIANSYAH",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "15000.0",
-      "kredit": "0.0",
-      "Total": "15000.0",
-      "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132385",
@@ -22442,6 +22425,23 @@
       "Total": "15000.0",
       "Segment": null,
       "loaded_at": "1.791712816758E9"
+    },
+    {
+      "id_sub_transaksi": "1132385",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "EKO VARDIANSYAH",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "15000.0",
+      "kredit": "0.0",
+      "Total": "15000.0",
+      "Segment": null,
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132389",
@@ -22560,7 +22560,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132404",
@@ -22577,23 +22577,6 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
-    },
-    {
-      "id_sub_transaksi": "1132407",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "EKO VARDIANSYAH",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11000.0",
-      "kredit": "0.0",
-      "Total": "11000.0",
-      "Segment": null,
       "loaded_at": "1.791712404694E9"
     },
     {
@@ -22614,7 +22597,7 @@
       "loaded_at": "1.791712816758E9"
     },
     {
-      "id_sub_transaksi": "1132409",
+      "id_sub_transaksi": "1132407",
       "tanggal_sub_transaksi": "2026-03-10",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -22624,11 +22607,11 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11600.0",
+      "debet": "11000.0",
       "kredit": "0.0",
-      "Total": "11600.0",
+      "Total": "11000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132409",
@@ -22646,6 +22629,23 @@
       "Total": "11600.0",
       "Segment": null,
       "loaded_at": "1.791712404694E9"
+    },
+    {
+      "id_sub_transaksi": "1132409",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "EKO VARDIANSYAH",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11600.0",
+      "kredit": "0.0",
+      "Total": "11600.0",
+      "Segment": null,
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132501",
@@ -22696,7 +22696,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132503",
@@ -22713,23 +22713,6 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
-    },
-    {
-      "id_sub_transaksi": "1132506",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "TEGUH FIRMANSAH",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "20800.0",
-      "kredit": "0.0",
-      "Total": "20800.0",
-      "Segment": null,
       "loaded_at": "1.791712404694E9"
     },
     {
@@ -22748,6 +22731,23 @@
       "Total": "20800.0",
       "Segment": null,
       "loaded_at": "1.791712816758E9"
+    },
+    {
+      "id_sub_transaksi": "1132506",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "TEGUH FIRMANSAH",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "20800.0",
+      "kredit": "0.0",
+      "Total": "20800.0",
+      "Segment": null,
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132507",
@@ -22798,7 +22798,7 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132508",
@@ -22815,23 +22815,6 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
-    },
-    {
-      "id_sub_transaksi": "1132509",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "TEGUH FIRMANSAH",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11000.0",
-      "kredit": "0.0",
-      "Total": "11000.0",
-      "Segment": null,
       "loaded_at": "1.791712816758E9"
     },
     {
@@ -22850,6 +22833,23 @@
       "Total": "11000.0",
       "Segment": null,
       "loaded_at": "1.791712404694E9"
+    },
+    {
+      "id_sub_transaksi": "1132509",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "TEGUH FIRMANSAH",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11000.0",
+      "kredit": "0.0",
+      "Total": "11000.0",
+      "Segment": null,
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132513",
@@ -22900,7 +22900,7 @@
       "kredit": "0.0",
       "Total": "15000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132528",
@@ -22917,7 +22917,7 @@
       "kredit": "0.0",
       "Total": "15000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132529",
@@ -23036,7 +23036,7 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132608",
@@ -23053,23 +23053,6 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
-    },
-    {
-      "id_sub_transaksi": "1132609",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MOHAMMAD FAJAR ACHFAN",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11600.0",
-      "kredit": "0.0",
-      "Total": "11600.0",
-      "Segment": null,
       "loaded_at": "1.791712816758E9"
     },
     {
@@ -23090,7 +23073,7 @@
       "loaded_at": "1.791712404694E9"
     },
     {
-      "id_sub_transaksi": "1132612",
+      "id_sub_transaksi": "1132609",
       "tanggal_sub_transaksi": "2026-03-10",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -23100,9 +23083,9 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11000.0",
+      "debet": "11600.0",
       "kredit": "0.0",
-      "Total": "11000.0",
+      "Total": "11600.0",
       "Segment": null,
       "loaded_at": "1.791712816758E9"
     },
@@ -23122,6 +23105,23 @@
       "Total": "11000.0",
       "Segment": null,
       "loaded_at": "1.791712404694E9"
+    },
+    {
+      "id_sub_transaksi": "1132612",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MOHAMMAD FAJAR ACHFAN",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11000.0",
+      "kredit": "0.0",
+      "Total": "11000.0",
+      "Segment": null,
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132625",
@@ -23308,7 +23308,7 @@
       "kredit": "0.0",
       "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132702",
@@ -23325,7 +23325,7 @@
       "kredit": "0.0",
       "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132703",
@@ -23410,7 +23410,7 @@
       "kredit": "0.0",
       "Total": "15000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132721",
@@ -23427,24 +23427,7 @@
       "kredit": "0.0",
       "Total": "15000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
-    },
-    {
-      "id_sub_transaksi": "1132722",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MUHAMMAD SYAFI'I",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11600.0",
-      "kredit": "0.0",
-      "Total": "11600.0",
-      "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132722",
@@ -23464,7 +23447,7 @@
       "loaded_at": "1.791712404694E9"
     },
     {
-      "id_sub_transaksi": "1132723",
+      "id_sub_transaksi": "1132722",
       "tanggal_sub_transaksi": "2026-03-10",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -23474,11 +23457,11 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "20800.0",
+      "debet": "11600.0",
       "kredit": "0.0",
-      "Total": "20800.0",
+      "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132723",
@@ -23498,7 +23481,7 @@
       "loaded_at": "1.791712816758E9"
     },
     {
-      "id_sub_transaksi": "1132727",
+      "id_sub_transaksi": "1132723",
       "tanggal_sub_transaksi": "2026-03-10",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -23508,9 +23491,9 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11000.0",
+      "debet": "20800.0",
       "kredit": "0.0",
-      "Total": "11000.0",
+      "Total": "20800.0",
       "Segment": null,
       "loaded_at": "1.791712404694E9"
     },
@@ -23530,6 +23513,23 @@
       "Total": "11000.0",
       "Segment": null,
       "loaded_at": "1.791712816758E9"
+    },
+    {
+      "id_sub_transaksi": "1132727",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MUHAMMAD SYAFI'I",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11000.0",
+      "kredit": "0.0",
+      "Total": "11000.0",
+      "Segment": null,
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132728",
@@ -23614,7 +23614,7 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132780",
@@ -23631,7 +23631,7 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132781",
@@ -23784,7 +23784,7 @@
       "kredit": "0.0",
       "Total": "6000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132789",
@@ -23801,24 +23801,7 @@
       "kredit": "0.0",
       "Total": "6000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
-    },
-    {
-      "id_sub_transaksi": "1132794",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MUHAMMAD FAUSI ASRORI",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11000.0",
-      "kredit": "0.0",
-      "Total": "11000.0",
-      "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132794",
@@ -23836,6 +23819,23 @@
       "Total": "11000.0",
       "Segment": null,
       "loaded_at": "1.791712816758E9"
+    },
+    {
+      "id_sub_transaksi": "1132794",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MUHAMMAD FAUSI ASRORI",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11000.0",
+      "kredit": "0.0",
+      "Total": "11000.0",
+      "Segment": null,
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132795",
@@ -23886,7 +23886,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132920",
@@ -23903,7 +23903,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132921",
@@ -23954,7 +23954,7 @@
       "kredit": "0.0",
       "Total": "15000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132928",
@@ -23971,7 +23971,7 @@
       "kredit": "0.0",
       "Total": "15000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132931",
@@ -24090,7 +24090,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132946",
@@ -24107,23 +24107,6 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
-    },
-    {
-      "id_sub_transaksi": "1132947",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MUHAMAD JUHAN DWI SURYANTO",
-      "nama_sub_penerima": "PT Asuka Intiblast Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "21000.0",
-      "kredit": "0.0",
-      "Total": "21000.0",
-      "Segment": null,
       "loaded_at": "1.791712404694E9"
     },
     {
@@ -24144,7 +24127,7 @@
       "loaded_at": "1.791712816758E9"
     },
     {
-      "id_sub_transaksi": "1132955",
+      "id_sub_transaksi": "1132947",
       "tanggal_sub_transaksi": "2026-03-10",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -24154,11 +24137,11 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "6000.0",
+      "debet": "21000.0",
       "kredit": "0.0",
-      "Total": "6000.0",
+      "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132955",
@@ -24178,19 +24161,19 @@
       "loaded_at": "1.791712404694E9"
     },
     {
-      "id_sub_transaksi": "1133062",
+      "id_sub_transaksi": "1132955",
       "tanggal_sub_transaksi": "2026-03-10",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MOKHAMAD YUNUS",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Jasa",
+      "nama_penerima": "MUHAMAD JUHAN DWI SURYANTO",
+      "nama_sub_penerima": "PT Asuka Intiblast Indonesia",
+      "operasional": "Diskon Rikjang",
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "20800.0",
+      "debet": "6000.0",
       "kredit": "0.0",
-      "Total": "20800.0",
+      "Total": "6000.0",
       "Segment": null,
       "loaded_at": "1.791712816758E9"
     },
@@ -24210,6 +24193,23 @@
       "Total": "20800.0",
       "Segment": null,
       "loaded_at": "1.791712404694E9"
+    },
+    {
+      "id_sub_transaksi": "1133062",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MOKHAMAD YUNUS",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Jasa",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "20800.0",
+      "kredit": "0.0",
+      "Total": "20800.0",
+      "Segment": null,
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1133064",
@@ -24260,7 +24260,7 @@
       "kredit": "0.0",
       "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1133066",
@@ -24277,7 +24277,7 @@
       "kredit": "0.0",
       "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1133075",
@@ -24328,7 +24328,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1133080",
@@ -24345,24 +24345,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
-    },
-    {
-      "id_sub_transaksi": "1133088",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MOKHAMAD YUNUS",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11600.0",
-      "kredit": "0.0",
-      "Total": "11600.0",
-      "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1133088",
@@ -24380,6 +24363,23 @@
       "Total": "11600.0",
       "Segment": null,
       "loaded_at": "1.791712816758E9"
+    },
+    {
+      "id_sub_transaksi": "1133088",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MOKHAMAD YUNUS",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11600.0",
+      "kredit": "0.0",
+      "Total": "11600.0",
+      "Segment": null,
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1133101",
@@ -24430,7 +24430,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1133102",
@@ -24447,7 +24447,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1133103",
@@ -24498,7 +24498,7 @@
       "kredit": "0.0",
       "Total": "6000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1133191",
@@ -24515,7 +24515,7 @@
       "kredit": "0.0",
       "Total": "6000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1133196",
@@ -24566,7 +24566,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1133199",
@@ -24583,23 +24583,6 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
-    },
-    {
-      "id_sub_transaksi": "1133201",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "NICOLAS ARDI EKA PERMANA",
-      "nama_sub_penerima": "PT Asuka Intiblast Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "5000.0",
-      "kredit": "0.0",
-      "Total": "5000.0",
-      "Segment": null,
       "loaded_at": "1.791712816758E9"
     },
     {
@@ -24620,7 +24603,7 @@
       "loaded_at": "1.791712404694E9"
     },
     {
-      "id_sub_transaksi": "1133203",
+      "id_sub_transaksi": "1133201",
       "tanggal_sub_transaksi": "2026-03-10",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -24630,11 +24613,11 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "21000.0",
+      "debet": "5000.0",
       "kredit": "0.0",
-      "Total": "21000.0",
+      "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1133203",
@@ -24652,6 +24635,23 @@
       "Total": "21000.0",
       "Segment": null,
       "loaded_at": "1.791712816758E9"
+    },
+    {
+      "id_sub_transaksi": "1133203",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "NICOLAS ARDI EKA PERMANA",
+      "nama_sub_penerima": "PT Asuka Intiblast Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "21000.0",
+      "kredit": "0.0",
+      "Total": "21000.0",
+      "Segment": null,
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1133212",
@@ -24804,7 +24804,7 @@
       "kredit": "0.0",
       "Total": "11000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1133285",
@@ -24821,23 +24821,6 @@
       "kredit": "0.0",
       "Total": "11000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
-    },
-    {
-      "id_sub_transaksi": "1133286",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MUHAMMAD IMAM MAHMUDI",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Jasa",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "20800.0",
-      "kredit": "0.0",
-      "Total": "20800.0",
-      "Segment": null,
       "loaded_at": "1.791712404694E9"
     },
     {
@@ -24856,6 +24839,23 @@
       "Total": "20800.0",
       "Segment": null,
       "loaded_at": "1.791712816758E9"
+    },
+    {
+      "id_sub_transaksi": "1133286",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MUHAMMAD IMAM MAHMUDI",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "operasional": "Diskon Jasa",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "20800.0",
+      "kredit": "0.0",
+      "Total": "20800.0",
+      "Segment": null,
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1133298",
@@ -24906,7 +24906,7 @@
       "kredit": "0.0",
       "Total": "6000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1133299",
@@ -24923,7 +24923,7 @@
       "kredit": "0.0",
       "Total": "6000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1133304",
@@ -24974,7 +24974,7 @@
       "kredit": "0.0",
       "Total": "15000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1133314",
@@ -24991,7 +24991,7 @@
       "kredit": "0.0",
       "Total": "15000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1133315",
@@ -25076,7 +25076,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1133317",
@@ -25093,7 +25093,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1130060",
@@ -25212,7 +25212,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1130044",
@@ -25229,7 +25229,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1128766",
@@ -25348,7 +25348,7 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1128699",
@@ -25365,7 +25365,7 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1128376",
@@ -25416,7 +25416,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1131150",
@@ -25433,24 +25433,7 @@
       "kredit": "0.0",
       "Total": "37000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
-    },
-    {
-      "id_sub_transaksi": "1128144",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "NANDA SURYA PRATAMA WIBOWO",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "6000.0",
-      "kredit": "0.0",
-      "Total": "6000.0",
-      "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1128144",
@@ -25470,7 +25453,7 @@
       "loaded_at": "1.791712804688E9"
     },
     {
-      "id_sub_transaksi": "1128143",
+      "id_sub_transaksi": "1128144",
       "tanggal_sub_transaksi": "2026-03-10",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -25480,9 +25463,9 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "15000.0",
+      "debet": "6000.0",
       "kredit": "0.0",
-      "Total": "15000.0",
+      "Total": "6000.0",
       "Segment": null,
       "loaded_at": "1.791712394778E9"
     },
@@ -25502,6 +25485,23 @@
       "Total": "15000.0",
       "Segment": null,
       "loaded_at": "1.791712804688E9"
+    },
+    {
+      "id_sub_transaksi": "1128143",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "NANDA SURYA PRATAMA WIBOWO",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "15000.0",
+      "kredit": "0.0",
+      "Total": "15000.0",
+      "Segment": null,
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1128142",
@@ -25552,7 +25552,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1128120",
@@ -25569,23 +25569,6 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
-    },
-    {
-      "id_sub_transaksi": "1128093",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "NANDA SURYA PRATAMA WIBOWO",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "5000.0",
-      "kredit": "0.0",
-      "Total": "5000.0",
-      "Segment": null,
       "loaded_at": "1.791712394778E9"
     },
     {
@@ -25606,7 +25589,7 @@
       "loaded_at": "1.791712804688E9"
     },
     {
-      "id_sub_transaksi": "1128090",
+      "id_sub_transaksi": "1128093",
       "tanggal_sub_transaksi": "2026-03-10",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -25616,9 +25599,9 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "21000.0",
+      "debet": "5000.0",
       "kredit": "0.0",
-      "Total": "21000.0",
+      "Total": "5000.0",
       "Segment": null,
       "loaded_at": "1.791712394778E9"
     },
@@ -25640,7 +25623,7 @@
       "loaded_at": "1.791712804688E9"
     },
     {
-      "id_sub_transaksi": "1128089",
+      "id_sub_transaksi": "1128090",
       "tanggal_sub_transaksi": "2026-03-10",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "125 - CHECK UP GRESIK",
@@ -25650,11 +25633,11 @@
       "keterangan": "Jurnal Umum",
       "coa_code": "4.3.1",
       "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11600.0",
+      "debet": "21000.0",
       "kredit": "0.0",
-      "Total": "11600.0",
+      "Total": "21000.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1128089",
@@ -25672,6 +25655,23 @@
       "Total": "11600.0",
       "Segment": null,
       "loaded_at": "1.791712394778E9"
+    },
+    {
+      "id_sub_transaksi": "1128089",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "NANDA SURYA PRATAMA WIBOWO",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11600.0",
+      "kredit": "0.0",
+      "Total": "11600.0",
+      "Segment": null,
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1128006",
@@ -25722,7 +25722,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1127999",
@@ -25739,23 +25739,6 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
-    },
-    {
-      "id_sub_transaksi": "1127910",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "AHMAD FUAD ANWARI",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11000.0",
-      "kredit": "0.0",
-      "Total": "11000.0",
-      "Segment": null,
       "loaded_at": "1.791712804688E9"
     },
     {
@@ -25774,6 +25757,23 @@
       "Total": "11000.0",
       "Segment": null,
       "loaded_at": "1.791712394778E9"
+    },
+    {
+      "id_sub_transaksi": "1127910",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "AHMAD FUAD ANWARI",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11000.0",
+      "kredit": "0.0",
+      "Total": "11000.0",
+      "Segment": null,
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1127904",
@@ -25824,7 +25824,7 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1127903",
@@ -25841,23 +25841,6 @@
       "kredit": "0.0",
       "Total": "5000.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
-    },
-    {
-      "id_sub_transaksi": "1127902",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "AHMAD FUAD ANWARI",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "15000.0",
-      "kredit": "0.0",
-      "Total": "15000.0",
-      "Segment": null,
       "loaded_at": "1.791712394778E9"
     },
     {
@@ -25876,6 +25859,23 @@
       "Total": "15000.0",
       "Segment": null,
       "loaded_at": "1.791712804688E9"
+    },
+    {
+      "id_sub_transaksi": "1127902",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "AHMAD FUAD ANWARI",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "15000.0",
+      "kredit": "0.0",
+      "Total": "15000.0",
+      "Segment": null,
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1127889",
@@ -25960,7 +25960,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1127663",
@@ -25977,7 +25977,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1127913",
@@ -26096,7 +26096,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1128081",
@@ -26113,24 +26113,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
-    },
-    {
-      "id_sub_transaksi": "1128698",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "INSTALASI RAWAT JALAN",
-      "nama_penerima": "M SOFYAN",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "28000.0",
-      "kredit": "0.0",
-      "Total": "28000.0",
-      "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1128698",
@@ -26150,7 +26133,7 @@
       "loaded_at": "1.791712804688E9"
     },
     {
-      "id_sub_transaksi": "1129991",
+      "id_sub_transaksi": "1128698",
       "tanggal_sub_transaksi": "2026-03-10",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "INSTALASI RAWAT JALAN",
@@ -26164,7 +26147,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1129991",
@@ -26184,11 +26167,11 @@
       "loaded_at": "1.791712404694E9"
     },
     {
-      "id_sub_transaksi": "1130528",
+      "id_sub_transaksi": "1129991",
       "tanggal_sub_transaksi": "2026-03-10",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "INSTALASI RAWAT JALAN",
-      "nama_penerima": "MUHAMMAD RIZAL FAHMI",
+      "nama_penerima": "M SOFYAN",
       "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
       "operasional": "Diskon Rikjang",
       "keterangan": "Jurnal Umum",
@@ -26198,7 +26181,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1130528",
@@ -26216,6 +26199,23 @@
       "Total": "28000.0",
       "Segment": null,
       "loaded_at": "1.791712816758E9"
+    },
+    {
+      "id_sub_transaksi": "1130528",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "INSTALASI RAWAT JALAN",
+      "nama_penerima": "MUHAMMAD RIZAL FAHMI",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "28000.0",
+      "kredit": "0.0",
+      "Total": "28000.0",
+      "Segment": null,
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1130566",
@@ -26266,7 +26266,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1131136",
@@ -26283,23 +26283,6 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
-    },
-    {
-      "id_sub_transaksi": "1131145",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "INSTALASI RAWAT JALAN",
-      "nama_penerima": "EKO KHOIRUR ROSYIDIN",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "28000.0",
-      "kredit": "0.0",
-      "Total": "28000.0",
-      "Segment": null,
       "loaded_at": "1.791712404694E9"
     },
     {
@@ -26320,11 +26303,11 @@
       "loaded_at": "1.791712816758E9"
     },
     {
-      "id_sub_transaksi": "1131627",
+      "id_sub_transaksi": "1131145",
       "tanggal_sub_transaksi": "2026-03-10",
       "nama_sub_unit": "[9220] MCU",
       "nama_cc": "INSTALASI RAWAT JALAN",
-      "nama_penerima": "AGUS SUYONO",
+      "nama_penerima": "EKO KHOIRUR ROSYIDIN",
       "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
       "operasional": "Diskon Rikjang",
       "keterangan": "Jurnal Umum",
@@ -26334,7 +26317,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1131627",
@@ -26352,6 +26335,23 @@
       "Total": "28000.0",
       "Segment": null,
       "loaded_at": "1.791712404694E9"
+    },
+    {
+      "id_sub_transaksi": "1131627",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "INSTALASI RAWAT JALAN",
+      "nama_penerima": "AGUS SUYONO",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "28000.0",
+      "kredit": "0.0",
+      "Total": "28000.0",
+      "Segment": null,
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1131638",
@@ -26402,7 +26402,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132271",
@@ -26419,24 +26419,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
-    },
-    {
-      "id_sub_transaksi": "1132279",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "INSTALASI RAWAT JALAN",
-      "nama_penerima": "EKO VARDIANSYAH",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "28000.0",
-      "kredit": "0.0",
-      "Total": "28000.0",
-      "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132279",
@@ -26454,6 +26437,23 @@
       "Total": "28000.0",
       "Segment": null,
       "loaded_at": "1.791712816758E9"
+    },
+    {
+      "id_sub_transaksi": "1132279",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "INSTALASI RAWAT JALAN",
+      "nama_penerima": "EKO VARDIANSYAH",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "28000.0",
+      "kredit": "0.0",
+      "Total": "28000.0",
+      "Segment": null,
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132444",
@@ -26504,7 +26504,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132450",
@@ -26521,24 +26521,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
-    },
-    {
-      "id_sub_transaksi": "1132544",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "INSTALASI RAWAT JALAN",
-      "nama_penerima": "MOHAMMAD FAJAR ACHFAN",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "28000.0",
-      "kredit": "0.0",
-      "Total": "28000.0",
-      "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132544",
@@ -26556,6 +26539,23 @@
       "Total": "28000.0",
       "Segment": null,
       "loaded_at": "1.791712816758E9"
+    },
+    {
+      "id_sub_transaksi": "1132544",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "INSTALASI RAWAT JALAN",
+      "nama_penerima": "MOHAMMAD FAJAR ACHFAN",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "28000.0",
+      "kredit": "0.0",
+      "Total": "28000.0",
+      "Segment": null,
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132569",
@@ -26623,7 +26623,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1133176",
@@ -26640,7 +26640,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1133060",
@@ -26776,7 +26776,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1127873",
@@ -26793,24 +26793,7 @@
       "kredit": "0.0",
       "Total": "20800.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
-    },
-    {
-      "id_sub_transaksi": "1127784",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MUHAMMAD ANGGA FARDIANSYAH",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "11000.0",
-      "kredit": "0.0",
-      "Total": "11000.0",
-      "Segment": null,
-      "loaded_at": "1.791712804688E9"
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1127784",
@@ -26828,6 +26811,23 @@
       "Total": "11000.0",
       "Segment": null,
       "loaded_at": "1.791712394778E9"
+    },
+    {
+      "id_sub_transaksi": "1127784",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MUHAMMAD ANGGA FARDIANSYAH",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "11000.0",
+      "kredit": "0.0",
+      "Total": "11000.0",
+      "Segment": null,
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1132763",
@@ -26861,7 +26861,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132700",
@@ -26878,7 +26878,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132590",
@@ -26929,7 +26929,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132488",
@@ -26946,7 +26946,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132371",
@@ -26997,7 +26997,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132206",
@@ -27014,7 +27014,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1131249",
@@ -27031,24 +27031,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
-    },
-    {
-      "id_sub_transaksi": "1127781",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "125 - CHECK UP GRESIK",
-      "nama_penerima": "MUHAMMAD ANGGA FARDIANSYAH",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "6000.0",
-      "kredit": "0.0",
-      "Total": "6000.0",
-      "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1127781",
@@ -27068,6 +27051,23 @@
       "loaded_at": "1.791712804688E9"
     },
     {
+      "id_sub_transaksi": "1127781",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "125 - CHECK UP GRESIK",
+      "nama_penerima": "MUHAMMAD ANGGA FARDIANSYAH",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "6000.0",
+      "kredit": "0.0",
+      "Total": "6000.0",
+      "Segment": null,
+      "loaded_at": "1.791712394778E9"
+    },
+    {
       "id_sub_transaksi": "1131249",
       "tanggal_sub_transaksi": "2026-03-10",
       "nama_sub_unit": "[9220] MCU",
@@ -27082,24 +27082,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
-    },
-    {
-      "id_sub_transaksi": "1130977",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
-      "nama_penerima": "MUHAMMAD RIZAL FAHMI",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "726360.0",
-      "kredit": "0.0",
-      "Total": "726360.0",
-      "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1130977",
@@ -27117,6 +27100,23 @@
       "Total": "726360.0",
       "Segment": null,
       "loaded_at": "1.791712816758E9"
+    },
+    {
+      "id_sub_transaksi": "1130977",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "122 - INSTALASI LABORATORIUM GRESIK",
+      "nama_penerima": "MUHAMMAD RIZAL FAHMI",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "726360.0",
+      "kredit": "0.0",
+      "Total": "726360.0",
+      "Segment": null,
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1128789",
@@ -27167,7 +27167,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1127764",
@@ -27184,7 +27184,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1127761",
@@ -27388,7 +27388,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1127626",
@@ -27405,7 +27405,7 @@
       "kredit": "0.0",
       "Total": "11600.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1105510",
@@ -27490,7 +27490,7 @@
       "kredit": "0.0",
       "Total": "170000.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1105514",
@@ -27507,23 +27507,6 @@
       "kredit": "0.0",
       "Total": "170000.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
-    },
-    {
-      "id_sub_transaksi": "1105516",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9123] KAMAR OPERASI",
-      "nama_cc": "121 - INSTALASI BEDAH SENTRAL (IBS)",
-      "nama_penerima": "tyas.aji",
-      "nama_sub_penerima": "tyas.aji",
-      "operasional": "Pemakaian 487, (939) Gunting Besar, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (17421)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.8.2",
-      "Nama_COA": "COA 5.8.2",
-      "debet": "10000.0",
-      "kredit": "0.0",
-      "Total": "10000.0",
-      "Segment": null,
       "loaded_at": "1.791712769211E9"
     },
     {
@@ -27544,21 +27527,21 @@
       "loaded_at": "1.791712360848E9"
     },
     {
-      "id_sub_transaksi": "1132732",
+      "id_sub_transaksi": "1105516",
       "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "123 - RADIOLOGI GRESIK",
-      "nama_penerima": "MUHAMMAD FAUSI ASRORI",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
+      "nama_sub_unit": "[9123] KAMAR OPERASI",
+      "nama_cc": "121 - INSTALASI BEDAH SENTRAL (IBS)",
+      "nama_penerima": "tyas.aji",
+      "nama_sub_penerima": "tyas.aji",
+      "operasional": "Pemakaian 487, (939) Gunting Besar, (26) 121 - INSTALASI BEDAH SENTRAL (IBS), Inventori ID (17421)",
       "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "37000.0",
+      "coa_code": "5.8.2",
+      "Nama_COA": "COA 5.8.2",
+      "debet": "10000.0",
       "kredit": "0.0",
-      "Total": "37000.0",
+      "Total": "10000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1132732",
@@ -27578,6 +27561,23 @@
       "loaded_at": "1.791712816758E9"
     },
     {
+      "id_sub_transaksi": "1132732",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "123 - RADIOLOGI GRESIK",
+      "nama_penerima": "MUHAMMAD FAUSI ASRORI",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "37000.0",
+      "kredit": "0.0",
+      "Total": "37000.0",
+      "Segment": null,
+      "loaded_at": "1.791712404694E9"
+    },
+    {
       "id_sub_transaksi": "1128247",
       "tanggal_sub_transaksi": "2026-03-10",
       "nama_sub_unit": "[9220] MCU",
@@ -27626,7 +27626,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1127998",
@@ -27643,7 +27643,7 @@
       "kredit": "0.0",
       "Total": "726360.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1127704",
@@ -27711,7 +27711,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132662",
@@ -27728,7 +27728,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132668",
@@ -27813,7 +27813,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132738",
@@ -27830,7 +27830,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132875",
@@ -28000,7 +28000,7 @@
       "kredit": "0.0",
       "Total": "37000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1133007",
@@ -28034,7 +28034,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1133132",
@@ -28051,7 +28051,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1133137",
@@ -28119,7 +28119,7 @@
       "kredit": "0.0",
       "Total": "37000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1133149",
@@ -28136,23 +28136,6 @@
       "kredit": "0.0",
       "Total": "37000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
-    },
-    {
-      "id_sub_transaksi": "1133269",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "123 - RADIOLOGI GRESIK",
-      "nama_penerima": "MUHAMMAD IMAM MAHMUDI",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "37000.0",
-      "kredit": "0.0",
-      "Total": "37000.0",
-      "Segment": null,
       "loaded_at": "1.791712404694E9"
     },
     {
@@ -28171,6 +28154,23 @@
       "Total": "37000.0",
       "Segment": null,
       "loaded_at": "1.791712816758E9"
+    },
+    {
+      "id_sub_transaksi": "1133269",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "123 - RADIOLOGI GRESIK",
+      "nama_penerima": "MUHAMMAD IMAM MAHMUDI",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "37000.0",
+      "kredit": "0.0",
+      "Total": "37000.0",
+      "Segment": null,
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1133137",
@@ -28204,7 +28204,7 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1133260",
@@ -28221,23 +28221,6 @@
       "kredit": "0.0",
       "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
-    },
-    {
-      "id_sub_transaksi": "1133267",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "INSTALASI RAWAT JALAN",
-      "nama_penerima": "MUHAMMAD IMAM MAHMUDI",
-      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "28000.0",
-      "kredit": "0.0",
-      "Total": "28000.0",
-      "Segment": null,
       "loaded_at": "1.791712404694E9"
     },
     {
@@ -28258,21 +28241,21 @@
       "loaded_at": "1.791712816758E9"
     },
     {
-      "id_sub_transaksi": "1081142",
+      "id_sub_transaksi": "1133267",
       "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[8021] Personalia",
-      "nama_cc": "Non CC",
-      "nama_penerima": "ibnu.chris",
-      "nama_sub_penerima": "may.azmianty",
-      "operasional": "Alokasi 88 - TUNJ&IURAN DPLK BNI BLN. MARET 2026 - Manual",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "INSTALASI RAWAT JALAN",
+      "nama_penerima": "MUHAMMAD IMAM MAHMUDI",
+      "nama_sub_penerima": "PT. Asuka Engineering Indonesia",
+      "operasional": "Diskon Rikjang",
       "keterangan": "Jurnal Umum",
-      "coa_code": "5.1.6",
-      "Nama_COA": "COA 5.1.6",
-      "debet": "4405000.0",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "28000.0",
       "kredit": "0.0",
-      "Total": "4405000.0",
+      "Total": "28000.0",
       "Segment": null,
-      "loaded_at": "1.79171272352E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1081142",
@@ -28292,6 +28275,23 @@
       "loaded_at": "1.791712319353E9"
     },
     {
+      "id_sub_transaksi": "1081142",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[8021] Personalia",
+      "nama_cc": "Non CC",
+      "nama_penerima": "ibnu.chris",
+      "nama_sub_penerima": "may.azmianty",
+      "operasional": "Alokasi 88 - TUNJ&IURAN DPLK BNI BLN. MARET 2026 - Manual",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.1.6",
+      "Nama_COA": "COA 5.1.6",
+      "debet": "4405000.0",
+      "kredit": "0.0",
+      "Total": "4405000.0",
+      "Segment": null,
+      "loaded_at": "1.79171272352E9"
+    },
+    {
       "id_sub_transaksi": "1108229",
       "tanggal_sub_transaksi": "2026-03-10",
       "nama_sub_unit": "[8017] PEMASARAN & PENJUALAN",
@@ -28340,7 +28340,7 @@
       "kredit": "0.0",
       "Total": "600000.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1108230",
@@ -28357,7 +28357,7 @@
       "kredit": "0.0",
       "Total": "600000.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1108297",
@@ -28408,7 +28408,7 @@
       "kredit": "0.0",
       "Total": "1064000.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1108357",
@@ -28425,7 +28425,7 @@
       "kredit": "0.0",
       "Total": "1064000.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1108425",
@@ -28510,7 +28510,7 @@
       "kredit": "0.0",
       "Total": "3000000.0",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1108427",
@@ -28527,7 +28527,7 @@
       "kredit": "0.0",
       "Total": "3000000.0",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1108478",
@@ -28680,7 +28680,7 @@
       "kredit": "0.0",
       "Total": "294080.0",
       "Segment": null,
-      "loaded_at": "1.791712471502E9"
+      "loaded_at": "1.791712896467E9"
     },
     {
       "id_sub_transaksi": "1751384",
@@ -28697,24 +28697,7 @@
       "kredit": "0.0",
       "Total": "294080.0",
       "Segment": null,
-      "loaded_at": "1.791712896467E9"
-    },
-    {
-      "id_sub_transaksi": "1109131",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9205] POLIKLINIK FISIOTERAPI",
-      "nama_cc": "RUANG FISIOTERAPI",
-      "nama_penerima": "hana.thrisminarsih",
-      "nama_sub_penerima": "hana.thrisminarsih",
-      "operasional": "Pemakaian 489, (1043) Isi Staples HD 10 (Kecil), (114) RUANG FISIOTERAPI, Inventori ID (74429)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "5.8.2",
-      "Nama_COA": "COA 5.8.2",
-      "debet": "59162.2",
-      "kredit": "0.0",
-      "Total": "59162.2",
-      "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712471502E9"
     },
     {
       "id_sub_transaksi": "1109131",
@@ -28732,6 +28715,23 @@
       "Total": "59162.2",
       "Segment": null,
       "loaded_at": "1.791712360848E9"
+    },
+    {
+      "id_sub_transaksi": "1109131",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9205] POLIKLINIK FISIOTERAPI",
+      "nama_cc": "RUANG FISIOTERAPI",
+      "nama_penerima": "hana.thrisminarsih",
+      "nama_sub_penerima": "hana.thrisminarsih",
+      "operasional": "Pemakaian 489, (1043) Isi Staples HD 10 (Kecil), (114) RUANG FISIOTERAPI, Inventori ID (74429)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "5.8.2",
+      "Nama_COA": "COA 5.8.2",
+      "debet": "59162.2",
+      "kredit": "0.0",
+      "Total": "59162.2",
+      "Segment": null,
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1109147",
@@ -28782,7 +28782,7 @@
       "kredit": "0.0",
       "Total": "166650.6",
       "Segment": null,
-      "loaded_at": "1.791712769211E9"
+      "loaded_at": "1.791712360848E9"
     },
     {
       "id_sub_transaksi": "1109152",
@@ -28799,7 +28799,7 @@
       "kredit": "0.0",
       "Total": "166650.6",
       "Segment": null,
-      "loaded_at": "1.791712360848E9"
+      "loaded_at": "1.791712769211E9"
     },
     {
       "id_sub_transaksi": "1629852",
@@ -28850,7 +28850,7 @@
       "kredit": "0.0",
       "Total": "37000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1128693",
@@ -28867,7 +28867,7 @@
       "kredit": "0.0",
       "Total": "37000.0",
       "Segment": null,
-      "loaded_at": "1.791712394778E9"
+      "loaded_at": "1.791712804688E9"
     },
     {
       "id_sub_transaksi": "1104801",
@@ -28901,23 +28901,6 @@
       "kredit": "0.0",
       "Total": "37000.0",
       "Segment": null,
-      "loaded_at": "1.791712804688E9"
-    },
-    {
-      "id_sub_transaksi": "1128094",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "123 - RADIOLOGI GRESIK",
-      "nama_penerima": "NANDA SURYA PRATAMA WIBOWO",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "37000.0",
-      "kredit": "0.0",
-      "Total": "37000.0",
-      "Segment": null,
       "loaded_at": "1.791712394778E9"
     },
     {
@@ -28936,6 +28919,23 @@
       "Total": "37000.0",
       "Segment": null,
       "loaded_at": "1.791712804688E9"
+    },
+    {
+      "id_sub_transaksi": "1128094",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "123 - RADIOLOGI GRESIK",
+      "nama_penerima": "NANDA SURYA PRATAMA WIBOWO",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "37000.0",
+      "kredit": "0.0",
+      "Total": "37000.0",
+      "Segment": null,
+      "loaded_at": "1.791712394778E9"
     },
     {
       "id_sub_transaksi": "1127880",
@@ -29122,7 +29122,7 @@
       "kredit": "0.0",
       "Total": "37000.0",
       "Segment": null,
-      "loaded_at": "1.791712404694E9"
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1132451",
@@ -29139,24 +29139,7 @@
       "kredit": "0.0",
       "Total": "37000.0",
       "Segment": null,
-      "loaded_at": "1.791712816758E9"
-    },
-    {
-      "id_sub_transaksi": "1132306",
-      "tanggal_sub_transaksi": "2026-03-10",
-      "nama_sub_unit": "[9220] MCU",
-      "nama_cc": "123 - RADIOLOGI GRESIK",
-      "nama_penerima": "EKO VARDIANSYAH",
-      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
-      "operasional": "Diskon Rikjang",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.3.1",
-      "Nama_COA": "DISCOUNT PENJUALAN",
-      "debet": "37000.0",
-      "kredit": "0.0",
-      "Total": "37000.0",
-      "Segment": null,
-      "loaded_at": "1.791712816758E9"
+      "loaded_at": "1.791712404694E9"
     },
     {
       "id_sub_transaksi": "1132306",
@@ -29174,6 +29157,23 @@
       "Total": "37000.0",
       "Segment": null,
       "loaded_at": "1.791712404694E9"
+    },
+    {
+      "id_sub_transaksi": "1132306",
+      "tanggal_sub_transaksi": "2026-03-10",
+      "nama_sub_unit": "[9220] MCU",
+      "nama_cc": "123 - RADIOLOGI GRESIK",
+      "nama_penerima": "EKO VARDIANSYAH",
+      "nama_sub_penerima": "PT. Hikari Teknologi Indonesia",
+      "operasional": "Diskon Rikjang",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.3.1",
+      "Nama_COA": "DISCOUNT PENJUALAN",
+      "debet": "37000.0",
+      "kredit": "0.0",
+      "Total": "37000.0",
+      "Segment": null,
+      "loaded_at": "1.791712816758E9"
     },
     {
       "id_sub_transaksi": "1131657",
