@@ -1,11 +1,6 @@
 {
-  "generated_at": "2026-12-26T01:36:30.837Z",
+  "generated_at": "2026-12-27T01:36:30.820Z",
   "pendapatan_harian": [
-    {
-      "tanggal": "2026-09-27",
-      "total_kredit": "7.6854217956E8",
-      "total_debet": "7.6854217956E8"
-    },
     {
       "tanggal": "2026-09-28",
       "total_kredit": "5.06442603482E9",
@@ -473,45 +468,27 @@
       "net": "9.8335522376E8"
     },
     {
-      "nama_sub_unit": "102-Gudang Obat PT CN ",
-      "total_kredit": "3653685.59",
-      "total_debet": "0.0",
-      "net": "3653685.59"
-    },
-    {
       "nama_sub_unit": "[9332] POLI SPESIALIS VIP BEDAH TULANG",
       "total_kredit": "9178450.98",
       "total_debet": "9178450.98",
       "net": "0.0"
     },
     {
-      "nama_sub_unit": "[9257] USG-ICU",
-      "total_kredit": "4.469236625E7",
-      "total_debet": "4.469236625E7",
+      "nama_sub_unit": "[9214] Poli Spesialis VIP",
+      "total_kredit": "8021688.11",
+      "total_debet": "8021688.11",
       "net": "0.0"
     },
     {
-      "nama_sub_unit": "[9231] OKUPASI TERAPI",
-      "total_kredit": "8.7509449316E8",
-      "total_debet": "8.7509449316E8",
+      "nama_sub_unit": "[9299] POLI SPESIALIS GIGI PERIODONSIA",
+      "total_kredit": "3.319696947E7",
+      "total_debet": "3.319696947E7",
       "net": "0.0"
     },
     {
-      "nama_sub_unit": "[8002] Legal Governance Risk Compliance (LGRC)",
-      "total_kredit": "624891.0",
-      "total_debet": "624891.0",
-      "net": "0.0"
-    },
-    {
-      "nama_sub_unit": "[9297] POLI SPESIALIS VIP JANTUNG",
-      "total_kredit": "1.931082225E7",
-      "total_debet": "1.931082225E7",
-      "net": "0.0"
-    },
-    {
-      "nama_sub_unit": "Non CC",
-      "total_kredit": "5.7030229108E8",
-      "total_debet": "5.7030229108E8",
+      "nama_sub_unit": "[9206] Poli Bedah Plastik",
+      "total_kredit": "1.0538565836E8",
+      "total_debet": "1.0538565836E8",
       "net": "0.0"
     },
     {
@@ -521,15 +498,21 @@
       "net": "0.0"
     },
     {
-      "nama_sub_unit": "[9232] Poli Spesialis VIP Obgyn",
-      "total_kredit": "2.0816192477E8",
-      "total_debet": "2.0816192477E8",
+      "nama_sub_unit": "[9263] POLI SPESIALIS VIP PENYAKIT DALAM",
+      "total_kredit": "1.3736046859E8",
+      "total_debet": "1.3736046859E8",
       "net": "0.0"
     },
     {
-      "nama_sub_unit": "[9262] POLI SPESIALIS VIP NEUROLOGI",
-      "total_kredit": "4.009541649E7",
-      "total_debet": "4.009541649E7",
+      "nama_sub_unit": "[9231] OKUPASI TERAPI",
+      "total_kredit": "8.7509449316E8",
+      "total_debet": "8.7509449316E8",
+      "net": "0.0"
+    },
+    {
+      "nama_sub_unit": "Non CC",
+      "total_kredit": "5.6575182408E8",
+      "total_debet": "5.6575182408E8",
       "net": "0.0"
     },
     {
@@ -539,9 +522,45 @@
       "net": "0.0"
     },
     {
-      "nama_sub_unit": "[9214] Poli Spesialis VIP",
-      "total_kredit": "8021688.11",
-      "total_debet": "8021688.11",
+      "nama_sub_unit": "[9262] POLI SPESIALIS VIP NEUROLOGI",
+      "total_kredit": "4.009541649E7",
+      "total_debet": "4.009541649E7",
+      "net": "0.0"
+    },
+    {
+      "nama_sub_unit": "[9293] POLI SPESIALIS VIP ANDROLOGI",
+      "total_kredit": "3.135481217E7",
+      "total_debet": "3.135481217E7",
+      "net": "0.0"
+    },
+    {
+      "nama_sub_unit": "[8002] Legal Governance Risk Compliance (LGRC)",
+      "total_kredit": "624891.0",
+      "total_debet": "624891.0",
+      "net": "0.0"
+    },
+    {
+      "nama_sub_unit": "[9257] USG-ICU",
+      "total_kredit": "4.469236625E7",
+      "total_debet": "4.469236625E7",
+      "net": "0.0"
+    },
+    {
+      "nama_sub_unit": "[9194] Spesialis Onkologi",
+      "total_kredit": "1.042728576529E10",
+      "total_debet": "1.042728576529E10",
+      "net": "0.0"
+    },
+    {
+      "nama_sub_unit": "[9297] POLI SPESIALIS VIP JANTUNG",
+      "total_kredit": "1.931082225E7",
+      "total_debet": "1.931082225E7",
+      "net": "0.0"
+    },
+    {
+      "nama_sub_unit": "[9233] Poli Spesialis VIP Anak",
+      "total_kredit": "3.999789241E7",
+      "total_debet": "3.999789241E7",
       "net": "0.0"
     },
     {
@@ -557,45 +576,15 @@
       "net": "0.0"
     },
     {
-      "nama_sub_unit": "[9233] Poli Spesialis VIP Anak",
-      "total_kredit": "3.999789241E7",
-      "total_debet": "3.999789241E7",
-      "net": "0.0"
-    },
-    {
-      "nama_sub_unit": "[9263] POLI SPESIALIS VIP PENYAKIT DALAM",
-      "total_kredit": "1.3736046859E8",
-      "total_debet": "1.3736046859E8",
-      "net": "0.0"
-    },
-    {
-      "nama_sub_unit": "[9206] Poli Bedah Plastik",
-      "total_kredit": "1.0538565836E8",
-      "total_debet": "1.0538565836E8",
-      "net": "0.0"
-    },
-    {
-      "nama_sub_unit": "[9194] Spesialis Onkologi",
-      "total_kredit": "1.042728576529E10",
-      "total_debet": "1.042728576529E10",
-      "net": "0.0"
-    },
-    {
-      "nama_sub_unit": "[9293] POLI SPESIALIS VIP ANDROLOGI",
-      "total_kredit": "3.135481217E7",
-      "total_debet": "3.135481217E7",
+      "nama_sub_unit": "[9232] Poli Spesialis VIP Obgyn",
+      "total_kredit": "2.0816192477E8",
+      "total_debet": "2.0816192477E8",
       "net": "0.0"
     },
     {
       "nama_sub_unit": "[9331] POLI SPESIALIS VIP BEDAH PLASTIK",
       "total_kredit": "877500.0",
       "total_debet": "877500.0",
-      "net": "0.0"
-    },
-    {
-      "nama_sub_unit": "[9299] POLI SPESIALIS GIGI PERIODONSIA",
-      "total_kredit": "3.319696947E7",
-      "total_debet": "3.319696947E7",
       "net": "0.0"
     },
     {
@@ -611,51 +600,15 @@
       "net": "-1197985.0"
     },
     {
-      "nama_sub_unit": "[9193] Poli Bedah Urologi",
-      "total_kredit": "2.86328055322E9",
-      "total_debet": "2.86479946422E9",
-      "net": "-1518911.0"
-    },
-    {
-      "nama_sub_unit": "[9208] POLI GERIATRI",
-      "total_kredit": "8092183.32",
-      "total_debet": "9611094.32",
-      "net": "-1518911.0"
-    },
-    {
       "nama_sub_unit": "[9188] POLI ONKOLOGI - PARU",
       "total_kredit": "0.0",
       "total_debet": "1518911.0",
       "net": "-1518911.0"
     },
     {
-      "nama_sub_unit": "[9280] Poli BTKV",
-      "total_kredit": "1.5389559555E8",
-      "total_debet": "1.5541450655E8",
-      "net": "-1518911.0"
-    },
-    {
-      "nama_sub_unit": "[9199] Poli Bedah Saraf",
-      "total_kredit": "7.385985194E7",
-      "total_debet": "7.537876294E7",
-      "net": "-1518911.0"
-    },
-    {
-      "nama_sub_unit": "[9201] Poli Gigi Orthodontia",
-      "total_kredit": "6.45046E7",
-      "total_debet": "6.6023511E7",
-      "net": "-1518911.0"
-    },
-    {
-      "nama_sub_unit": "[9182] POLIKLINIK PSIKOLOGI",
-      "total_kredit": "0.0",
-      "total_debet": "1518911.0",
-      "net": "-1518911.0"
-    },
-    {
-      "nama_sub_unit": "[9215] POLIKLINIK GIZI",
-      "total_kredit": "3470000.0",
-      "total_debet": "4988911.0",
+      "nama_sub_unit": "[9179] POLI KOSMETIK",
+      "total_kredit": "7.282378463E7",
+      "total_debet": "7.434269563E7",
       "net": "-1518911.0"
     },
     {
@@ -665,9 +618,45 @@
       "net": "-1518911.0"
     },
     {
-      "nama_sub_unit": "[9179] POLI KOSMETIK",
-      "total_kredit": "7.282378463E7",
-      "total_debet": "7.434269563E7",
+      "nama_sub_unit": "[9208] POLI GERIATRI",
+      "total_kredit": "8092183.32",
+      "total_debet": "9611094.32",
+      "net": "-1518911.0"
+    },
+    {
+      "nama_sub_unit": "[9201] Poli Gigi Orthodontia",
+      "total_kredit": "6.45046E7",
+      "total_debet": "6.6023511E7",
+      "net": "-1518911.0"
+    },
+    {
+      "nama_sub_unit": "[9199] Poli Bedah Saraf",
+      "total_kredit": "7.385985194E7",
+      "total_debet": "7.537876294E7",
+      "net": "-1518911.0"
+    },
+    {
+      "nama_sub_unit": "[9280] Poli BTKV",
+      "total_kredit": "1.5389559555E8",
+      "total_debet": "1.5541450655E8",
+      "net": "-1518911.0"
+    },
+    {
+      "nama_sub_unit": "[9193] Poli Bedah Urologi",
+      "total_kredit": "2.86328055322E9",
+      "total_debet": "2.86479946422E9",
+      "net": "-1518911.0"
+    },
+    {
+      "nama_sub_unit": "[9215] POLIKLINIK GIZI",
+      "total_kredit": "3470000.0",
+      "total_debet": "4988911.0",
+      "net": "-1518911.0"
+    },
+    {
+      "nama_sub_unit": "[9182] POLIKLINIK PSIKOLOGI",
+      "total_kredit": "0.0",
+      "total_debet": "1518911.0",
       "net": "-1518911.0"
     },
     {
@@ -756,14 +745,14 @@
     },
     {
       "nama_sub_unit": "[9198] Poli Bedah Orthopedi",
-      "total_kredit": "3.27686157826E9",
-      "total_debet": "3.32446529076E9",
+      "total_kredit": "3.26948198826E9",
+      "total_debet": "3.31708570076E9",
       "net": "-4.76037125E7"
     },
     {
       "nama_sub_unit": "INSTALASI RAWAT JALAN",
-      "total_kredit": "1.4991432545E8",
-      "total_debet": "1.9757841112E8",
+      "total_kredit": "1.4942632545E8",
+      "total_debet": "1.9709041112E8",
       "net": "-4.766408567E7"
     },
     {
@@ -870,8 +859,8 @@
     },
     {
       "nama_sub_unit": "[9149] RUANG PERAWATAN STANDAR",
-      "total_kredit": "3.09204462993E9",
-      "total_debet": "3.28454373145E9",
+      "total_kredit": "3.05967777849E9",
+      "total_debet": "3.25217688001E9",
       "net": "-1.9249910152E8"
     },
     {
@@ -888,8 +877,8 @@
     },
     {
       "nama_sub_unit": "[9147] RUANG PERAWATAN NEONATAL",
-      "total_kredit": "1.19257162626E9",
-      "total_debet": "1.42121889256E9",
+      "total_kredit": "1.18094255952E9",
+      "total_debet": "1.40958982582E9",
       "net": "-2.286472663E8"
     },
     {
@@ -912,8 +901,8 @@
     },
     {
       "nama_sub_unit": "[9630] RUANG PERAWATAN PAVILYUN 3",
-      "total_kredit": "4.0562545114E9",
-      "total_debet": "4.38347989894E9",
+      "total_kredit": "4.02149369421E9",
+      "total_debet": "4.34871908175E9",
       "net": "-3.2722538754E8"
     },
     {
@@ -954,8 +943,8 @@
     },
     {
       "nama_sub_unit": "[9185] KEMOTERAPI",
-      "total_kredit": "7.81827720598E9",
-      "total_debet": "8.26598975758E9",
+      "total_kredit": "7.80697726298E9",
+      "total_debet": "8.25468981458E9",
       "net": "-4.477125516E8"
     },
     {
@@ -972,8 +961,8 @@
     },
     {
       "nama_sub_unit": "[9146] RUANG PERAWATAN KEBIDANAN & PENY. KANDUNGAN",
-      "total_kredit": "3.64211625933E9",
-      "total_debet": "4.16105227137E9",
+      "total_kredit": "3.63292001917E9",
+      "total_debet": "4.15185603121E9",
       "net": "-5.1893601204E8"
     },
     {
@@ -984,8 +973,8 @@
     },
     {
       "nama_sub_unit": "[9145] RUANG PERAWATAN ICU",
-      "total_kredit": "6.89041564891E9",
-      "total_debet": "7.50884152477E9",
+      "total_kredit": "6.81489944854E9",
+      "total_debet": "7.4333253244E9",
       "net": "-6.1842587586E8"
     },
     {
@@ -996,8 +985,8 @@
     },
     {
       "nama_sub_unit": "[9205] POLIKLINIK FISIOTERAPI",
-      "total_kredit": "4.04162294742E9",
-      "total_debet": "4.66800133405E9",
+      "total_kredit": "4.04137860542E9",
+      "total_debet": "4.66775699205E9",
       "net": "-6.2637838663E8"
     },
     {
@@ -1008,8 +997,8 @@
     },
     {
       "nama_sub_unit": "[9143] RUANG PERAWATAN PENYAKIT DALAM II",
-      "total_kredit": "2.14585346984E9",
-      "total_debet": "2.79592793808E9",
+      "total_kredit": "2.11144129019E9",
+      "total_debet": "2.76151575843E9",
       "net": "-6.5007446824E8"
     },
     {
@@ -1026,38 +1015,38 @@
     },
     {
       "nama_sub_unit": "[9620] RUANG PERAWATAN PAVILYUN 2",
-      "total_kredit": "5.04958749199E9",
-      "total_debet": "5.7968641502E9",
+      "total_kredit": "4.94090495589E9",
+      "total_debet": "5.6881816141E9",
       "net": "-7.4727665821E8"
     },
     {
       "nama_sub_unit": "[9154] RUANG PERAWATAN PAVILYUN 1",
-      "total_kredit": "6.75934295042E9",
-      "total_debet": "7.55100456139E9",
+      "total_kredit": "6.69847738195E9",
+      "total_debet": "7.49013899292E9",
       "net": "-7.9166161097E8"
     },
     {
       "nama_sub_unit": "[9142] RUANG PERAWATAN PENYAKIT DALAM I",
-      "total_kredit": "3.12553774141E9",
-      "total_debet": "3.93183339143E9",
+      "total_kredit": "3.11470802152E9",
+      "total_debet": "3.92100367154E9",
       "net": "-8.0629565002E8"
     },
     {
       "nama_sub_unit": "[9819] DEPO FARMASI IGD",
-      "total_kredit": "1.03573495803E9",
-      "total_debet": "2.00222305458E9",
-      "net": "-9.6648809655E8"
+      "total_kredit": "1.03014695293E9",
+      "total_debet": "1.99631973918E9",
+      "net": "-9.6617278625E8"
     },
     {
       "nama_sub_unit": "[9144] RUANG PERAWATAN PENYAKIT BEDAH & ANAK",
-      "total_kredit": "9.59704865546E9",
-      "total_debet": "1.074960789588E10",
+      "total_kredit": "9.54289397168E9",
+      "total_debet": "1.06954532121E10",
       "net": "-1.15255924042E9"
     },
     {
       "nama_sub_unit": "[9111] INSTALASI GAWAT DARURAT",
-      "total_kredit": "2.162671668271E10",
-      "total_debet": "2.299589690973E10",
+      "total_kredit": "2.144799405341E10",
+      "total_debet": "2.281717428043E10",
       "net": "-1.36918022702E9"
     },
     {
@@ -1068,8 +1057,8 @@
     },
     {
       "nama_sub_unit": "[9184] Hemodialisis",
-      "total_kredit": "1.208886280183E10",
-      "total_debet": "1.398590315848E10",
+      "total_kredit": "1.201903310183E10",
+      "total_debet": "1.391607345848E10",
       "net": "-1.89704035665E9"
     },
     {
@@ -1080,20 +1069,20 @@
     },
     {
       "nama_sub_unit": "[9130] FARMASI RAWAT INAP",
-      "total_kredit": "1.51824807727E9",
-      "total_debet": "3.89411669027E9",
-      "net": "-2.375868613E9"
+      "total_kredit": "1.51416678421E9",
+      "total_debet": "3.88380438414E9",
+      "net": "-2.36963759993E9"
     },
     {
       "nama_sub_unit": "[9123] KAMAR OPERASI",
-      "total_kredit": "2.132507097874E10",
-      "total_debet": "2.397774542016E10",
-      "net": "-2.65267444142E9"
+      "total_kredit": "2.128547967981E10",
+      "total_debet": "2.393927342123E10",
+      "net": "-2.65379374142E9"
     },
     {
       "nama_sub_unit": "[9241] LABORATORIUM",
-      "total_kredit": "6.26293823979E9",
-      "total_debet": "9.40354020744E9",
+      "total_kredit": "6.25401221578E9",
+      "total_debet": "9.39461418343E9",
       "net": "-3.14060196765E9"
     },
     {
@@ -1104,9 +1093,9 @@
     },
     {
       "nama_sub_unit": "[9807] FARMASI RAWAT JALAN",
-      "total_kredit": "1.072586275414E10",
+      "total_kredit": "1.072408941636E10",
       "total_debet": "1.672661811614E10",
-      "net": "-6.000755362E9"
+      "net": "-6.00252869978E9"
     },
     {
       "nama_sub_unit": "[8154] PENGELOLAAN JAMINAN KESEHATAN",
