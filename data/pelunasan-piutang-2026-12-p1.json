@@ -1,7 +1,7 @@
 {
   "bulan": "2026-12",
   "bagian": 1,
-  "generated_at": "2026-12-28T01:30:06.515Z",
+  "generated_at": "2026-12-29T01:08:12.541Z",
   "pelunasan_detail": [
     {
       "id_sub_transaksi": "10894411",
@@ -2055,7 +2055,7 @@
       "operasional": "PELUNASAN PIUTANG - PT. Semen Gresik",
       "nama_sub_penerima": "indri.nurisa",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.79835286126E9"
+      "loaded_at": "1.798418914904E9"
     },
     {
       "id_sub_transaksi": "11285725",
@@ -2068,7 +2068,7 @@
       "operasional": null,
       "nama_sub_penerima": "PT JAPFA COMFEED - ADMEDIKA",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.79835286126E9"
+      "loaded_at": "1.798418914904E9"
     },
     {
       "id_sub_transaksi": "11306045",
@@ -2081,7 +2081,7 @@
       "operasional": null,
       "nama_sub_penerima": "PT. MSIG Life Insurance Indonesia",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352883548E9"
+      "loaded_at": "1.798418936611E9"
     },
     {
       "id_sub_transaksi": "11288308",
@@ -2094,7 +2094,7 @@
       "operasional": null,
       "nama_sub_penerima": "PT. Semen Gresik",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.79835286126E9"
+      "loaded_at": "1.798418914904E9"
     },
     {
       "id_sub_transaksi": "11287519",
@@ -2107,7 +2107,7 @@
       "operasional": null,
       "nama_sub_penerima": "Medika Plaza International Clinic",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.79835286126E9"
+      "loaded_at": "1.798418914904E9"
     },
     {
       "id_sub_transaksi": "11287488",
@@ -2120,7 +2120,7 @@
       "operasional": null,
       "nama_sub_penerima": "Medika Plaza International Clinic",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.79835286126E9"
+      "loaded_at": "1.798418914904E9"
     },
     {
       "id_sub_transaksi": "11306149",
@@ -2133,7 +2133,7 @@
       "operasional": "PELUNASAN PIUTANG - PT MSIG Life Insurance Indonesia Tbk",
       "nama_sub_penerima": "indri.nurisa",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352883548E9"
+      "loaded_at": "1.798418936611E9"
     },
     {
       "id_sub_transaksi": "11285306",
@@ -2146,7 +2146,7 @@
       "operasional": null,
       "nama_sub_penerima": "PT. Jasa Marga (ADMEDIKA)",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352849978E9"
+      "loaded_at": "1.798418903596E9"
     },
     {
       "id_sub_transaksi": "11285349",
@@ -2159,7 +2159,7 @@
       "operasional": null,
       "nama_sub_penerima": "CIPUTRA LIFE - ADMEDIKA",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352849978E9"
+      "loaded_at": "1.798418903596E9"
     },
     {
       "id_sub_transaksi": "11285432",
@@ -2172,7 +2172,7 @@
       "operasional": null,
       "nama_sub_penerima": "Sunday Insurance Indonesia-Admedika",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352849978E9"
+      "loaded_at": "1.798418903596E9"
     },
     {
       "id_sub_transaksi": "11285621",
@@ -2185,7 +2185,7 @@
       "operasional": null,
       "nama_sub_penerima": "Tirta Medical Centre",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352849978E9"
+      "loaded_at": "1.798418903596E9"
     },
     {
       "id_sub_transaksi": "11306184",
@@ -2198,7 +2198,7 @@
       "operasional": null,
       "nama_sub_penerima": "Asuransi Sinar Mas (SIMAS)",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352883548E9"
+      "loaded_at": "1.798418936611E9"
     },
     {
       "id_sub_transaksi": "11353930",
@@ -2211,7 +2211,7 @@
       "operasional": null,
       "nama_sub_penerima": "PT. Semen Gresik",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352928392E9"
+      "loaded_at": "1.798419002379E9"
     },
     {
       "id_sub_transaksi": "11353890",
@@ -2224,7 +2224,7 @@
       "operasional": null,
       "nama_sub_penerima": "Zurich Asuransi Indonesia (Medicilin)",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352928392E9"
+      "loaded_at": "1.798419002379E9"
     },
     {
       "id_sub_transaksi": "11353865",
@@ -2237,7 +2237,7 @@
       "operasional": null,
       "nama_sub_penerima": "Asuransi Zurich - Admedika",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352928392E9"
+      "loaded_at": "1.798419002379E9"
     },
     {
       "id_sub_transaksi": "11353781",
@@ -2250,7 +2250,7 @@
       "operasional": null,
       "nama_sub_penerima": "Zurich Asuransi Indonesia (Medicilin)",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352928392E9"
+      "loaded_at": "1.798419002379E9"
     },
     {
       "id_sub_transaksi": "11352771",
@@ -2263,7 +2263,7 @@
       "operasional": null,
       "nama_sub_penerima": "Zurich Asuransi Indonesia (Medicilin)",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352928392E9"
+      "loaded_at": "1.798419002379E9"
     },
     {
       "id_sub_transaksi": "11286337",
@@ -2276,7 +2276,7 @@
       "operasional": null,
       "nama_sub_penerima": "PGN LNG - Admedika",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.79835286126E9"
+      "loaded_at": "1.798418914904E9"
     },
     {
       "id_sub_transaksi": "11356372",
@@ -2289,7 +2289,7 @@
       "operasional": null,
       "nama_sub_penerima": "AXA Insurance Indonesia (AXA Insurance)-Admedika",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352928392E9"
+      "loaded_at": "1.798419002379E9"
     },
     {
       "id_sub_transaksi": "11356746",
@@ -2302,7 +2302,7 @@
       "operasional": null,
       "nama_sub_penerima": "PT. PERTA LIFE INSURANCE",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352928392E9"
+      "loaded_at": "1.798419002379E9"
     },
     {
       "id_sub_transaksi": "11356780",
@@ -2315,7 +2315,7 @@
       "operasional": null,
       "nama_sub_penerima": "PERTALIFE INSURANCE - ADMEDIKA",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352928392E9"
+      "loaded_at": "1.798419002379E9"
     },
     {
       "id_sub_transaksi": "11356854",
@@ -2328,7 +2328,7 @@
       "operasional": null,
       "nama_sub_penerima": "PERTALIFE INSURANCE - ADMEDIKA",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352928392E9"
+      "loaded_at": "1.798419002379E9"
     },
     {
       "id_sub_transaksi": "11356934",
@@ -2341,7 +2341,7 @@
       "operasional": null,
       "nama_sub_penerima": "PERTALIFE INSURANCE - ADMEDIKA",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352928392E9"
+      "loaded_at": "1.798419002379E9"
     },
     {
       "id_sub_transaksi": "11357463",
@@ -2354,7 +2354,7 @@
       "operasional": null,
       "nama_sub_penerima": "PT. Petrokimia Kayaku",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352928392E9"
+      "loaded_at": "1.798419002379E9"
     },
     {
       "id_sub_transaksi": "11357483",
@@ -2367,7 +2367,7 @@
       "operasional": null,
       "nama_sub_penerima": "Fullerton Health Indonesia",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352928392E9"
+      "loaded_at": "1.798419002379E9"
     },
     {
       "id_sub_transaksi": "11358566",
@@ -2380,7 +2380,7 @@
       "operasional": null,
       "nama_sub_penerima": "PT. BNI Life Insurance",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352939637E9"
+      "loaded_at": "1.798419002379E9"
     },
     {
       "id_sub_transaksi": "11352489",
@@ -2393,7 +2393,7 @@
       "operasional": null,
       "nama_sub_penerima": "Asuransi Prudential-Admedika",
       "nama_penerima": "indri.nurisa",
-      "loaded_at": "1.798352928392E9"
+      "loaded_at": "1.798419002379E9"
     }
   ]
 }
