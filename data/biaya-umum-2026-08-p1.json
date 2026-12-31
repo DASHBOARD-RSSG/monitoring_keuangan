@@ -1,7 +1,7 @@
 {
   "bulan": "2026-08",
   "bagian": 1,
-  "generated_at": "2026-12-28T07:20:05.136Z",
+  "generated_at": "2026-12-31T07:45:20.077Z",
   "biaya_umum_detail": [
     {
       "id_sub_transaksi": "5647555",
@@ -1310,7 +1310,7 @@
       "kredit": "0.0",
       "Total": "1734264.0",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6557154",
@@ -1327,24 +1327,7 @@
       "kredit": "0.0",
       "Total": "218357.7",
       "Segment": null,
-      "loaded_at": "1.791729400935E9"
-    },
-    {
-      "id_sub_transaksi": "6557158",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "nama_penerima": "RS7009530",
-      "nama_sub_penerima": "RS7009530",
-      "operasional": "Pemakaian 1590, (2776) 6-SWEETENER GULA JAWA  350ML - TROPICANA, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33309)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.2.1",
-      "Nama_COA": "BIAYA BAHAN MAKAN",
-      "debet": "189810.0",
-      "kredit": "0.0",
-      "Total": "189810.0",
-      "Segment": null,
-      "loaded_at": "1.791729400935E9"
+      "loaded_at": "1.791725570343E9"
     },
     {
       "id_sub_transaksi": "6557158",
@@ -1364,6 +1347,40 @@
       "loaded_at": "1.791725570343E9"
     },
     {
+      "id_sub_transaksi": "6557158",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "nama_penerima": "RS7009530",
+      "nama_sub_penerima": "RS7009530",
+      "operasional": "Pemakaian 1590, (2776) 6-SWEETENER GULA JAWA  350ML - TROPICANA, (24) 131 - SUB DAPUR GRESIK, Inventori ID (33309)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.2.1",
+      "Nama_COA": "BIAYA BAHAN MAKAN",
+      "debet": "189810.0",
+      "kredit": "0.0",
+      "Total": "189810.0",
+      "Segment": null,
+      "loaded_at": "1.791725925567E9"
+    },
+    {
+      "id_sub_transaksi": "6557160",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "nama_penerima": "RS7009530",
+      "nama_sub_penerima": "RS7009530",
+      "operasional": "Pemakaian 1590, (1229) 6-KECAP MANIS TROPICANA SLIM 200ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12217)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.2.1",
+      "Nama_COA": "BIAYA BAHAN MAKAN",
+      "debet": "49424.0",
+      "kredit": "0.0",
+      "Total": "49424.0",
+      "Segment": null,
+      "loaded_at": "1.791729400935E9"
+    },
+    {
       "id_sub_transaksi": "6557160",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9101] DAPUR",
@@ -1398,21 +1415,21 @@
       "loaded_at": "1.791725925567E9"
     },
     {
-      "id_sub_transaksi": "6557160",
+      "id_sub_transaksi": "6557586",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9101] DAPUR",
       "nama_cc": "131 - SUB DAPUR GRESIK",
       "nama_penerima": "RS7009530",
       "nama_sub_penerima": "RS7009530",
-      "operasional": "Pemakaian 1590, (1229) 6-KECAP MANIS TROPICANA SLIM 200ML, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12217)",
+      "operasional": "Pemakaian 1591, (1733) 6-MINYAK TROPIKANA SLIM REFIL 1 LT, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12722)",
       "keterangan": "Jurnal Umum",
       "coa_code": "4.2.1",
       "Nama_COA": "BIAYA BAHAN MAKAN",
-      "debet": "49424.0",
+      "debet": "100177.5",
       "kredit": "0.0",
-      "Total": "49424.0",
+      "Total": "100177.5",
       "Segment": null,
-      "loaded_at": "1.791729400935E9"
+      "loaded_at": "1.791725570343E9"
     },
     {
       "id_sub_transaksi": "6557586",
@@ -1446,58 +1463,7 @@
       "kredit": "0.0",
       "Total": "100177.5",
       "Segment": null,
-      "loaded_at": "1.791725570343E9"
-    },
-    {
-      "id_sub_transaksi": "6557586",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "nama_penerima": "RS7009530",
-      "nama_sub_penerima": "RS7009530",
-      "operasional": "Pemakaian 1591, (1733) 6-MINYAK TROPIKANA SLIM REFIL 1 LT, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12722)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.2.1",
-      "Nama_COA": "BIAYA BAHAN MAKAN",
-      "debet": "100177.5",
-      "kredit": "0.0",
-      "Total": "100177.5",
-      "Segment": null,
       "loaded_at": "1.791729400935E9"
-    },
-    {
-      "id_sub_transaksi": "6557588",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "nama_penerima": "RS7009530",
-      "nama_sub_penerima": "RS7009530",
-      "operasional": "Pemakaian 1591, (1231) 6-KEJU CHEDAR 165GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12219)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.2.1",
-      "Nama_COA": "BIAYA BAHAN MAKAN",
-      "debet": "723400.07",
-      "kredit": "0.0",
-      "Total": "723400.07",
-      "Segment": null,
-      "loaded_at": "1.791729400935E9"
-    },
-    {
-      "id_sub_transaksi": "6557588",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "nama_penerima": "RS7009530",
-      "nama_sub_penerima": "RS7009530",
-      "operasional": "Pemakaian 1591, (1231) 6-KEJU CHEDAR 165GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12219)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.2.1",
-      "Nama_COA": "BIAYA BAHAN MAKAN",
-      "debet": "723400.07",
-      "kredit": "0.0",
-      "Total": "723400.07",
-      "Segment": null,
-      "loaded_at": "1.791725570343E9"
     },
     {
       "id_sub_transaksi": "6557588",
@@ -1517,6 +1483,40 @@
       "loaded_at": "1.791725925567E9"
     },
     {
+      "id_sub_transaksi": "6557588",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "nama_penerima": "RS7009530",
+      "nama_sub_penerima": "RS7009530",
+      "operasional": "Pemakaian 1591, (1231) 6-KEJU CHEDAR 165GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12219)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.2.1",
+      "Nama_COA": "BIAYA BAHAN MAKAN",
+      "debet": "723400.07",
+      "kredit": "0.0",
+      "Total": "723400.07",
+      "Segment": null,
+      "loaded_at": "1.791725570343E9"
+    },
+    {
+      "id_sub_transaksi": "6557588",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "nama_penerima": "RS7009530",
+      "nama_sub_penerima": "RS7009530",
+      "operasional": "Pemakaian 1591, (1231) 6-KEJU CHEDAR 165GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12219)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.2.1",
+      "Nama_COA": "BIAYA BAHAN MAKAN",
+      "debet": "723400.07",
+      "kredit": "0.0",
+      "Total": "723400.07",
+      "Segment": null,
+      "loaded_at": "1.791729400935E9"
+    },
+    {
       "id_sub_transaksi": "6557590",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9101] DAPUR",
@@ -1531,7 +1531,7 @@
       "kredit": "0.0",
       "Total": "367021.36",
       "Segment": null,
-      "loaded_at": "1.791729400935E9"
+      "loaded_at": "1.791725925567E9"
     },
     {
       "id_sub_transaksi": "6557590",
@@ -1565,7 +1565,7 @@
       "kredit": "0.0",
       "Total": "367021.36",
       "Segment": null,
-      "loaded_at": "1.791725925567E9"
+      "loaded_at": "1.791729400935E9"
     },
     {
       "id_sub_transaksi": "6557156",
@@ -1650,41 +1650,7 @@
       "kredit": "0.0",
       "Total": "1734264.0",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
-    },
-    {
-      "id_sub_transaksi": "6556324",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "nama_penerima": "RS7009530",
-      "nama_sub_penerima": "RS7009530",
-      "operasional": "Pemakaian 1588, (832) 6-FIBER CREME 450 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11821)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.2.1",
-      "Nama_COA": "BIAYA BAHAN MAKAN",
-      "debet": "938267.06",
-      "kredit": "0.0",
-      "Total": "938267.06",
-      "Segment": null,
-      "loaded_at": "1.791725925567E9"
-    },
-    {
-      "id_sub_transaksi": "6556324",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "nama_penerima": "RS7009530",
-      "nama_sub_penerima": "RS7009530",
-      "operasional": "Pemakaian 1588, (832) 6-FIBER CREME 450 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11821)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.2.1",
-      "Nama_COA": "BIAYA BAHAN MAKAN",
-      "debet": "938267.06",
-      "kredit": "0.0",
-      "Total": "938267.06",
-      "Segment": null,
-      "loaded_at": "1.791729400935E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6556324",
@@ -1704,6 +1670,57 @@
       "loaded_at": "1.791725570343E9"
     },
     {
+      "id_sub_transaksi": "6556324",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "nama_penerima": "RS7009530",
+      "nama_sub_penerima": "RS7009530",
+      "operasional": "Pemakaian 1588, (832) 6-FIBER CREME 450 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11821)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.2.1",
+      "Nama_COA": "BIAYA BAHAN MAKAN",
+      "debet": "938267.06",
+      "kredit": "0.0",
+      "Total": "938267.06",
+      "Segment": null,
+      "loaded_at": "1.791725925567E9"
+    },
+    {
+      "id_sub_transaksi": "6556324",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "nama_penerima": "RS7009530",
+      "nama_sub_penerima": "RS7009530",
+      "operasional": "Pemakaian 1588, (832) 6-FIBER CREME 450 GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11821)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.2.1",
+      "Nama_COA": "BIAYA BAHAN MAKAN",
+      "debet": "938267.06",
+      "kredit": "0.0",
+      "Total": "938267.06",
+      "Segment": null,
+      "loaded_at": "1.791729400935E9"
+    },
+    {
+      "id_sub_transaksi": "6556322",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "nama_penerima": "RS7009530",
+      "nama_sub_penerima": "RS7009530",
+      "operasional": "Pemakaian 1588, (1354) 6-KOPI KAPAL API SPECIAL 165GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12342)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.2.1",
+      "Nama_COA": "BIAYA BAHAN MAKAN",
+      "debet": "228000.0",
+      "kredit": "0.0",
+      "Total": "228000.0",
+      "Segment": null,
+      "loaded_at": "1.791725925567E9"
+    },
+    {
       "id_sub_transaksi": "6556322",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9101] DAPUR",
@@ -1738,40 +1755,6 @@
       "loaded_at": "1.791725570343E9"
     },
     {
-      "id_sub_transaksi": "6556322",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "nama_penerima": "RS7009530",
-      "nama_sub_penerima": "RS7009530",
-      "operasional": "Pemakaian 1588, (1354) 6-KOPI KAPAL API SPECIAL 165GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (12342)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.2.1",
-      "Nama_COA": "BIAYA BAHAN MAKAN",
-      "debet": "228000.0",
-      "kredit": "0.0",
-      "Total": "228000.0",
-      "Segment": null,
-      "loaded_at": "1.791725925567E9"
-    },
-    {
-      "id_sub_transaksi": "6556320",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "nama_penerima": "RS7009530",
-      "nama_sub_penerima": "RS7009530",
-      "operasional": "Pemakaian 1588, (2332) 6-SIRUP MARJAN MELON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13320)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.2.1",
-      "Nama_COA": "BIAYA BAHAN MAKAN",
-      "debet": "124127.0",
-      "kredit": "0.0",
-      "Total": "124127.0",
-      "Segment": null,
-      "loaded_at": "1.791725925567E9"
-    },
-    {
       "id_sub_transaksi": "6556320",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9101] DAPUR",
@@ -1787,6 +1770,23 @@
       "Total": "124127.0",
       "Segment": null,
       "loaded_at": "1.791729400935E9"
+    },
+    {
+      "id_sub_transaksi": "6556320",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "nama_penerima": "RS7009530",
+      "nama_sub_penerima": "RS7009530",
+      "operasional": "Pemakaian 1588, (2332) 6-SIRUP MARJAN MELON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13320)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.2.1",
+      "Nama_COA": "BIAYA BAHAN MAKAN",
+      "debet": "124127.0",
+      "kredit": "0.0",
+      "Total": "124127.0",
+      "Segment": null,
+      "loaded_at": "1.791725925567E9"
     },
     {
       "id_sub_transaksi": "6556320",
@@ -1905,23 +1905,6 @@
       "kredit": "0.0",
       "Total": "2575327.6",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
-    },
-    {
-      "id_sub_transaksi": "6555754",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "nama_penerima": "RS7009530",
-      "nama_sub_penerima": "RS7009530",
-      "operasional": "Pemakaian 1586, (724) 6-SUSU DIABETASOL VANILA 600GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11712)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.2.1",
-      "Nama_COA": "BIAYA BAHAN MAKAN",
-      "debet": "2575327.6",
-      "kredit": "0.0",
-      "Total": "2575327.6",
-      "Segment": null,
       "loaded_at": "1.791725915474E9"
     },
     {
@@ -1942,6 +1925,23 @@
       "loaded_at": "1.791729390921E9"
     },
     {
+      "id_sub_transaksi": "6555754",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "nama_penerima": "RS7009530",
+      "nama_sub_penerima": "RS7009530",
+      "operasional": "Pemakaian 1586, (724) 6-SUSU DIABETASOL VANILA 600GR, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11712)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.2.1",
+      "Nama_COA": "BIAYA BAHAN MAKAN",
+      "debet": "2575327.6",
+      "kredit": "0.0",
+      "Total": "2575327.6",
+      "Segment": null,
+      "loaded_at": "1.791725560251E9"
+    },
+    {
       "id_sub_transaksi": "6555463",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9101] DAPUR",
@@ -1973,7 +1973,7 @@
       "kredit": "0.0",
       "Total": "330000.0",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6556026",
@@ -1990,7 +1990,7 @@
       "kredit": "0.0",
       "Total": "28123.44",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6555463",
@@ -2007,7 +2007,7 @@
       "kredit": "0.0",
       "Total": "330000.0",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6555461",
@@ -2041,7 +2041,7 @@
       "kredit": "0.0",
       "Total": "280000.8",
       "Segment": null,
-      "loaded_at": "1.791725915474E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6555461",
@@ -2058,23 +2058,6 @@
       "kredit": "0.0",
       "Total": "280000.8",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
-    },
-    {
-      "id_sub_transaksi": "6555459",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "nama_penerima": "RS7009530",
-      "nama_sub_penerima": "RS7009530",
-      "operasional": "Pemakaian 1585, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.2.1",
-      "Nama_COA": "BIAYA BAHAN MAKAN",
-      "debet": "3300008.8",
-      "kredit": "0.0",
-      "Total": "3300008.8",
-      "Segment": null,
       "loaded_at": "1.791725915474E9"
     },
     {
@@ -2092,7 +2075,7 @@
       "kredit": "0.0",
       "Total": "3300008.8",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6555459",
@@ -2112,19 +2095,19 @@
       "loaded_at": "1.791725560251E9"
     },
     {
-      "id_sub_transaksi": "6556026",
+      "id_sub_transaksi": "6555459",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9101] DAPUR",
       "nama_cc": "131 - SUB DAPUR GRESIK",
       "nama_penerima": "RS7009530",
       "nama_sub_penerima": "RS7009530",
-      "operasional": "Pemakaian 1587, (933) 6-GULA SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11921)",
+      "operasional": "Pemakaian 1585, (2466) 6-SWA GALON, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13454)",
       "keterangan": "Jurnal Umum",
       "coa_code": "4.2.1",
       "Nama_COA": "BIAYA BAHAN MAKAN",
-      "debet": "28123.44",
+      "debet": "3300008.8",
       "kredit": "0.0",
-      "Total": "28123.44",
+      "Total": "3300008.8",
       "Segment": null,
       "loaded_at": "1.791729390921E9"
     },
@@ -2142,74 +2125,23 @@
       "debet": "28123.44",
       "kredit": "0.0",
       "Total": "28123.44",
-      "Segment": null,
-      "loaded_at": "1.791725915474E9"
-    },
-    {
-      "id_sub_transaksi": "6556024",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "nama_penerima": "RS7009530",
-      "nama_sub_penerima": "RS7009530",
-      "operasional": "Pemakaian 1587, (688) 6-COFFEE SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11676)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.2.1",
-      "Nama_COA": "BIAYA BAHAN MAKAN",
-      "debet": "71475.0",
-      "kredit": "0.0",
-      "Total": "71475.0",
-      "Segment": null,
-      "loaded_at": "1.791729390921E9"
-    },
-    {
-      "id_sub_transaksi": "6555457",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "nama_penerima": "RS7009530",
-      "nama_sub_penerima": "RS7009530",
-      "operasional": "Pemakaian 1585, (2467) 6-SWA GELAS 48'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13455)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.2.1",
-      "Nama_COA": "BIAYA BAHAN MAKAN",
-      "debet": "2793000.0",
-      "kredit": "0.0",
-      "Total": "2793000.0",
       "Segment": null,
       "loaded_at": "1.791725560251E9"
     },
     {
-      "id_sub_transaksi": "6555457",
+      "id_sub_transaksi": "6556026",
       "tanggal_sub_transaksi": "2026-08-29",
       "nama_sub_unit": "[9101] DAPUR",
       "nama_cc": "131 - SUB DAPUR GRESIK",
       "nama_penerima": "RS7009530",
       "nama_sub_penerima": "RS7009530",
-      "operasional": "Pemakaian 1585, (2467) 6-SWA GELAS 48'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13455)",
+      "operasional": "Pemakaian 1587, (933) 6-GULA SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11921)",
       "keterangan": "Jurnal Umum",
       "coa_code": "4.2.1",
       "Nama_COA": "BIAYA BAHAN MAKAN",
-      "debet": "2793000.0",
+      "debet": "28123.44",
       "kredit": "0.0",
-      "Total": "2793000.0",
-      "Segment": null,
-      "loaded_at": "1.791725915474E9"
-    },
-    {
-      "id_sub_transaksi": "6555457",
-      "tanggal_sub_transaksi": "2026-08-29",
-      "nama_sub_unit": "[9101] DAPUR",
-      "nama_cc": "131 - SUB DAPUR GRESIK",
-      "nama_penerima": "RS7009530",
-      "nama_sub_penerima": "RS7009530",
-      "operasional": "Pemakaian 1585, (2467) 6-SWA GELAS 48'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13455)",
-      "keterangan": "Jurnal Umum",
-      "coa_code": "4.2.1",
-      "Nama_COA": "BIAYA BAHAN MAKAN",
-      "debet": "2793000.0",
-      "kredit": "0.0",
-      "Total": "2793000.0",
+      "Total": "28123.44",
       "Segment": null,
       "loaded_at": "1.791729390921E9"
     },
@@ -2229,6 +2161,74 @@
       "Total": "71475.0",
       "Segment": null,
       "loaded_at": "1.791725915474E9"
+    },
+    {
+      "id_sub_transaksi": "6555457",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "nama_penerima": "RS7009530",
+      "nama_sub_penerima": "RS7009530",
+      "operasional": "Pemakaian 1585, (2467) 6-SWA GELAS 48'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13455)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.2.1",
+      "Nama_COA": "BIAYA BAHAN MAKAN",
+      "debet": "2793000.0",
+      "kredit": "0.0",
+      "Total": "2793000.0",
+      "Segment": null,
+      "loaded_at": "1.791725560251E9"
+    },
+    {
+      "id_sub_transaksi": "6555457",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "nama_penerima": "RS7009530",
+      "nama_sub_penerima": "RS7009530",
+      "operasional": "Pemakaian 1585, (2467) 6-SWA GELAS 48'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13455)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.2.1",
+      "Nama_COA": "BIAYA BAHAN MAKAN",
+      "debet": "2793000.0",
+      "kredit": "0.0",
+      "Total": "2793000.0",
+      "Segment": null,
+      "loaded_at": "1.791729390921E9"
+    },
+    {
+      "id_sub_transaksi": "6555457",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "nama_penerima": "RS7009530",
+      "nama_sub_penerima": "RS7009530",
+      "operasional": "Pemakaian 1585, (2467) 6-SWA GELAS 48'S, (24) 131 - SUB DAPUR GRESIK, Inventori ID (13455)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.2.1",
+      "Nama_COA": "BIAYA BAHAN MAKAN",
+      "debet": "2793000.0",
+      "kredit": "0.0",
+      "Total": "2793000.0",
+      "Segment": null,
+      "loaded_at": "1.791725915474E9"
+    },
+    {
+      "id_sub_transaksi": "6556024",
+      "tanggal_sub_transaksi": "2026-08-29",
+      "nama_sub_unit": "[9101] DAPUR",
+      "nama_cc": "131 - SUB DAPUR GRESIK",
+      "nama_penerima": "RS7009530",
+      "nama_sub_penerima": "RS7009530",
+      "operasional": "Pemakaian 1587, (688) 6-COFFEE SACHET RSSG, (24) 131 - SUB DAPUR GRESIK, Inventori ID (11676)",
+      "keterangan": "Jurnal Umum",
+      "coa_code": "4.2.1",
+      "Nama_COA": "BIAYA BAHAN MAKAN",
+      "debet": "71475.0",
+      "kredit": "0.0",
+      "Total": "71475.0",
+      "Segment": null,
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6556024",
@@ -2313,7 +2313,7 @@
       "kredit": "0.0",
       "Total": "207000.0",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6556020",
@@ -2330,7 +2330,7 @@
       "kredit": "0.0",
       "Total": "207000.0",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6556020",
@@ -2364,7 +2364,7 @@
       "kredit": "0.0",
       "Total": "863136.0",
       "Segment": null,
-      "loaded_at": "1.791725560251E9"
+      "loaded_at": "1.791729390921E9"
     },
     {
       "id_sub_transaksi": "6555760",
@@ -2398,7 +2398,7 @@
       "kredit": "0.0",
       "Total": "863136.0",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725560251E9"
     },
     {
       "id_sub_transaksi": "6555758",
@@ -2415,7 +2415,7 @@
       "kredit": "0.0",
       "Total": "1734264.0",
       "Segment": null,
-      "loaded_at": "1.791729390921E9"
+      "loaded_at": "1.791725915474E9"
     },
     {
       "id_sub_transaksi": "6557154",
@@ -2449,7 +2449,7 @@
       "kredit": "0.0",
       "Total": "218357.7",
       "Segment": null,
-      "loaded_at": "1.791725570343E9"
+      "loaded_at": "1.791729400935E9"
     },
     {
       "id_sub_transaksi": "6557158",
@@ -2466,7 +2466,7 @@
       "kredit": "0.0",
       "Total": "189810.0",
       "Segment": null,
-      "loaded_at": "1.791725925567E9"
+      "loaded_at": "1.791729400935E9"
     },
     {
       "id_sub_transaksi": "6754611",
